@@ -1,0 +1,208 @@
+VTU 2022 Scheme extraction report
+generated: 2026-12-04
+
+== per-PDF raw record counts (after in-branch dedupe; a record's sourcePdf identifies the file) ==
+  101  https://vtu.ac.in/pdf/2022_3to8/38aimlsch.pdf
+  100  https://vtu.ac.in/pdf/2022_3to8/38issch.pdf
+   99  https://vtu.ac.in/pdf/2022_3to8/38csesch.pdf
+   45  https://vtu.ac.in/pdf/2022syll/csesch.pdf.pdf
+   38  https://vtu.ac.in/pdf/2022_3to8/ecesch.pdf
+   38  https://vtu.ac.in/pdf/2022_3to8/mecsch.pdf
+   16  https://vtu.ac.in/pdf/2022syll/elecsch.pdf.pdf
+    6  https://vtu.ac.in/pdf/2022syll/mechsch.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATS101.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BIDTK108.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105A.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BESCK104B.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105B.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BESCK104C.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105C.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BESCK104D.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BESCK104E.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105E.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105F.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105G.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105H.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105l.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/22ETC15J.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPLCK105A.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPLCK105B.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPLCK105C.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPLCK105D.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATS201.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCEDK103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATE101.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BEEE103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATE201.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCHEE102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATM101.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMAT201.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCHEM102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATC101.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BMATC201.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPHYC102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCHEC102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCIVC103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPHYS102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BCHES102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPOPS103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPHYE102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BBEE103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPHYM102.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BEMEM103.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BENGK106.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BPWSK106.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BKSKK107.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BKBKK107.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BICOK107.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BSFH108.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BESCK104A.pdf.pdf
+    1  https://vtu.ac.in/pdf/2022syll/BETCK105D.pdf.pdf
+
+== branchPdf totals ==
+  AIML               101
+  CSE                99
+  ECE                38
+  FY-COMMON          22
+  FY-CSE-STREAM      12
+  FY-CV-STREAM       5
+  FY-EEE-STREAM      13
+  FY-ELECTIVE-POOL   53
+  FY-MES-STREAM      10
+  ISE                100
+  ME                 38
+
+TOTAL courses: 491
+
+== field coverage ==
+  name       444/491
+  semester   475/491
+  credits    254/491
+  cieMarks   251/491
+  seeMarks   212/491
+  hoursText  277/491
+  modules    47/491
+  textbooks  25/491
+  references 25/491
+
+== sanity checks (quality bar) ==
+  CSE contains BCS301: True
+  CSE contains BCS401: True
+  CSE contains BCS501: True
+  CSE contains BCS601: True
+  CSE record count: 99 (quality bar: >= 20)
+
+== first-year outcome ==
+  First-year 2022-scheme syllabus PDFs were DISCOVERED on the official page
+  https://vtu.ac.in/en/b-e-scheme-syllabus/ (section 'UG Scheme and Syllabus (I&II semesters) (2022 Scheme)').
+  54 listed PDF links downloaded (all HTTP 200, application/pdf); first-year_missing.txt NOT needed.
+  Not parsed (out of scope for target branches / not course syllabi):
+    https://vtu.ac.in/pdf/2022syll/cvsch.pdf (civil-stream scheme), handbook.pdf, handbookBETCK105F.pdf
+
+== sample parsed courses ==
+  BCEDK203 | Computer Aided Engineering Drawing (Common to All ) | credits=3 | type=THEORY | sem=2 | modules=5
+  BENGK106 | Communicative English | credits=106 | type=THEORY | sem=None | modules=5
+  BAD402 | Artificial Intelligence | credits=4 | type=INTEGRATED | sem=4 | modules=0
+
+== warnings (698) ==
+  ! CSE: ignored code occurrence BCS801x at line 533 (note/header text)
+  ! CSE: ignored code occurrence BCS802x at line 533 (note/header text)
+  ! CSE: BNSK459 (line 144): no marks/credits parsed from row tokens []
+  ! CSE: BNSK559 (line 230): no marks/credits parsed from row tokens []
+  ! CSE: BCSL606 (line 322): no marks/credits parsed from row tokens ['0', '0', '2', '03', '50', '50', '100', '1', '1', '0', '0', '01', '50', '50', '100', '1', '0', '0', '2']
+  ! CSE: BNSK658 (line 334): no marks/credits parsed from row tokens []
+  ! CSE: BCS786 (line 430): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '6', '400', '300', '700', '24']
+  ! CSE: BCS755B (line 438): no marks/credits parsed from row tokens []
+  ! CSE: BCS755D (line 438): no marks/credits parsed from row tokens []
+  ! CSE: BCS803 (line 511): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '10', '200', '200', '400', '16']
+  ! CSE: BCS802A (line 517): no marks/credits parsed from row tokens []
+  ! CSE: BCS802C (line 517): no marks/credits parsed from row tokens []
+  ! CSE: BCS802B (line 518): no marks/credits parsed from row tokens []
+  ! CSE: BCS802D (line 518): no marks/credits parsed from row tokens []
+  ! ISE: ignored code occurrence BCE801x at line 540 (note/header text)
+  ! ISE: ignored code occurrence BCE802x at line 540 (note/header text)
+  ! ISE: BNSK459 (line 150): no marks/credits parsed from row tokens []
+  ! ISE: BCSL606 (line 326): no marks/credits parsed from row tokens ['0', '0', '2', '03', '50', '50', '100', '1', '1', '0', '0', '01', '50', '50', '100', '1', '0', '0', '2']
+  ! ISE: BNSK658 (line 338): no marks/credits parsed from row tokens []
+  ! ISE: BIS786 (line 435): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '6', '400', '300', '700', '24']
+  ! ISE: BCS755B (line 443): no marks/credits parsed from row tokens []
+  ! ISE: BIS803 (line 518): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '10', '200', '200', '400', '16']
+  ! ISE: BIS802A (line 524): no marks/credits parsed from row tokens []
+  ! ISE: BIS802C (line 524): no marks/credits parsed from row tokens []
+  ! ISE: BIS802B (line 525): no marks/credits parsed from row tokens []
+  ! ISE: BIS802D (line 525): no marks/credits parsed from row tokens []
+  ! ECE: BNSK359 (line 96): no marks/credits parsed from row tokens []
+  ! ECE: BYOK359 (line 99): no marks/credits parsed from row tokens []
+  ! ECE: BEC405x (line 216): no marks/credits parsed from row tokens ['3', '0', '0', '03', '50', '50', '100', '3', '1', '0', '0']
+  ! ECE: BNSK459 (line 230): no marks/credits parsed from row tokens []
+  ! ME: ignored code occurrence BME358D at line 134 (note/header text)
+  ! ME: BMEL305 (line 89): no marks/credits parsed from row tokens []
+  ! ME: BME405x (line 233): no marks/credits parsed from row tokens ['3', '0', '0', '03', '50', '50', '100', '3', '1', '0', '0']
+  ! ME: BNSK459 (line 250): no marks/credits parsed from row tokens []
+  ! AIML: ignored code occurrence BAI801x at line 528 (note/header text)
+  ! AIML: ignored code occurrence BAI802x at line 528 (note/header text)
+  ! AIML: BBOC407 (line 146): no marks/credits parsed from row tokens []
+  ! AIML: BNSK459 (line 149): no marks/credits parsed from row tokens []
+  ! AIML: BAIL606 (line 320): no marks/credits parsed from row tokens ['0', '0', '2', '03', '50', '50', '100', '1', '1', '0', '0', '01', '50', '50', '100', '1', '0', '0', '2']
+  ! AIML: BNSK658 (line 332): no marks/credits parsed from row tokens []
+  ! AIML: BYOK658 (line 336): no marks/credits parsed from row tokens []
+  ! AIML: BAI786 (line 424): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '6', '400', '300', '700', '24']
+  ! AIML: BCS755B (line 433): no marks/credits parsed from row tokens []
+  ! AIML: BAI803 (line 506): no marks/credits parsed from row tokens ['0', '0', '12', '03', '100', '100', '200', '10', '200', '200', '400', '16']
+  ! AIML: BAI802A (line 512): no marks/credits parsed from row tokens []
+  ! AIML: BAI802C (line 512): no marks/credits parsed from row tokens []
+  ! AIML: BAI802B (line 513): no marks/credits parsed from row tokens []
+  ! AIML: BAI802D (line 513): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: ignored code occurrence BCHES202 at line 272 (note/header text)
+  ! FY-CSE-STREAM: ignored code occurrence BCHES102 at line 424 (note/header text)
+  ! FY-CSE-STREAM: BICOK107 (line 81): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BESCK104A (line 135): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105A (line 135): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK104B (line 136): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105B (line 136): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK104C (line 137): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105C (line 137): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK104D (line 139): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105D (line 139): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK104E (line 140): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105E (line 140): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK105F (line 141): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK105G (line 142): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK105H (line 143): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK105I (line 144): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK105J (line 145): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BPLCK105A (line 148): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK105B (line 149): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK105C (line 150): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK105D (line 151): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BESCK104E (line 157): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BKBKK207 (line 253): no marks/credits parsed from row tokens ['1', '0', '0', '0']
+  ! FY-CSE-STREAM: KIDTK258 (line 260): no marks/credits parsed from row tokens ['1', '0', '0', '0', '01']
+  ! FY-CSE-STREAM: BESCK204A (line 286): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK205A (line 286): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK204B (line 287): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK205B (line 287): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK204C (line 288): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK205C (line 288): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK204D (line 290): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK205D (line 290): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK204E (line 291): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK205E (line 291): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK205F (line 292): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK205G (line 293): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK205H (line 294): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK205I (line 295): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BETCK205J (line 296): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BPLCK205A (line 299): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK205B (line 300): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK205C (line 301): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BPLCK205D (line 302): no marks/credits parsed from row tokens ['2', '0', '2']
+  ! FY-CSE-STREAM: BESCK204E (line 303): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BESCK245E (line 308): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BKBKK107 (line 403): no marks/credits parsed from row tokens ['1', '0', '0', '0']
+  ! FY-CSE-STREAM: BIDTK158 (line 410): no marks/credits parsed from row tokens ['1', '0', '0', '0', '02']
+  ! FY-CSE-STREAM: BESCK104A (line 457): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105A (line 457): no marks/credits parsed from row tokens ['3', '0', '0']
+  ! FY-CSE-STREAM: BESCK104B (line 458): no marks/credits parsed from row tokens []
+  ! FY-CSE-STREAM: BETCK105B (line 458): no marks/credits parsed from row tokens ['3', '0', '0']
+  ... 598 more warnings truncated

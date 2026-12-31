@@ -1,0 +1,147 @@
+16-2-2023
+
+
+
+Course Title:                                     Elements of Electrical Engineering
+Course Code:                                          BEEE103                 CIE Marks                          50
+Course Type (Theory/Practical            Theory                               SEE Marks                          50
+/Integrated )                                                                 Total Marks                       100
+Teaching Hours/Week (L:T:P: S)           2:2:0:0                              Exam Hours                         03
+Total Hours of Pedagogy                  40 hours                             Credits                            03
+Course objectives
+      To explain the basic laws used in the analysis of DC circuits, electromagnetism.
+      To explain the behavior of circuit elements in single-phase circuits.
+      To explain three phase circuits, balanced loads and measurement of three phase power.
+      To explain the measuring techniques, measuring instruments anddomestic wiring.
+      To explain electricity billing, equipment and personal safety measures.
+
+Teaching-Learning Process
+These are sample Strategies, which teacher can use to accelerate the attainment of the various course outcomes
+and make Teaching –Learning more effective
+        1. Chalk and talk
+        2. Animated/NPTEL videos
+        3. Cut sections
+         4. PPTs
+
+                                           Module-1 (08 Hrs)
+DC circuits:Ohm’s law and Kirchhoff’s laws, analysis of series, parallel and series-parallel circuits. Power and
+energy.
+Electromagnetism:Faraday’s Laws of Electromagnetic Induction, Lenz’s Law, Flemings rules, statically and
+dynamically induced EMF; concepts of self and mutual inductance. Coefficient of Coupling. Energy stored in
+magnetic field. Simple Numerical.
+                                                Module-2 (08 Hrs)
+Single-phase AC circuits: Generation of sinusoidal voltage, frequency of generated voltage, average value, RMS
+value, form factor and peak factor of sinusoidal voltage and currents.
+Phasor representation of alternating quantities. Analysis of R, L, C, R-L,R-C and R-L-C circuits with phasor
+diagrams, Real power, reactive power, apparent power, and Power factor. Series, Parallel and Series-Parallel
+circuits. Simple Numerical.
+                                            Module-3(08 Hrs)
+Three-phase AC circuits:Necessity and advantage of 3-phase system. Generation of 3-phase power. Definition of
+phase sequence. Balanced supply and balanced load. Relationship between line and phase values of balanced star
+and delta connections. Power in balanced 3-phase circuits. Measurement of 3-phase power by 2-wattmeter
+method.Simple Numerical.
+                                                 Module-4(08 Hrs)
+Measuring instruments:construction and working principle of whetstone’s bridge, Kelvin’s double bridge,
+Megger, Maxwel’s bridge for inductance, Schering’s bridge for capacitance, concepts of current transformer and
+potential transformer. (Only balance equations and Excluding Vector diagram approach)
+Domestic Wiring: Requirements, Types of wiring: casing, capping. Two way and three way control of load.
+                                                 Module-5 (08 Hrs)
+Electricity bill: Power rating of household appliances including air conditioners, PCs, laptops, printers, etc.
+Definition of “unit” used for consumption of electrical energy, two-part electricity tariff, calculation of electricity bill
+for domestic consumers.
+Equipment Safety measures: Working principle of Fuse and Miniature circuit breaker (MCB), merits and
+demerits.
+Personal safety measures: Electric Shock, Earthing and its types, Safety Precautions to avoid shock, and Residual
+Current Circuit Breaker (RCCB) and Earth Leakage Circuit Breaker (ELCB).
+
+
+
+
+                                                                                                                    1
+16-2-2023
+
+Course outcome (Course Skill Set)
+At the end of the course the student will be able to:
+ CO1       Understand the concepts of DC circuits and Electromagnetism.
+ CO2       Understand the concepts of single phase and Three phase AC circuits.
+    CO3Apply the basic Electrical laws to solve circuits.
+ CO4   Understand the concepts of measurements and measuring Instruments
+ CO5   Explain the concepts of domestic wiring, electricity billing, circuit protective devices and
+       personal safety measures.
+Assessment Details (both CIE and SEE)
+The weightage of Continuous Internal Evaluation (CIE) is 50% and for Semester End Exam (SEE) is 50%. The
+minimum passing mark for the CIE is 40% of the maximum marks (20 marks out of 50). The minimum passing
+mark for the SEE is 35% of the maximum marks (18 marks out of 50). A student shall be deemed to have satisfied
+the academic requirements and earned the credits allotted to each subject/ course if the student secures not less
+than 35% (18 Marks out of 50) in the semester-end examination(SEE), and a minimum of 40% (40 marks out of
+100) in the sum total of the CIE (Continuous Internal Evaluation) and SEE (Semester End Examination) taken
+together.
+Continuous Internal Evaluation (CIE):
+  The Teachers shall choose the types of assignments depending on the requirement of the course and plan to
+attain the Cos and POs. (to have a less stressed CIE, the portion of the syllabus should not be common
+/repeated for any of the methods of the CIE. Each method of CIE should have a different syllabus portion of the
+course). CIE methods /test question paper is designed to attain the different levels of Bloom’s taxonomy as per
+the outcome defined for the course.
+Three Tests each of 20 Marks;
+     1st, 2nd, and 3rd tests shall be conducted after completion of the syllabus of 30-35%,
+      70-75%, and 90-100% of the course/s respectively.
+     Assignments/Seminar/quiz/group discussion /field survey & report presentation/ course
+      project/Skill development activities, suitably planned to attain the COs and POs for a total of
+      40 Marks.
+      If the nature of the courses requires assignments/Seminars/Quizzes/group discussion two
+      evaluation components shall be conducted. If course project/field survey/skill development
+      activities etc then the evaluation method shall be one.
+
+Total CIE marks (out of 100 marks) shall be scaled down to 50 marks
+
+
+Semester End Examination(SEE):
+Theory SEE will be conducted by University as per the scheduled timetable, with common question papers for the
+subject (duration 03 hours)
+     The question paper shall be set for 100 marks. The medium of the question paper shall be
+         English/Kannada). The duration of SEE is 03 hours.
+     The question paper will have 10 questions. Two questions per module. Each question is set for 20
+         marks.The students have to answer 5 full questions, selecting one full question from each module. The
+         student has to answer for 100 marks and marks scored out of 100 shall be proportionally reduced to
+         50 marks.
+     There will be 2 questions from each module. Each of the two questions under a module (with a maximum
+         of 3 sub-questions), should have a mix of topics under that module.
+
+                                                                                                          2
+16-2-2023
+
+Suggested Learning Resources:
+Books (Title of the Book/Name of the author/Name of the publisher/Edition and Year)
+   Text Books:
+     1. Basic Electrical Engineering by D C Kulshreshtha, Tata McGraw Hill, First Edition 2019.
+     2. A text book of Electrical Technology by B.L. Theraja, S Chand and Company, reprint edition 2014.
+
+     Reference Books:
+    1. Basic Electrical Engineering, D. P. Kothari and I. J. Nagrath, Tata McGraw Hill 4th edition, 2019.
+    2. Principles of Electrical Engineering & Electronics by V. K. Mehta, Rohit Mehta, S. Chand and Company
+       Publications, 2nd edition, 2015.
+    3. Electrical Technology by E. Hughes, Pearson, 12th Edition, 2016.
+    4. Electrical and electronic measurements and instrumentation by A K Sawhney, Dhanapat Rai and Co.
+       edition, January 2015
+
+Web links and Video Lectures (e-Resources):
+       www.nptel.ac.in
+
+Activity Based Learning (Suggested Activities in Class)/ Practical Based learning
+     Wherever required, faculty shall demonstrate the concepts through laboratory experiments.
+COs and POs Mapping (Individual teacher has to fill up)
+            PO1   PO2     PO3   PO4     PO5    PO6    PO7    PO8    PO9     PO10   PO11   PO12
+ CO1        3     2       1     0       1      1      1      1      0       0      0      1
+ CO2        3     3       2     1       1      1      0      0      0       0      0      1
+ CO3        3     2       1     1       1      1      1      1      0       0      0      1
+ CO4        3     2       2     1       0      1      1      1      0       0      0      1
+ CO5        3     1       2     0       1      2      1      1      0       0      1      1
+
+
+            Level 3- Highly Mapped, Level 2-Moderately Mapped, Level 1-Low Mapped, Level 0- Not Mapped
+
+
+
+
+                                                                                                           3
+

@@ -1,0 +1,484 @@
+// CampusShelf — Integrated Academic Digital Library & Book Exchange System
+// SQLite does not support Prisma enums; all status fields are validated strings (zod + constants in src/server/constants.ts).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id               String   @id @default(cuid())
+  loginId          String   @unique // USN for students, Staff ID (LIB..) for librarians, Admin ID (ADM..) for admins
+  email            String   @unique
+  passwordHash     String
+  name             String
+  role             String   @default("STUDENT") // STUDENT | LIBRARIAN | ADMIN
+  active           Boolean  @default(true)
+  resetToken       String?
+  resetTokenExpiry DateTime?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  studentProfile    StudentProfile?
+  borrowings        Borrowing[]
+  issuedBorrowings  Borrowing[]             @relation("IssuedBy")
+  reservations      Reservation[]
+  reservationDecision Reservation[]        @relation("ReservationDecidedBy")
+  savedBooks        SavedBook[]
+  purchaseRequests  BookPurchaseRequest[]
+  purchaseDecisions BookPurchaseRequest[]   @relation("PurchaseDecidedBy")
+  exchangeRequests  BookExchangeRequest[]
+  exchangeDecisions BookExchangeRequest[]   @relation("ExchangeDecidedBy")
+  notifications     Notification[]
+  uploadedResources DigitalResource[]       @relation("UploadedBy")
+  verifiedResources DigitalResource[]       @relation("ResourceVerifiedBy")
+  resourceReviews   ResourceReview[]
+  savedResources    SavedResource[]
+  guidedProjects    StudentProject[]
+  auditLogs         AuditLog[]
+  savedKnowledgeArticles SavedKnowledgeArticle[]
+}
+
+model StudentProfile {
+  id          String @id @default(cuid())
+  userId      String @unique
+  user        User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  usn         String @unique
+  departmentId String
+  department  Department @relation(fields: [departmentId], references: [id])
+  semester    Int
+}
+
+model Department {
+  id   String @id @default(cuid())
+  code String @unique
+  name String
+  description String?
+  hasVerifiedData Boolean @default(true) // false = no verified academic data yet (shown honestly in UI)
+  dataNote String? // honest note about data coverage, shown in UI
+
+  students       StudentProfile[]
+  subjects       Subject[]
+  books          Book[]
+  resources      DigitalResource[]
+  questionPapers QuestionPaper[]
+  projects       StudentProject[]
+}
+
+model Subject {
+  id           String  @id @default(cuid())
+  code         String? @unique // official VTU subject code where published (e.g. BCS304); null when VTU has not published a code
+  name         String
+  scheme       String  @default("2022 Scheme") // VTU academic scheme this subject belongs to
+  departmentId String
+  department   Department @relation(fields: [departmentId], references: [id])
+  semester     Int
+
+  // verified academic metadata (from official VTU scheme/syllabus documents)
+  credits       Int?
+  cieMarks      Int?
+  seeMarks      Int?
+  examHours     String?
+  hoursText     String? // e.g. "3L+0T+2P"
+  courseType    String? // THEORY | LABORATORY | INTEGRATED
+  courseCategory String? // PCC | IPCC | PCCL | ESC | AEC | SEC | MC | BSC ...
+  modulesJson   String? // JSON [{ n, summary, hours? }] extracted from the official syllabus
+  addaModulesJson String? // JSON [{ n, name?, description? }] module outline shared on VTU Adda (labelled community source, used only when the official syllabus has no per-course detail)
+  textbooksJson String? // JSON [string]
+  referencesJson String? // JSON [string]
+  cloJson       String? // JSON [string] course learning objectives
+  webLinksJson  String? // JSON [string] official e-resource links listed in the syllabus
+  syllabusPdfUrl String? // official syllabus/scheme PDF (verified)
+  syllabusSourceName String?
+  sourceName    String? // data source label, e.g. "VTU – Official University Source"
+  sourceUrl     String?
+  alsoOfferedTo String? // comma-separated department codes that also take this subject (shared courses)
+  codeAliases String? // comma-separated legacy/alternate spellings that must resolve to this official record (e.g. BPWKS206 -> BPWSK206)
+  verificationStatus String @default("VERIFIED") // VERIFIED | NEEDS_VERIFICATION
+  lastChecked   DateTime?
+
+  books          Book[]
+  resources      DigitalResource[]
+  questionPapers QuestionPaper[]
+}
+
+model Category {
+  id   String @id @default(cuid())
+  name String @unique
+
+  books Book[]
+}
+
+model Book {
+  id           String  @id @default(cuid())
+  searchText   String  @default("") // lowercased title+author+isbn+subject+category for case-insensitive search on SQLite
+  title        String
+  author       String
+  isbn         String? @unique
+  coverImage   String? // local path under /public/covers for genuine publisher covers
+  coverSource  String? // where the verified cover came from, e.g. "Open Library Covers API" / "Google Books API"
+  coverIsbn    String? // the ISBN whose cover was actually fetched (may be another printing of the same work)
+  publisher    String
+  edition      String?
+  publishedYear String?
+  isbn10       String?
+  googleVolumeId String? @unique
+  previewStatus String? // FULL_PREVIEW | LIMITED_PREVIEW | INFO_ONLY | NO_PREVIEW
+  infoLink     String?
+  previewLink  String?
+  pendingClassification Boolean @default(false)
+  description  String
+  categoryId   String
+  category     Category @relation(fields: [categoryId], references: [id])
+  subjectId    String?
+  subject      Subject? @relation(fields: [subjectId], references: [id])
+  departmentId String?
+  department   Department? @relation(fields: [departmentId], references: [id])
+  shelfLocation String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  // digital availability (Section 8 statuses — never invent a PDF URL)
+  digitalStatus String @default("SOFT_COPY_NOT_AVAILABLE") // READ_ONLINE | ACCESS_VIA_PUBLISHER | PREVIEW_AVAILABLE | SOFT_COPY_NOT_AVAILABLE | DIGITAL_ACCESS_RESTRICTED
+  digitalUrl    String?
+  digitalNote   String?
+  digitalLicense String?
+  digitalExpiresAt DateTime?
+  digitalResourceId String?
+  digitalUnavailableReason String?
+
+  // provenance + demo inventory
+  sourceName    String? // bibliographic source, e.g. "VTU 2022 Scheme Syllabus (Official)"
+  sourceUrl     String?
+  verificationStatus String @default("VERIFIED") // VERIFIED | NEEDS_VERIFICATION
+  lastChecked   DateTime?
+  isDemoInventory Boolean @default(true) // copy quantities are demo values until authorised college records are supplied
+
+  // catalogue curation: non-book records (syllabus exercise text, incomplete
+  // bibliographic fragments) stay in the database with their physical copies
+  // but are not shown in the public Explore Books catalogue
+  catalogueHidden Boolean @default(false)
+
+  copies       BookCopy[]
+  borrowings   Borrowing[]
+  reservations Reservation[]
+  savedBy      SavedBook[]
+  exchangeOffers   BookExchangeRequest[] @relation("ExchangeOffered")
+  exchangeRequests BookExchangeRequest[] @relation("ExchangeRequested")
+}
+
+model BookCopy {
+  id              String @id @default(cuid())
+  bookId          String
+  book            Book @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  accessionNumber String @unique
+  status          String @default("AVAILABLE") // AVAILABLE | ISSUED | RESERVED | DAMAGED | LOST
+  conditionNote   String?
+  createdAt       DateTime @default(now())
+
+  borrowings Borrowing[]
+}
+
+model Borrowing {
+  id         String  @id @default(cuid())
+  copyId     String
+  copy       BookCopy @relation(fields: [copyId], references: [id])
+  bookId     String
+  book       Book @relation(fields: [bookId], references: [id])
+  userId     String
+  user       User @relation(fields: [userId], references: [id])
+  issuedById String?
+  issuedBy   User? @relation("IssuedBy", fields: [issuedById], references: [id])
+  issueDate  DateTime @default(now())
+  dueDate    DateTime
+  returnDate DateTime?
+  status     String @default("ACTIVE") // ACTIVE | RETURNED
+  renewals   Int @default(0)
+  notes      String?
+}
+
+model Reservation {
+  id          String  @id @default(cuid())
+  bookId      String
+  book        Book @relation(fields: [bookId], references: [id])
+  userId      String
+  user        User @relation(fields: [userId], references: [id])
+  status      String @default("PENDING") // PENDING | APPROVED | READY | FULFILLED | REJECTED | CANCELLED
+  copyId      String?
+  note        String?
+  decidedById String?
+  decidedBy   User? @relation("ReservationDecidedBy", fields: [decidedById], references: [id])
+  requestedAt DateTime @default(now())
+  decidedAt   DateTime?
+}
+
+model SavedBook {
+  id     String @id @default(cuid())
+  userId String
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  bookId String
+  book   Book @relation(fields: [bookId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, bookId])
+}
+
+model SavedResource {
+  id         String @id @default(cuid())
+  userId     String
+  user       User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  resourceId String
+  resource   DigitalResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, resourceId])
+}
+
+model BookPurchaseRequest {
+  id        String  @id @default(cuid())
+  userId    String
+  user      User @relation(fields: [userId], references: [id])
+  title     String
+  author    String
+  isbn      String?
+  subject   String
+  reason    String
+  status    String @default("PENDING") // PENDING | APPROVED | REJECTED
+  adminNote String?
+  decidedById String?
+  decidedBy User? @relation("PurchaseDecidedBy", fields: [decidedById], references: [id])
+  createdAt DateTime @default(now())
+  decidedAt DateTime?
+}
+
+model BookExchangeRequest {
+  id              String  @id @default(cuid())
+  userId          String
+  user            User @relation(fields: [userId], references: [id])
+  offeredBookId   String
+  offeredBook     Book @relation("ExchangeOffered", fields: [offeredBookId], references: [id])
+  requestedBookId String?
+  requestedBook   Book? @relation("ExchangeRequested", fields: [requestedBookId], references: [id])
+  note            String?
+  status          String @default("PENDING") // PENDING | APPROVED | REJECTED | COMPLETED
+  decidedById     String?
+  decidedBy       User? @relation("ExchangeDecidedBy", fields: [decidedById], references: [id])
+  decidedAt       DateTime?
+  createdAt       DateTime @default(now())
+}
+
+model DigitalResource {
+  id           String  @id @default(cuid())
+  title        String
+  description  String
+  type         String // NOTES | EBOOK | PDF | PPT | LAB_MANUAL | QUESTION_PAPER | REFERENCE_LINK | PROJECT_DOC | JOURNAL | SYLLABUS
+  departmentId String
+  department   Department @relation(fields: [departmentId], references: [id])
+  semester     Int
+  subjectId    String?
+  subject      Subject? @relation(fields: [subjectId], references: [id])
+  module       String?
+  link         String
+  uploadedById String
+  uploadedBy   User @relation("UploadedBy", fields: [uploadedById], references: [id])
+  status       String @default("PENDING") // PENDING | APPROVED | REJECTED | ARCHIVED
+  verifiedById String?
+  verifiedBy   User? @relation("ResourceVerifiedBy", fields: [verifiedById], references: [id])
+  verifiedAt   DateTime?
+  reviewNote   String?
+  views        Int @default(0)
+  isSample     Boolean @default(false) // true = clearly-labelled sample record (no live file hosted)
+  createdAt    DateTime @default(now())
+
+  // provenance + link verification
+  sourceName   String? // e.g. "VTU – Official University Source" | "VTU Adda – Independent Academic Resource"
+  sourceUrl    String?
+  documentType String? // EXTERNAL_PDF | EXTERNAL_PAGE | FOLDER_PAGE
+  scheme       String? // VTU academic scheme for scheme-level documents without a subject row (e.g. "2022 Scheme")
+  subjectCode  String? // official VTU subject code for documents whose course has no Subject row yet (e.g. 2025-scheme courses)
+  verificationStatus String @default("VERIFIED") // VERIFIED | NEEDS_VERIFICATION
+  lastChecked  DateTime?
+
+  reviews ResourceReview[]
+  savedBy SavedResource[]
+}
+
+model ResourceReview {
+  id         String @id @default(cuid())
+  resourceId String
+  resource   DigitalResource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  reviewerId String
+  reviewer   User @relation(fields: [reviewerId], references: [id])
+  decision   String // APPROVED | REJECTED | ARCHIVED
+  comment    String?
+  createdAt  DateTime @default(now())
+}
+
+model QuestionPaper {
+  id           String @id @default(cuid())
+  title        String
+  subjectId    String
+  subject      Subject @relation(fields: [subjectId], references: [id])
+  departmentId String
+  department   Department @relation(fields: [departmentId], references: [id])
+  semester     Int
+  year         Int? // examination year when verified; null = Not Available (do not invent)
+  scheme       String
+  examType     String // FINAL (previous examination paper) | MODEL (official model paper) | INTERNAL (college-shared)
+  examSession  String? // examination session e.g. "DEC/JAN" or "JUNE/JULY"; null = Not Available
+  source       String @default("COLLEGE_SHARED") // VTU_OFFICIAL | VTU_ADDA | COLLEGE_SHARED
+  topics       String // comma-separated historical topics (empty when not known — never invented)
+  link         String // document URL when verified; "" when the paper is not available online
+  isSample     Boolean @default(false) // true = clearly-labelled sample record
+
+  // provenance + link verification (Section 9/10/11)
+  sourceName   String? // display label e.g. "VTU – Official University Source"
+  sourceUrl    String? // the page the record was indexed from / official index
+  documentType String @default("EXTERNAL_PDF") // EXTERNAL_PDF | EXTERNAL_PAGE | FOLDER_PAGE | RESTRICTED | MISSING
+  setNumber    String? // model-paper set label when published (kept verbatim)
+  downloadAllowed Boolean @default(false)
+  verificationStatus String @default("VERIFIED") // VERIFIED | OFFICIAL_LINK_BROKEN | NEEDS_VERIFICATION | UNVERIFIED
+  lastChecked  DateTime?
+  createdAt    DateTime @default(now())
+}
+
+model StudentProject {
+  id           String @id @default(cuid())
+  title        String
+  abstract     String
+  departmentId String
+  department   Department @relation(fields: [departmentId], references: [id])
+  academicYear String
+  category     String? // project category e.g. Web, IoT, Machine Learning
+  technologies String
+  guideId      String
+  guide        User @relation(fields: [guideId], references: [id])
+  teamMembers  String?
+  link         String?
+  isSample     Boolean @default(false) // true = clearly-labelled sample project record
+  status       String @default("PENDING") // PENDING | APPROVED | REJECTED
+  createdAt    DateTime @default(now())
+}
+
+// Publicly available external project references shown in the Project Archive gallery.
+// These are NOT college submissions — every record links to its original public source.
+model ArchiveProject {
+  id              String   @id @default(cuid())
+  title           String   @unique
+  summary         String   // short original summary written from the verified source
+  departmentsJson String   // JSON array of canonical archive department codes, e.g. ["cse"] or ["ece","eee"]
+  academicYear    String   // canonical academic year (e.g. "2024–25"), "Year Not Specified", or the source-verbatim period for multi-year ranges
+  technologies    String   @default("") // comma-separated; only technologies the source confirms
+  creators        String?  // authors/contributors as publicly listed by the source
+  institution     String?  // institution stated by the source, when mentioned
+  originalDepartment String? // original department/programme stated by the source, when available (kept separate from CampusShelf tags)
+  status          String?  // only when the source states it, e.g. "In Progress"
+  eventYear       String?  // separate metadata for hackathon/event projects (e.g. "2025") — never converted into an academic year
+  verificationStatus String @default("VERIFIED") // VERIFIED | NEEDS_VERIFICATION — source link checked
+  sourceLabel     String   @default("GitHub")
+  sourceUrl       String
+  notes           String?  // extra source-confirmed context (course, classification, period)
+  sortOrder       Int      @default(0)
+  createdAt       DateTime @default(now())
+
+  @@index([academicYear])
+}
+
+
+model RecentlyViewed {
+  id        String   @id @default(cuid())
+  userId    String
+  itemType  String // BOOK | RESOURCE | PAPER
+  itemId    String
+  title     String
+  viewedAt  DateTime @default(now())
+
+  @@unique([userId, itemType, itemId])
+  @@index([userId, viewedAt])
+}
+
+model Notification {
+  id     String  @id @default(cuid())
+  userId String
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title  String
+  message String
+  type   String @default("INFO") // INFO | SUCCESS | WARNING | DUE_APPROACHING | OVERDUE
+  refId  String?
+  read   Boolean @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([userId, read])
+}
+
+model LibrarySettings {
+  id                  String  @id @default("settings")
+  borrowLimit         Int     @default(4)
+  loanDays            Int     @default(14)
+  maxRenewals         Int     @default(2)
+  reservationLimit    Int     @default(3)
+  reservationHoldDays Int     @default(3)
+  finePerDay          Int     @default(5)
+  exchangeEnabled     Boolean @default(true)
+  holidayBorrowLimit  Int?
+  holidayReturnRule   String?
+  maxFine             Int?
+  openingHours        String?
+  holidayNotices      String?
+  knowledgeLastUpdatedAt DateTime?
+  knowledgeLastAttemptAt DateTime?
+  knowledgeLastStatus    String?
+  knowledgeLastError     String?
+  knowledgeLastFetchedCount Int?
+  knowledgeLastWindowFrom DateTime?
+  knowledgeLastWindowTo   DateTime?
+  updatedAt           DateTime @updatedAt
+}
+
+model AuditLog {
+  id     String  @id @default(cuid())
+  userId String?
+  user   User?   @relation(fields: [userId], references: [id])
+  action String
+  detail String
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+}
+
+model KnowledgeArticle {
+  id           String   @id @default(cuid())
+  title        String
+  summary      String
+  category     String
+  sourceName   String
+  sourceUrl    String
+  canonicalUrl String?  @unique
+  imageUrl     String?
+  publishedAt  DateTime
+  isBriefing   Boolean  @default(false)
+  verified     Boolean  @default(true)
+  createdById  String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  savedBy     SavedKnowledgeArticle[]
+
+  @@index([category, verified])
+  @@index([publishedAt])
+}
+
+model SavedKnowledgeArticle {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  articleId String
+  article   KnowledgeArticle @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([userId, articleId])
+}

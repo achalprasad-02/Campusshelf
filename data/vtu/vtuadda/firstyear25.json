@@ -1,0 +1,1914 @@
+{
+ "branch": "firstyear25",
+ "sourceName": "VTU Adda – Independent Academic Resource",
+ "sourceSiteUrl": "https://vtuadda.com",
+ "retrievedAt": "2026-12-04T01:57:22+00:00",
+ "subjects": [
+  {
+   "code": "1BMATC101",
+   "pageUrl": "https://vtuadda.com/subject/1BMATC101",
+   "name": "Differential Calculus And Linear Algebra: CV Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1q_4rogT4NDs9JHHqSUv4CXrzCsM5EX3k/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1q_LdhZANrn7szBfAiDA6M9JueqHL3hOr/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qUUZo6khRHkWZPm2BIHNPKXZH5w4428m/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qXXpojq2_EQ44pIiI2a0NO1luj5ARl6M/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qUinUN9MuBMrL0MYuHNvhyt6ZOrpEVaD/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "Model Paper Solutions 1",
+     "url": "https://drive.google.com/file/d/1il-wmsF5rR6mxuuHhEoJ2j9mWPFf0g2k/view?usp=drivesdk",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BMATE101",
+   "pageUrl": "https://vtuadda.com/subject/1BMATE101",
+   "name": "Differential Calculus And Linear Algebra: EEE stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1YkhCE-GXdy5q7RD5QAqj3174_bixhSYd/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qbk6L2ym0Szj2P58HyUInz8JySlRJ7gJ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qbjWuuNWx9bsAqszkAhNlD-Gcg68MQxL/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qbNMBH7kRuoA3GntqpAHwKVWsi7nsUl0/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qcUSeLuVb6rGxMgwZmkYpkYbvdT27m4h/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BMATM101",
+   "pageUrl": "https://vtuadda.com/subject/1BMATM101",
+   "name": "Differential Calculus and Linear Algebra: ME Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "BANK 1",
+       "url": "https://drive.google.com/file/d/1mHq_wiHsbhif_nd9Nu6w8hZNZwvrVChy/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BMATS101",
+   "pageUrl": "https://vtuadda.com/subject/1BMATS101",
+   "name": "Calculus and Linear Algebra: CSE Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1_GBSCMoMgf2Es3zHpgSdV9m5A0ataSTk/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/11oJXTospSslvE75OHvkHtKPIFIIgsKY-/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1LPqxasxfmywvducQTKeHYLeUxZU5LC3Y/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1iFSvF3Vtis8DavAgpGtnnOK7wGpM2zMF/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1LQ5ST3u4FdN-JlCPX5fR8hU3P5PgBsat/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1LvJGLeSf_Ewq6VZ_xotrkwA6d-enwjK1/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1LR5ttiwGVZ7Qo0QK9Kk1Byd9j7aqbrvZ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1GASP9hQiiTkRtlDfAMq9YOqovQBbN1FP/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1LTye0sJV-rK1M5wO4EWlnYOSedUzjc7W/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1rK3BpGAPDO8pJMb4knB7_4ambxndTBYo/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1LYjwyWoYN16WeZtstcvW894h4zkyzpGE/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "BANK 1",
+       "url": "https://drive.google.com/file/d/10bddnceaCPxVPh6zaV6WP3qIJ5BiAzCo/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BPLC105B-205B",
+   "pageUrl": "https://vtuadda.com/subject/1BPLC105B-205B",
+   "name": "PYTHON PROGRAMMING",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NQFyArD7FmJ2km7_v_sEc_hEcephunV1/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NXs9VC_sVv_JIqpZF9ag9AqgAGCNOc_c/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NcUbWhkofI-afUhIN3LrA7YGUJ1afIek/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NherFSJoIby2fiLceQGfImXmSnmiUogT/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "Model Paper Solutions 1",
+     "url": "https://drive.google.com/file/d/1JGImJgaJtxwAU2_KwQsbbeh_m9kORKra/view?usp=drivesdk",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BPLC205E-105E",
+   "pageUrl": "https://vtuadda.com/subject/1BPLC205E-105E",
+   "name": "INTRODUCTION TO C PROGRAMMING",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "Model Question Paper Solutions",
+     "url": "https://drive.google.com/file/d/190Gq6B2Vc3-ncD5EoRLTkCRJDbreC6a0/view?usp=drivesdk",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 6,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BAIA103",
+   "pageUrl": "https://vtuadda.com/subject/1BAIA103",
+   "name": "Introduction to AI and its Applications",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qz0YqqjT9cyVCeg50xmHmO2OeXBBntIL/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1Xj6-jHmwsUDGirTQd2enxpOpzChMGXWd/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ymY8hYoIsrZEqoWomD3sOONAszRDUv15/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1C2xIivi48gcXfTGsSvWvPbG237sif4T1/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1O6WqcBfDZJwQ1rfmZXrU0Ui3JaEAHqRX/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Ymm9Fs0ht85pGaaQXOf4Y3jCvQzZvtVx/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1O9ae2qj_rNGezX0niFopSHH5RhTZ_r1W/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1YHe4G3rvS6eU_w7B7dlzh2-Q3zMuMG0F/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1OC_Klv7arYDDMI1hE6cxzBIgywwifvFR/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1g5oY284pSYBLI5z4XpWwpOBOoNg1bIeh/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "QUESTION BANK 1",
+       "url": "https://drive.google.com/file/d/1XynkK2IBTbOODWEVTmRe_qFzde1awIkg/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 7,
+     "moduleName": "model papers answers",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "model paper 1",
+       "url": " https://drive.google.com/file/d/13vMaix9BXWbWKOgH0t4hdlAF7I8vPMx1/view?usp=drive_link",
+       "httpStatus": 0
+      },
+      {
+       "label": "model paper 2",
+       "url": "https://drive.google.com/file/d/1T46rbHIWNhgHFI5hRDWkkyT9BF7jFKEE/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 7,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "1BCEDS103",
+   "pageUrl": "https://vtuadda.com/subject/1BCEDS103",
+   "name": "Computer Aided Engineering and Drawing",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/10NYadWiSBiomhldKftw9d6DopZK4VQJy/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/10gep6mG715I6x4hCMavHMSCSl2hCMVBw/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/10olkePOONNYEnj99T577HvKIdq7pKTyW/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/10YgoNoMuAa1mcgyx9HtDgWkkY9WDcPUl/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "QUESTION BANK 1",
+       "url": "https://drive.google.com/file/d/1laPX7TuXxGH_nV4RD997B8MWbaJcXDPm/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BEIT105",
+   "pageUrl": "https://vtuadda.com/subject/1BEIT105",
+   "name": "Programming in C",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1vqBqPHD87AQ6EuTsnlLJ8xtA4fJfsUFJ/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/13jvYjbf7qdb_pr3pInv-1xbasJmPM3Wr/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1LC54qjRfmkRqxUPwRhuGwtpqL_lF5cUQ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1YsF_onaLP3VMfF_Q_0V6u69IXezrv2ia/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1x-I9Sgi8-Ojeg-WC74aamIqOf4oBhZGD/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1LG6LpBKMTMIDh9ZF-cSx1wtO-zOIuIKh/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1fXEVzz55S4fUZ3nN102IZNrNz4P222Mk/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1LGhdInOABTVKy80dtrYXkesy0V3u3_0f/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1pTm0w08HQvE1aG4DiaYmj4n9Jtptbb4P/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/14TEflbA5YJb40rhkRfyti-MapkiB5ZIO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Y3IEiSDhiNSVvz-d-quXCK2EdgvHbUCe/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "MODEL PAPER ANSWERS",
+     "url": "https://drive.google.com/file/d/1dls72X3ad-wjbaxyvKZbULD9Vg5BAh_x/view?usp=drivesdk",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BESC104A-204A",
+   "pageUrl": "https://vtuadda.com/subject/1BESC104A-204A",
+   "name": "Building Sciences & Mechanics",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1cw_M847JTyWcrrRJwXXSFCFC6B7qvgER/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/10RgTX8kI9lszeCcYhCZx-aUNCncnjgPD/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/11FRGZh1eFQPerUDmNU47uuOJJmuV4fX1/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1i_enfC6LeXP4gf7W1to1dgZOEd0pH4lP/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hAoPWJLmJ7kQhccDSYLq1_DwDscjZlNc/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BESC104B-204B",
+   "pageUrl": "https://vtuadda.com/subject/1BESC104B-204B",
+   "name": "Introduction to Electrical Engineering",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "Elective ",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1EGmRJ684v_2m7413xEwOnZAcSX7q_bZl/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1VsFCGwYblGvR9tv40bMFO9dZVirIkelH/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1uDLurpNtWRszgihX_eRZq8mELAov7oqk/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1UwNzX3K-SYw32ysPr-aIkIHo0Hc8FQSM/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1-57x0KdN_zWwaU4L5uZK_BNKxhviU6c8/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BESC104C-204C",
+   "pageUrl": "https://vtuadda.com/subject/1BESC104C-204C",
+   "name": "Introduction to Electronics & Communication Engineering",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1jzZbTaxpLxkmhZzZaGEnNA-Pxt99EFMz/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1f6VPHSNxljgDkrK3-xz2q39SwMTVfAMk/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1B3JcxnBu7hGricgFRkjkB6RqrmG2ioSM/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1cEE-Ziyo6OrUasbiL3s6fanKKNgdlZTo/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1LPoul2xfEqMmAeYWK8yA9BI6l8je55kj/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1wL6oppur-9ibuIgYky2wa2ptkSoeT6hi/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1nGzlr156AE7IgvYbXlHufpzawpWs5Xd6/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1UUfJ6uenIMeedo-izLXuPJ9WVf9sVDAu/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/106bZvQva5NXw0QvIFgJIFGV9ns97cny2/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1ibbEmjIDGtPOXy2dn09o2RsF0qQG65rh/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1LNUz5e-T6sWfViJGAoemZXtjrcnJgIrq/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Question bank",
+       "url": "https://drive.google.com/file/d/1ikwnTRgAm2JdGj_xs6pQgcFqnGUFdMkH/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "MODEL PAPER ANSWERS",
+     "url": "https://drive.google.com/file/d/16iPLdjC3q_i4n3qqQQQZRv92dEMMii6h/view?usp=drivesdk",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 6,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BESC104D-204D",
+   "pageUrl": "https://vtuadda.com/subject/1BESC104D-204D",
+   "name": "Introduction to Mechanical Engineering",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "Elective ",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1dG_f1at2uJV2qIQCQdKERs5KIYYlTQ74/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/17MA-gXSOlp5kAXYReLznoDuWDUaowdyi/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/10Nssn2vsHhnewFiLM7A6VEaEbBNinTw8/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1misNiSMHfqSYD1Y2n7FL9ruHfGJbdsi1/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/13CSOUquBhGSeTeGndvTJC_XPj654Ridr/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1yxCgHzC087U0SDyj3wWJh3qcSy0ux1ay/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "QUESTION BANK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "BANK 1",
+       "url": "https://drive.google.com/file/d/1t3FJ7z9yJpKDEvMpE49pzJoP6_VmjB54/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "model paper answers",
+     "url": "https://drive.google.com/file/d/19FGd0FNdT9ooJL7KyeGloo4x3iF-gpYl/view?usp=sharing",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 1,
+    "modules": 6,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BPSP105",
+   "pageUrl": "https://vtuadda.com/subject/1BPSP105",
+   "name": "Problem Solving Through Programming",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/113BWJ0lVBOqIjfsDFNqUNu7e73hqSZMl/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1165rCwMzqCWhwCZSw6JQ6kAueihc_oBu/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/11AP8F5AfFi00Ua3UZV2PrMHtB3iGBT0p/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/119VCOhqjv6gpsKoi9ivxCHqudbkmIG0U/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BKBK109",
+   "pageUrl": "https://vtuadda.com/subject/1BKBK109",
+   "name": "Balake Kannada",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "TEXT BOOK  1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "BOOK 1",
+       "url": "https://drive.google.com/file/d/19Ay-m7sLwta6qz57kRcJ_KJyu5iENrtm/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BKSK109",
+   "pageUrl": "https://vtuadda.com/subject/1BKSK109",
+   "name": "Samskrutika Kannada",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "TEXT BOOK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "TEXT BOOK 1",
+       "url": "https://drive.google.com/file/d/1oQ46CzCA1DWc835nqYx8g11XU3eI1Hs-/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [
+    {
+     "label": "SK 1",
+     "url": "https://drive.google.com/file/d/13G7USaFdJjA8BMde1eTZK8C9qCekgLqi/view?usp=drive_link",
+     "httpStatus": 200
+    },
+    {
+     "label": "SK 2",
+     "url": "https://drive.google.com/file/d/1jqR6QqVkrZ55IhMEVcjNDhlOJANUuwrf/view?usp=drive_link",
+     "httpStatus": 200
+    }
+   ],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 2,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "1BESD104E-204E",
+   "pageUrl": "https://vtuadda.com/subject/1BESD104E-204E",
+   "name": "Essentials of Information Technology",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BIOTL158",
+   "pageUrl": "https://vtuadda.com/subject/1BIOTL158",
+   "name": "Innovation and Design Thinking Lab (Project-based learning)",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BMATC201",
+   "pageUrl": "https://vtuadda.com/subject/1BMATC201",
+   "name": "Differential Calculus and Numerical Methods: CV Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BMATE201",
+   "pageUrl": "https://vtuadda.com/subject/1BMATE201",
+   "name": "Calculus, Laplace Transform And Numerical Techniques: EEE stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BMATM201",
+   "pageUrl": "https://vtuadda.com/subject/1BMATM201",
+   "name": "Multivariable Calculus and Numerical Methods: ME Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BMATS201",
+   "pageUrl": "https://vtuadda.com/subject/1BMATS201",
+   "name": "Numerical Methods: CSE Stream",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "1BPRD252",
+   "pageUrl": "https://vtuadda.com/subject/1BPRD252",
+   "name": "Interdisciplinary Project-eased Learning",
+   "semester": 1,
+   "scheme": "2025 scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "firstyear25"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  }
+ ]
+}

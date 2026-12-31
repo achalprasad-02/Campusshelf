@@ -1,0 +1,423 @@
+{
+ "scheme": "2025 Scheme",
+ "sourceName": "VTU Adda – Independent Academic Resource",
+ "retrievedAt": "2026-12-04T00:07:55+00:00",
+ "note": "2025 scheme applies to first-year students from 2025-26; higher-semester data not yet published. The branch page groups its 20 listed subjects under a single semester bucket labelled \"1st & 2nd Semester\" (semesterNames: {\"1\": \"1st & 2nd Semester\"}); every subject record carries semester=1 on the page. No Physics/Chemistry cycle tags exist on the page (cycle=null); stream specialisation appears inside subject names instead.",
+ "cataloguePageUrl": "https://vtuadda.com/branch/firstyear25",
+ "cataloguePageTitle": "VTU First Year 2025 Notes & Resources | vtuadda",
+ "branchMeta": {
+  "id": "firstyear25",
+  "name": "First Year 2025",
+  "scheme": "2025 scheme",
+  "description": "Common subjects for all branches under the 2025 scheme.",
+  "semesterNames": {
+   "1": "1st & 2nd Semester"
+  }
+ },
+ "subjects": [
+  {
+   "code": "1BMATC101",
+   "name": "Differential Calculus And Linear Algebra: CV Stream",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BMATC101",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BMATE101",
+   "name": "Differential Calculus And Linear Algebra: EEE stream",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BMATE101",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BMATM101",
+   "name": "Differential Calculus and Linear Algebra: ME Stream",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BMATM101",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BMATS101",
+   "name": "Calculus and Linear Algebra: CSE Stream",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BMATS101",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BPLC105B-205B",
+   "name": "PYTHON PROGRAMMING",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BPLC105B-205B",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BPLC205E-105E",
+   "name": "INTRODUCTION TO C PROGRAMMING",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 4,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BPLC205E-105E",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BAIA103",
+   "name": "Introduction to AI and its Applications",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BAIA103",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BCEDS103",
+   "name": "Computer Aided Engineering and Drawing",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BCEDS103",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BCHEE102-202",
+   "name": "Applied Chemistry for Emerging Electronics and Futuristic Devices (EEE ECE)",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BCHEE102-202",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BCHEM102-202",
+   "name": "Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems (ME)",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BCHEM102-202",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BCHES102-202",
+   "name": "Applied Chemistry for Smart Systems (CSE)",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BCHES102-202",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BEIT105",
+   "name": "Programming in C",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BEIT105",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BESC104A-204A",
+   "name": "Building Sciences & Mechanics",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BESC104A-204A",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BESC104B-204B",
+   "name": "Introduction to Electrical Engineering",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BESC104B-204B",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BESC104C-204C",
+   "name": "Introduction to Electronics & Communication Engineering",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BESC104C-204C",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BESC104D-204D",
+   "name": "Introduction to Mechanical Engineering",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BESC104D-204D",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BPHYS102-202",
+   "name": "Quantum Physics and Applications (CSE stream)",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": true,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BPHYS102-202",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BPSP105",
+   "name": "Problem Solving Through Programming",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 3,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BPSP105",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BKBK109",
+   "name": "Balake Kannada",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 1,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": false,
+   "pageUrl": "https://vtuadda.com/subject/1BKBK109",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  },
+  {
+   "code": "1BKSK109",
+   "name": "Samskrutika Kannada",
+   "semester": 1,
+   "semesterLabel": "1st & 2nd Semester",
+   "cycle": null,
+   "credits": 1,
+   "tags": [
+    "2025 scheme",
+    "First Year 2025"
+   ],
+   "branchSlugs": [
+    "firstyear25"
+   ],
+   "hasOfficialModelPaperPdf": false,
+   "hasModelPaperSolutionsOnSite": true,
+   "pageUrl": "https://vtuadda.com/subject/1BKSK109",
+   "pageVerifiedHttpStatus": 200,
+   "catalogueSourceUrl": "https://vtuadda.com/branch/firstyear25"
+  }
+ ],
+ "subjectPageVerification": {
+  "checked": 20,
+  "http200": 20
+ }
+}

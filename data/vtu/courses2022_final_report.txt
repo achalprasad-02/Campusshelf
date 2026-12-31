@@ -1,0 +1,62 @@
+courses2022_final report 2026-12-04
+total courses: 304
+  name             304
+  semester         299
+  credits          156
+  cieMarks         163
+  seeMarks         148
+  hoursText        185
+  courseType       304
+  courseCategory   74
+  modules          47
+  textbooks        23
+  references       21
+  clo              3
+  webLinks         34
+  syllabusPdfUrl   38
+full_detail records: 42
+notes:
+name recovered from elective list: BAI306D -> Python Programming for Data Science
+name sanitized: BAI786 -> Major Project Phase-II
+dropped code without any recoverable name: BAI801B
+dropped online open-elective placeholder (no published title): BAI801C
+dropped code without any recoverable name: BAI801D
+dropped online open-elective placeholder (no published title): BAI802A
+dropped code without any recoverable name: BAI802B
+dropped: unsalvageable name for BAI802D
+name sanitized: BAI803 -> Internship (Industry/Research) (14 - 20 weeks)
+name sanitized: BCS755B -> Introduction to Algorithms
+name sanitized: BXX358x -> Course – III
+name recovered from elective list: BYOK359 -> Yoga
+name recovered from elective list: BYOK459 -> Yoga
+name recovered from elective list: BYOK559 -> Yoga
+name recovered from elective list: BYOK658 -> Yoga
+name sanitized: BCS358x -> Course - III
+name replaced from elective list after sanitize: BCS755D
+name sanitized: BCS786 -> Major Project Phase-II
+dropped code without any recoverable name: BCS801B
+dropped online open-elective placeholder (no published title): BCS801C
+dropped code without any recoverable name: BCS801D
+dropped online open-elective placeholder (no published title): BCS802A
+dropped code without any recoverable name: BCS802B
+dropped: unsalvageable name for BCS802D
+name sanitized: BCS803 -> Internship (Industry/Research) (14 - 20 weeks)
+dropped code without any recoverable name: BIDTK158
+dropped code without any recoverable name: BESCK104B
+dropped code without any recoverable name: BESCK104C
+name sanitized: BESCK145E -> Introduction to C Programming
+dropped code without any recoverable name: BESCK201A
+name sanitized: BESCK202 -> Introduction to Electrical Engineering and
+dropped code without any recoverable name: BESCK202B
+dropped code without any recoverable name: BESCK203C
+dropped code without any recoverable name: BESCK204A
+name sanitized: BESCK204B -> Introduction to Electrical Engineering and
+dropped code without any recoverable name: BESCK204C
+name sanitized: BESCK204D -> Introduction to Mechanical Engineering
+name sanitized: BESCK204E -> Introduction to C Programming
+name sanitized: BESCK205E -> Introduction to C Programming
+name sanitized: BESCK245E -> Introduction to C Programming
+sample BPOPS103: kind=full_detail modules=5 tb=1 refs=2 cat=ESC credits=3
+sample BMATS101: kind=full_detail modules=5 tb=3 refs=12 cat=None credits=4
+sample BCS304: kind=scheme_row modules=0 tb=0 refs=0 cat=PCC credits=3
+sample BCS303: kind=scheme_row modules=0 tb=0 refs=0 cat=IPCC credits=4

@@ -1,0 +1,3761 @@
+{
+ "branch": "mech",
+ "sourceName": "VTU Adda – Independent Academic Resource",
+ "sourceSiteUrl": "https://vtuadda.com",
+ "retrievedAt": "2026-12-04T01:33:04+00:00",
+ "subjects": [
+  {
+   "code": "BME302",
+   "pageUrl": "https://vtuadda.com/subject/BME302",
+   "name": "Material Science and Metallurgy",
+   "semester": 3,
+   "scheme": "2022",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1N1meIm1tYXgkreMCj8-eTna3hbfspxf4",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1mlZfGt4iHXFB8q8nE0xgeYTW_UttRjwW/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1nkeY-e5XY9-A-mZSO2HuWoOO9Srj3gRe/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1nhMLbY64-WwoETbB1L_se75D41J9ab1d/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1nhjBHmxOQPlVvh9pt30iaR3dc_KBaiRr/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1nhIbU8PHl9MhLNlmQ4v4qaXY3d0cohvO/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME301",
+   "pageUrl": "https://vtuadda.com/subject/BME301",
+   "name": "Engineering Thermodynamics",
+   "semester": 3,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1XNjRINRD921jVWPz3fsSbijk0kVH_OAD",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1ohs73dHfSnfG4IU8k5hEXA_ddZm9qysc/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1ok1fgPpPEQYQ_-EJssvHa8sefq8UAiWr/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1omtaShF3gbRed2a4dUzlyyWfw2UFerqe/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1osfNZAQrBiGE1RZJNMo0fI3yfGVGUuuU/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1otpFsIs56FOfiSxfIVagnIMS0Q8XHkJL/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME303",
+   "pageUrl": "https://vtuadda.com/subject/BME303",
+   "name": "Mechanics of Materials",
+   "semester": 3,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=11vOoDCL0LDLKTqLRs3P-xJeIlT0iz0iS",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME304",
+   "pageUrl": "https://vtuadda.com/subject/BME304",
+   "name": "Manufacturing Processes",
+   "semester": 3,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1CE8eI7MN2asHZtqoC42z-ckRf1WVRrVS",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME306A",
+   "pageUrl": "https://vtuadda.com/subject/BME306A",
+   "name": "Electrical And Hybrid Vehicle Technology",
+   "semester": 3,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=13MztIyvQUSu9gln8RFwW_pq9Y1RIKvw2",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1ntAl8hjIttD0Iu2TsjlMJ1vpUmVoY0FQ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oFNdeHvc0o2s1zUftna1niEhpJo6jur7/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oFcFbMbySDl18BJehFP4N_K_axrycbuQ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1o1e-4ZsN9ZklYZQnsSTv7swmrICTdPuE/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1o9sFhHCE1Ru0plTLBfUG4rG7miQsH1Q1/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME306B",
+   "pageUrl": "https://vtuadda.com/subject/BME306B",
+   "name": "Smart Materials and Systems",
+   "semester": 3,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=13PT4DkCz6-wwkmsFCLeyT26Q2949l19M",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oN48IDIfvzCQoHWQT9m_lR4UMAT3vkar/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oJVnSy7cAakLTshLdVge3XtYSCr_26gS/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oJZkORfNBBzV3TqoK09lZxnTzlqvVelr/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oLHvc_ZnEZq5Dc-BdrZQSScmOECktAWd/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1oKPhnA5TzSo_pY2in1uA7Kd1AtSLxcNw/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME306C",
+   "pageUrl": "https://vtuadda.com/subject/BME306C",
+   "name": "Internet of Things",
+   "semester": 3,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=13YgVdFcmqPv6dlhDe1kHM7ltiDelO9-0",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BMEL305",
+   "pageUrl": "https://vtuadda.com/subject/BMEL305",
+   "name": "Computer Aided Machine Drawing",
+   "semester": 3,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1f4Sv0VNL-6hq6z-quZAaJ7LFsFuMNtpJ",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1_5m1hSCA8nYVz4Dx1nbyfpfhP8b75fp7/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "Lab Manual 1",
+       "url": "https://drive.google.com/file/d/1_5m1hSCA8nYVz4Dx1nbyfpfhP8b75fp7/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BSCK307",
+   "pageUrl": "https://vtuadda.com/subject/BSCK307",
+   "name": "Social Connect and Responsibility",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XSU9PuDJ0aBYsXNz8oG4787qzXZu5DVp/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XpFD4dyenWHa7vzJbDXEODq0hZLJh4be/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Xr-0bcrwVLbB4omGeKo9VOkGuAZ1QFuZ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XsW9Vlf9hiSmsEgcdE7LvetGuOYwyInA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Y0qbw8rMAJ82r4Yf61oO0dFxF1UnddgA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK359",
+   "pageUrl": "https://vtuadda.com/subject/BYOK359",
+   "name": "Yoga",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BME402",
+   "pageUrl": "https://vtuadda.com/subject/BME402",
+   "name": "Fluid Mechanics",
+   "semester": 4,
+   "scheme": "2022",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HLevOepNO4fyy3VLSywzBx5Q2RQor2eN/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HGYsF0VSGvE9H7qV9r3ZxhwDBsZzpLBo/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HCovR_mSk1xEun-VS2vqE2Rh9bOGS6iK/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1H5n7T1hBr1Lbj0sZn2BNxXjzTCK8fuXo/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1GujUJnyLNltmUFWOcsUpOAEzXk_4zk3b/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME401",
+   "pageUrl": "https://vtuadda.com/subject/BME401",
+   "name": "Theory of Machines",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Complete Notes",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1J_0BNJu_qwEOJpi8GQwZQms2b68AHQAZ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME403",
+   "pageUrl": "https://vtuadda.com/subject/BME403",
+   "name": "Applied Thermodynamics",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1LINSsns79HNnqAodjPqC8JbyI9JE75ww/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1L8TAXjUlQTAletzMOG21dJyiDsZwInaD/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1L7f-D2id6BLZv8XjRgAEfSJXUMg2RNWu/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1L0bs3mkpWCb-Rif1QqOzrZd22Axv8YZG/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1L-5o60eonJaWPP21gmeE_KBsO-Q_rHvJ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME405A",
+   "pageUrl": "https://vtuadda.com/subject/BME405A",
+   "name": "Non Traditional Machining",
+   "semester": 4,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1KA3obx2han1gOkejIKH9_WRwRf7m1Hzg/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1K9q1zdpGr-k4-1lD3u2LQ2HRahIra_Lf/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1K8gAWiadElwpmAyoOVK1WthMAnnIAclK/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1a",
+       "url": "https://drive.google.com/file/d/1K8NlibS6J784MeLsz3y5FgJgdCpQQuM1/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "Notes 1b",
+       "url": "https://drive.google.com/file/d/1K5WTZZzWFj7EPtPv9eJO9rECWzDbhtCK/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1K4PdcS5HlsWqJkHk_Qrf3q-fNysCsSnu/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME405D",
+   "pageUrl": "https://vtuadda.com/subject/BME405D",
+   "name": "Robotics and Automation",
+   "semester": 4,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HhkNAzkQI2ra4ZrSsTYHl-PXyYB5Luqy/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HhD67wEsxDAA3qvZwSrLTnRVNy9DEpvP/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Hg6lxjpbiFmJwEkJLxNl17dwdhL8Knrl/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Hd60JuOC1oT2o-bBU1-4rMLb0rqx-uRe/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1H_13e79Gmh4NccNDM_o7Lsra57RO2LDM/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BBOK407",
+   "pageUrl": "https://vtuadda.com/subject/BBOK407",
+   "name": "Biology For Engineers",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1nFw5cLojGQ7LOQSkft8WBgGVdmQ4hnvA",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1hXCjZtGxAzjGZzRdFcuHgM8-e5uEK3G1/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hTkuqvIsO4gu5m3fzVbNCf8uK5lRKWM9/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hQsDzW1DlQc8F-Eynx0YJTQBer0k-39P/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hQRVUksSl8cSCYLLGRscIrsdH50UB7LO/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hSDEfxazQvfwoeth83Pdc9wJtA-6hngg/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 10,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BMEL404",
+   "pageUrl": "https://vtuadda.com/subject/BMEL404",
+   "name": "Material Testing & Metrology Lab",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HOjJE_KYgdE031-pmpwCQcL5MzLUiDGF/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "MECHANICAL MEASUREMENTS & METROLOGY LABORATORY",
+       "url": "https://drive.google.com/file/d/1HOjJE_KYgdE031-pmpwCQcL5MzLUiDGF/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BMEL456A",
+   "pageUrl": "https://vtuadda.com/subject/BMEL456A",
+   "name": "Introduction To AI & ML",
+   "semester": 4,
+   "scheme": "2022",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1HXXsly8Yt-t2VabwtrqPM-omoaHJDGBq/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "Introduction To AI & ML",
+       "url": "https://drive.google.com/file/d/1HXXsly8Yt-t2VabwtrqPM-omoaHJDGBq/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BUHK408",
+   "pageUrl": "https://vtuadda.com/subject/BUHK408",
+   "name": "Universal Human Values Course",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1fkWwSSnAEQcUrZSdFxkAFS0DtzzMQBHy",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NgN-IppkOm3N798DfPIQ0jF9jYR7MM0M/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/18WZmK-qTOaqQFRkeARfMDEnBqmuePHCQ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1QkxQH3HUqweDzhnarXU0BV03DpZBVBKH/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1bk_Lbsvc1BQvAoOTI0Mag6k3m4IQZcM9/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1349an5GmBJ7JvFFAPm9OIJw8tAYHfHBM/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1aJ5B5jVd2ilNHG8AdR80VyPl68SkEz_W/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1sHZX1sw0oIxfYh2GHNKcwY6uSLkSWlQO/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1anI12nQsfhQzQhk8EHA1f6_ia0EwXnMZ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1qAcjVaxD7U7c3pzC8oftY2PtgqFNlQsZ/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1w2h-tdBmENoPH8MJYasw5r0HV8AEj19G/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "model questions",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "question bank one",
+       "url": "https://drive.google.com/file/d/13uB3mtpxOWWjekxZeH3_0LxM1Sterlx-/view?usp=sharing",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK459",
+   "pageUrl": "https://vtuadda.com/subject/BYOK459",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BME502",
+   "pageUrl": "https://vtuadda.com/subject/BME502",
+   "name": "Turbomachines",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1seHJqj3ZSrUEot2N6I9al_aPH2tPMSuV?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1dcJT4sChhNW3BKUl3ONqryLflMbGwpUL/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/15ZTWEwdrP1dAXU3KU2ZVdbGBe5hVNH4r/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Xjcz61IuVirCVlioNLZYRcO20mVLVR2A/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1SuE-Q4bvLB81K0MnP2DNS8U8PbZ2D4_Q/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1rpFoseKX0W9oTR9bb8K9ExtWEaLtOy4M/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME501",
+   "pageUrl": "https://vtuadda.com/subject/BME501",
+   "name": "Industrial Management & Entrepreneurship",
+   "semester": 5,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1kwXUXN7tF5CSjU_kxda8JU3u79eNV0gZ?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1pmsHSaTZ-L1dTIuIPL_X42YWO37udZLS/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1MfXAs5O9GyvjzG1WHJt5g0I28tE3qvPY/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/15v0dJkfASRiaaCoUuYtsQwv6tQlSkVD_/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/11_hnHXGLe2qDpU99uzF-is8iAaH86r6v/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1nR9DviT7sAI_gBEIahQR9nBTAqmwD0Yu/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME503",
+   "pageUrl": "https://vtuadda.com/subject/BME503",
+   "name": "Theory of Machines",
+   "semester": 5,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1Vi4Qz3uQb1-8eLaCF1XHhPe7ITQ4lj3i?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1xZoN00Lj45lJVwnrvNot9XZ5HRCapwhK/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1obXmIBn7CiTgxitUTV-7Z8RWMBJzjbxF/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1cIioW8lbj-etL0-YT97gldkKfmur_knL/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ruf07GLtJgv8WbnLlK7Duw55DLyIul1M/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/10wwyvhjCOXeqkObTo35-KkmsG1zgAuhE/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME515B",
+   "pageUrl": "https://vtuadda.com/subject/BME515B",
+   "name": "Automation in Manufacturing",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1Rr6Jm8aksjJKDHB6AJN_3XuzBgsZ6nch?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1NU9YMmxJzo5hBERxJelBinmlnDV0VRop/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1UFd-wfCAZxx2c8GFUB4GRHJ-Ii0y3ORB/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1r2UwlGTLn5A7zAgdBATpnd40T1kHY4pi/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/10TvlT2hZgwKU2OWceDeSGlZoSh-Pt5Zx/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/17AyQubmHsx8oJ7anzIFSBpUt0ZwB9uSD/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BRMK557",
+   "pageUrl": "https://vtuadda.com/subject/BRMK557",
+   "name": "Research Methodology and IPR",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/14UnNsFOWmTR9laOgqq18ZXfDV3k0EZEz?usp=drive_link",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1-IiRTDQia62Qibtbz0Z6vhqTfrq82fkF/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1PQMxiwaVhDWorkDPI2L9co-kg5hF6wIc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/12k2z_19IGaUYQHbVGrxi3fvHbLzaTQ_v/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1bEw4fv8Ojld5ZiPlXjDHjJQQqMI9EtYA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1xZo5etGM1jMlYM6eyjMOC-oTGha4PLkp/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1V9dFUel5iXbKLNwsENfmsdFWmvAP7MP1/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1gg0ZT2ozKKcEU45vEtDjg6X6xU4zWHlr/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1k2bxpE1uRJTBqHnkT-_xjn8-r5fxQFNL/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5 part a",
+       "url": "https://drive.google.com/file/d/18OS5DJtWoepRsht8EOOfs4JwpAnlRmTt/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5 part b",
+       "url": "https://drive.google.com/file/d/1rEKxEiWD2QVqK_F1Bq1LFKbo1xXx35SP/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1i7g9I8CL_tJ7TV7PpcJMW7U3BkX2V00c/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1igM6rsnoVOLSVgHCKeJ7Lh9Er6fUIrK8/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1SFPdNayGUkXlvHGPfEQA46U2jsSGCMf3/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1j5Xl7K2xhHGw75fha2IcvkaO2ZcXxV7l/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1g3hMp6GppRPGItjoYofkqMH_wvkhKdKV/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1-RnaYKIRpEAM5KGUF1VvvtQd9mzHoY7M/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1538IQWBjbA8sHO2XFpZTsI-x6i8qwhNc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/18HvfxvkNUsN7cPeeORPQp1xJAQ1oI4Nx/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1Ugf8qR-vnQQYPqpQwydHfCYt0NiLpygW/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1unN9s49Q72-0UFaRGgDBZampow-Amd0O/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1kf-fzZy1J6k4_iCMapvipK7U7lhuW6FK/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1gTezIgt_uLGRi6zJYhVShu7_viSicEzc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1zis9wRJwOrkFr7OihgWhY_wgeymOtp91/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1sHx7867aR6mccqyeFvBmi-T8E8U4KdN0/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1nvAZvlCDdBt3l-NOAr1gOf2sXbSAxDja/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "Complete Notes",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1dpPdN0SB4EOHvvQESRKEPTNRN1VqEyWA/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1m13WJBul42VYInASOqEm2yMpLHkGeNNl/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BESK508",
+   "pageUrl": "https://vtuadda.com/subject/BESK508",
+   "name": "Environmental Studies",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1OKGNGJy5eg-8Dxyb4nHNzOuiZCj5MWCA?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ivJN9qa0PeZUl2hQea2labUjdNSX4yn-/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1iEgR-6ZkIUmX4IR6bbVXZ1gVvZ7civNx/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1E_xK7gvDecFQZKTQmoXB8fZITQSfrBC3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1gIw1qWKBmHfXykScz6zaLnq0MTILMa_g/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ps8S2NG25Qv_1YDAre3zKms3rjgr2noE/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 10,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BYOK559",
+   "pageUrl": "https://vtuadda.com/subject/BYOK559",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BME601",
+   "pageUrl": "https://vtuadda.com/subject/BME601",
+   "name": "Heat Transfer",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1O0_pBEc_raIYFWbLLynQEDm3F6_jHQtA?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1SFKsF2mpRTmtG9NWYVbeAajwoD1HPqOj/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Vrh50sc3ao8DtYK0gfeo-kmfnBkQOwo7/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1nNzq0Z1KWv8k-PR4w3kS1KQdhzAEptf3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qAx5jCskvEtkSpybhx6oiaULe_A-MjES/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1NnsWJo3ZQEJ2mdxGvnJEHgDFMYbt7x89/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME602",
+   "pageUrl": "https://vtuadda.com/subject/BME602",
+   "name": "Machine Design",
+   "semester": 6,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/18D9Feh-AwLa1rXU6qGtZJ32f6A-jEsfZ?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "ALL MODULE",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1aVxnWcEuF8VHOT9eqfEzy_wX20lHBw-P/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME613A",
+   "pageUrl": "https://vtuadda.com/subject/BME613A",
+   "name": "Total Quality Management",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1kboPD1aEITRZcVRRghySJDzbfewRXogd?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1YncYsD0O2leSVYLtVF8ZIJS1ytvAGcDT/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/119_Bz1TbUH6BpLxE90IDC_XHBcR2Gek9/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1E0csdSV5ZdGId6ZEwnIaiHJizdggGT2c/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/14NXQQEAR3K-T0-moHLZDXPX_dk1DF0zI/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1NYhF_Qzb2verGN0hNSMrSZoWhIKuuJOy/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME654A",
+   "pageUrl": "https://vtuadda.com/subject/BME654A",
+   "name": "Project Management",
+   "semester": 6,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1TQFdHVDrOsLxDIbwkuukJqEIzSCwDlFq?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1lBW1vtIgfnQMjTByHRQiEuXqnG7j8f0d/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1gIQFVAo2hGqoQDMLKyPs5KrB3VvF3LTE/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1z5wEqnfHaUDSNTYyEVPtk2fpPuzf6ztf/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1anff0wJShTcCR0Uqu_pD-xOBTLLwfFDv/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1_XvktnRY_UPed1UmB9vWI9sgbmpNDdWl/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BIKS609",
+   "pageUrl": "https://vtuadda.com/subject/BIKS609",
+   "name": "Indian Knowledge System",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qbvguDcHtT2l6BvW5OUjLcRaJunfEEMD/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1f_wG5SZFRaPys63bvKQ1hCHTus-Wemmd/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 2,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BME654B",
+   "pageUrl": "https://vtuadda.com/subject/BME654B",
+   "name": "Renewable Energy Power Plants",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1yLf_gQQpqSbN4U2yCfDYP8IdAQKSJwDN/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1CayovYrhHD9SHajRH01VgMMT500v2tMc/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/15ACWx5xzxR-QCaIbzzwuCJTGiuE2z5Pq/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1SzCwMFkh5IHcDAINDPgn7takiZOIKDKV/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1kRyLDUqPW-q7Wy2LiDij0-jd9qwiYf8b/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BYOK658",
+   "pageUrl": "https://vtuadda.com/subject/BYOK658",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BME702",
+   "pageUrl": "https://vtuadda.com/subject/BME702",
+   "name": "Hydraulics and Pneumatics",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1hL5TQHZLAz7KtvS_GsosmLwBvSqomuvn/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1F5fjrnmnP94FTOeI2_iWZOfdIZvRcpiJ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME701",
+   "pageUrl": "https://vtuadda.com/subject/BME701",
+   "name": "Finite Element Methods",
+   "semester": 7,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1MgdV-18VGQV4ixqEsyvF4t5jZxAqImBO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1vhQuZdkZHvAXdj9rtvzT0q1EqXxFQuUk/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME703",
+   "pageUrl": "https://vtuadda.com/subject/BME703",
+   "name": "Control Engineering",
+   "semester": 7,
+   "scheme": "2022",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1iqEin1-HXo855r75ncuEBZpcGZa0b2Rp/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1GgjBPQnbAfVKP4TiGnoHToL-GoBxYvy9/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME714A",
+   "pageUrl": "https://vtuadda.com/subject/BME714A",
+   "name": "Additive Manufacturing",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1XQLw63wpjKoRa7kX3wwBS6k0iAVKLqTD/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1EUkvfRF0DO22TlPYjCefm9EqsH9_VsCn/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BME358x",
+   "pageUrl": "https://vtuadda.com/subject/BME358x",
+   "name": "Ability Enhancement Course/Skill Enhancement Course – III",
+   "semester": 3,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME504L",
+   "pageUrl": "https://vtuadda.com/subject/BME504L",
+   "name": "CNC Programming and 3-D Printing lab",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME586",
+   "pageUrl": "https://vtuadda.com/subject/BME586",
+   "name": "Mini Project",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME685",
+   "pageUrl": "https://vtuadda.com/subject/BME685",
+   "name": "Major Project Phase - I",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BMEL606L",
+   "pageUrl": "https://vtuadda.com/subject/BMEL606L",
+   "name": "Design lab",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME755x",
+   "pageUrl": "https://vtuadda.com/subject/BME755x",
+   "name": "Open Elective Course - II",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME786",
+   "pageUrl": "https://vtuadda.com/subject/BME786",
+   "name": "Major Project Phase-II",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 8,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME801x",
+   "pageUrl": "https://vtuadda.com/subject/BME801x",
+   "name": "Professional Elective (Online Courses)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME802x",
+   "pageUrl": "https://vtuadda.com/subject/BME802x",
+   "name": "Open Elective (Online Courses)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BME803",
+   "pageUrl": "https://vtuadda.com/subject/BME803",
+   "name": "Internship (Industry/Research)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 12,
+   "branches": [
+    "mech"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  }
+ ]
+}

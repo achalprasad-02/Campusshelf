@@ -1,0 +1,537 @@
+{
+  "sourceName": "VTU – Official University Source",
+  "scheme": "2022 Scheme",
+  "downloads": [
+    {
+      "url": "https://vtu.ac.in/pdf/2022_3to8/38csesch.pdf",
+      "file": "38csesch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 247419,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022_3to8/38issch.pdf",
+      "file": "38issch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 250431,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022_3to8/ecesch.pdf",
+      "file": "ecesch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 206057,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022_3to8/mecsch.pdf",
+      "file": "mecsch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 328097,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022_3to8/38aimlsch.pdf",
+      "file": "38aimlsch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 253959,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/csesch.pdf.pdf",
+      "file": "csesch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 296366,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/elecsch.pdf.pdf",
+      "file": "elecsch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 298334,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/mechsch.pdf.pdf",
+      "file": "mechsch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 296042,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/cvsch.pdf.pdf",
+      "file": "cvsch.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 403089,
+      "downloadedAt": "2026-12-04",
+      "parsed": false
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATC101.pdf.pdf",
+      "file": "BMATC101.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 110794,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATC201.pdf.pdf",
+      "file": "BMATC201.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 100450,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPHYC102.pdf.pdf",
+      "file": "BPHYC102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 155504,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCHEC102.pdf.pdf",
+      "file": "BCHEC102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 179587,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCIVC103.pdf.pdf",
+      "file": "BCIVC103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 154892,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATS101.pdf.pdf",
+      "file": "BMATS101.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 113282,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATS201.pdf.pdf",
+      "file": "BMATS201.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 99913,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPHYS102.pdf.pdf",
+      "file": "BPHYS102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 136066,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCHES102.pdf.pdf",
+      "file": "BCHES102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 200818,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPOPS103.pdf.pdf",
+      "file": "BPOPS103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 396515,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATE101.pdf.pdf",
+      "file": "BMATE101.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 111329,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATE201.pdf.pdf",
+      "file": "BMATE201.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 102626,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPHYE102.pdf.pdf",
+      "file": "BPHYE102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 140043,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCHEE102.pdf.pdf",
+      "file": "BCHEE102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 255092,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BEEE103.pdf.pdf",
+      "file": "BEEE103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 145292,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BBEE103.pdf.pdf",
+      "file": "BBEE103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 187390,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMATM101.pdf.pdf",
+      "file": "BMATM101.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 111252,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BMAT201.pdf.pdf",
+      "file": "BMAT201.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 100765,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPHYM102.pdf.pdf",
+      "file": "BPHYM102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 149506,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCHEM102.pdf.pdf",
+      "file": "BCHEM102.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 255341,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BEMEM103.pdf.pdf",
+      "file": "BEMEM103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 143304,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BCEDK103.pdf.pdf",
+      "file": "BCEDK103.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 224717,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BENGK106.pdf.pdf",
+      "file": "BENGK106.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 585455,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPWSK106.pdf.pdf",
+      "file": "BPWSK106.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 664894,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BKSKK107.pdf.pdf",
+      "file": "BKSKK107.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 901618,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BKBKK107.pdf.pdf",
+      "file": "BKBKK107.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 859155,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BICOK107.pdf.pdf",
+      "file": "BICOK107.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 776759,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BIDTK108.pdf.pdf",
+      "file": "BIDTK108.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 238003,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BSFH108.pdf.pdf",
+      "file": "BSFH108.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 666257,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BESCK104A.pdf.pdf",
+      "file": "BESCK104A.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 145673,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BESCK104B.pdf.pdf",
+      "file": "BESCK104B.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 146709,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BESCK104C.pdf.pdf",
+      "file": "BESCK104C.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 120959,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BESCK104D.pdf.pdf",
+      "file": "BESCK104D.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 143248,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BESCK104E.pdf.pdf",
+      "file": "BESCK104E.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 327496,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105A.pdf.pdf",
+      "file": "BETCK105A.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 134448,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105B.pdf.pdf",
+      "file": "BETCK105B.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 138967,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105C.pdf.pdf",
+      "file": "BETCK105C.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 161607,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105D.pdf.pdf",
+      "file": "BETCK105D.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 166193,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105E.pdf.pdf",
+      "file": "BETCK105E.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 148416,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105F.pdf.pdf",
+      "file": "BETCK105F.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 129349,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105G.pdf.pdf",
+      "file": "BETCK105G.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 128364,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105H.pdf.pdf",
+      "file": "BETCK105H.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 128702,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BETCK105l.pdf.pdf",
+      "file": "BETCK105l.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 132090,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/22ETC15J.pdf.pdf",
+      "file": "22ETC15J.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 513220,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPLCK105A.pdf.pdf",
+      "file": "BPLCK105A.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 235672,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPLCK105B.pdf.pdf",
+      "file": "BPLCK105B.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 274632,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPLCK105C.pdf.pdf",
+      "file": "BPLCK105C.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 260126,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/BPLCK105D.pdf.pdf",
+      "file": "BPLCK105D.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 185966,
+      "downloadedAt": "2026-12-04",
+      "parsed": true
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/handbookBETCK105F.pdf.pdf",
+      "file": "handbookBETCK105F.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 1095960,
+      "downloadedAt": "2026-12-04",
+      "parsed": false
+    },
+    {
+      "url": "https://vtu.ac.in/pdf/2022syll/handbook.pdf.pdf",
+      "file": "handbook.txt",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 1698411,
+      "downloadedAt": "2026-12-04",
+      "parsed": false
+    }
+  ]
+}

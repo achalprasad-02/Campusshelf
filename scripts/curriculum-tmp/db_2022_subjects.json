@@ -1,0 +1,2123 @@
+[
+ {
+  "code": "BAD402",
+  "name": "Artificial Intelligence",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BAD703",
+  "name": "Data Security & Privacy",
+  "semester": 7,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BAD714B",
+  "name": "Business Analytics",
+  "semester": 7,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BAD714C",
+  "name": "Data Engineering & MLOps",
+  "semester": 7,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BAD714D",
+  "name": "Social Network Analysis",
+  "semester": 7,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BADL657B",
+  "name": "UI/UX",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BAI306D",
+  "name": "Python Programming for Data Science",
+  "semester": 3,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI358B",
+  "name": "Ethics and Public Policy for",
+  "semester": 3,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI405B",
+  "name": "Metric Spaces",
+  "semester": 4,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI405D",
+  "name": "Algorithmic Game Theory",
+  "semester": 4,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI515A",
+  "name": "Computer Vision",
+  "semester": 5,
+  "dept": "AIML",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BAI515B",
+  "name": "Information Retrieval",
+  "semester": 5,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI586",
+  "name": "Mini Project",
+  "semester": 5,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI601",
+  "name": "Natural Language Processing",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI602",
+  "name": "Machine Learning -I",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI613A",
+  "name": "Human-Centred",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI613D",
+  "name": "Time Series Analysis",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI654D",
+  "name": "Introduction to Artificial Intelligence",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": "CSE,ISE"
+ },
+ {
+  "code": "BAI685",
+  "name": "Project Phase I",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI701",
+  "name": "Deep Learning & Reinforcement Learning",
+  "semester": 7,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI702",
+  "name": "Machine Learning -II",
+  "semester": 7,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI714x",
+  "name": "Professional Elective Course",
+  "semester": 7,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI755x",
+  "name": "Open Elective Course",
+  "semester": 7,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI786",
+  "name": "Major Project Phase-II",
+  "semester": 7,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI801A",
+  "name": "BOS will publish courses based on the availability",
+  "semester": 8,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI801x",
+  "name": "NPTEL",
+  "semester": 8,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI802C",
+  "name": "Open Elective Courses (Online Courses)",
+  "semester": 8,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI802x",
+  "name": "Open Elective (Online Courses) Only through NPTEL",
+  "semester": 8,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAI803",
+  "name": "Internship (Industry/Research) (14 - 20 weeks)",
+  "semester": 8,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAIL504",
+  "name": "Data Visualization Lab",
+  "semester": 5,
+  "dept": "AIML",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BAIL606",
+  "name": "Machine Learning lab AEC/SD Ability Enhancement Course/Skill Development",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": null
+ },
+ {
+  "code": "BAIL657C",
+  "name": "Generative",
+  "semester": 6,
+  "dept": "AIML",
+  "offeredTo": "CSE,ISE"
+ },
+ {
+  "code": "BALI358D",
+  "name": "PHP Programming",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BBOC407",
+  "name": "Biology for Computer Engineers",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BBOK407",
+  "name": "Biology For Engineers",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,ECE,ME"
+ },
+ {
+  "code": "BCGL657A",
+  "name": "Mobile Application Development with Flutter",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BCS301",
+  "name": "Mathematics for Computer Science",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS302",
+  "name": "Digital Design & Computer Organization",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS303",
+  "name": "Operating Systems",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS304",
+  "name": "Data Structures and Applications",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS306A",
+  "name": "Object Oriented Programming with Java",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS401",
+  "name": "Analysis & Design of Algorithms",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS403",
+  "name": "Database Management Systems",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS405A",
+  "name": "Discrete Mathematical Structures",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS405C",
+  "name": "Optimization Technique",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS501",
+  "name": "Software Engineering & Project Management",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS502",
+  "name": "Computer Networks",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS503",
+  "name": "Theory of Computation",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS508",
+  "name": "Environmental Studies and E-waste Management",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS515C",
+  "name": "Unix System Programming",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS515D",
+  "name": "Distributed Systems",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS613A",
+  "name": "Blockchain Technology",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS654A",
+  "name": "Introduction to Data Structures",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS654B",
+  "name": "Fundamentals of Operating Systems",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS714D",
+  "name": "Big Data Analytics",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BCS755A",
+  "name": "Introduction to DBMS",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS755B",
+  "name": "Introduction to Algorithms",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCS755C",
+  "name": "Software Engineering",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCSL305",
+  "name": "Data Structures Lab",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCSL358A",
+  "name": "Data Analytics with Excel",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCSL358C",
+  "name": "Project Management with Git",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCSL404",
+  "name": "Analysis & Design of Algorithms Lab",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BCSL657D",
+  "name": "Devops",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BDS306B",
+  "name": "Python Programming for Data Science",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDS306C",
+  "name": "Data Analytics with R",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDS456x",
+  "name": "Enhancement Course- IV If the course is a lab",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDSL456A",
+  "name": "Scala",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDSL456B",
+  "name": "MangoDB",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDSL456C",
+  "name": "MERN",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BDSL456D",
+  "name": "Julia",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BIKS609",
+  "name": "Indian Knowledge System",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BIS613D",
+  "name": "Cloud Computing and Security",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BIS654C",
+  "name": "Mobile Application Development",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": "AIML,CSE"
+ },
+ {
+  "code": "BNSK359",
+  "name": "National Service Scheme (NSS)",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BNSK459",
+  "name": "National Service Scheme (NSS)",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BNSK559",
+  "name": "National Service Scheme (NSS)",
+  "semester": 5,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BNSK658",
+  "name": "National Service Scheme (NSS)",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPEK359",
+  "name": "Physical Education (PE) (Sports and Athletics)",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPEK459",
+  "name": "Physical Education (PE) (Sports and Athletics)",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPEK559",
+  "name": "Physical Education (PE) (Sports and Athletics)",
+  "semester": 5,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPEK658",
+  "name": "Physical Education (PE) (Sports and Athletics)",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BRMK557",
+  "name": "Research Methodology and IPR Environmental Studies and E-waste",
+  "semester": 5,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BSCK307",
+  "name": "Social Connect and Responsibility AEC/ Ability Enhancement Course/Skill Enhancement",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BUHK408",
+  "name": "Universal human values course",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BXX306x",
+  "name": "ESC/ETC/PLC",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,ECE"
+ },
+ {
+  "code": "BXX358x",
+  "name": "Course – III",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,ECE"
+ },
+ {
+  "code": "BXX405x",
+  "name": "ESC/ETC/PLC If the course is Theory AEC/ Ability Enhancement Course/Skill",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML"
+ },
+ {
+  "code": "BXX515x",
+  "name": "Professional Elective Course",
+  "semester": 5,
+  "dept": "ASH",
+  "offeredTo": "AIML,ISE"
+ },
+ {
+  "code": "BXX613x",
+  "name": "Professional Elective Course",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BXX654x",
+  "name": "Open Elective Course",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BXX657x",
+  "name": "Course V",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BYOK359",
+  "name": "Yoga",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BYOK459",
+  "name": "Yoga",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BYOK559",
+  "name": "Yoga",
+  "semester": 5,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BYOK658",
+  "name": "Yoga",
+  "semester": 6,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BCS306B",
+  "name": "Object Oriented Programming with C++",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS306x",
+  "name": "ESC/ETC/PLC",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS358x",
+  "name": "Course - III",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS402",
+  "name": "Microcontrollers",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS405B",
+  "name": "Graph Theory",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS405D",
+  "name": "Linear Algebra",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS405x",
+  "name": "ESC/ETC/PLC If the course is Theory AEC/ Ability Enhancement Course/Skill",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS456A",
+  "name": "Green IT and Sustainability",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS456B",
+  "name": "Capacity Planning for IT",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS456C",
+  "name": "UI/UX",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS456x",
+  "name": "Enhancement Course- IV",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS515A",
+  "name": "Computer Graphics",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS515B",
+  "name": "Artificial Intelligence",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS515x",
+  "name": "Professional Elective Course",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS586",
+  "name": "Mini Project",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS601",
+  "name": "Cloud Computing (Open Stack /Google)",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS602",
+  "name": "Machine Learning",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS613B",
+  "name": "Computer Vision",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS613C",
+  "name": "Compiler Design",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS613D",
+  "name": "Advanced Java",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS685",
+  "name": "Project Phase I",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS701",
+  "name": "Internet of Things",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS702",
+  "name": "Parallel Computing",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS703",
+  "name": "Cryptography & Network Security",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS714A",
+  "name": "Deep Learning",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS714B",
+  "name": "Natural Language Processing",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS714x",
+  "name": "Professional Elective Course",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS755D",
+  "name": "Introduction to Algorithms",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS755x",
+  "name": "Open Elective Course",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS786",
+  "name": "Major Project Phase-II",
+  "semester": 7,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS801A",
+  "name": "BOS will publish courses based on the availability",
+  "semester": 8,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS801x",
+  "name": "NPTEL",
+  "semester": 8,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS802C",
+  "name": "Open Elective Courses (Online Courses)",
+  "semester": 8,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS802x",
+  "name": "Open Elective (Online Courses) Only through NPTEL",
+  "semester": 8,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCS803",
+  "name": "Internship (Industry/Research) (14 - 20 weeks)",
+  "semester": 8,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCSL358B",
+  "name": "R Programming",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCSL358D",
+  "name": "Data Visualization with Python",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCSL456D",
+  "name": "Technical writing using LATEX",
+  "semester": 4,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCSL504",
+  "name": "Web Technology Lab",
+  "semester": 5,
+  "dept": "CSE",
+  "offeredTo": null
+ },
+ {
+  "code": "BCSL606",
+  "name": "Machine Learning lab AEC/SD Ability Enhancement Course/Skill Development",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCSL657B",
+  "name": "React",
+  "semester": 6,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BISL657A",
+  "name": "Tosca – Automated Software testing",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": "CSE"
+ },
+ {
+  "code": "BEC302",
+  "name": "Digital System Design using Verilog",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC303",
+  "name": "Electronic Principles and Circuits",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC304",
+  "name": "Network Analysis",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC306A",
+  "name": "Electronic Devices",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC306B",
+  "name": "Sensors and Instrumentation",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC306C",
+  "name": "Computer Organization and Architecture",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC306D",
+  "name": "Applied Numerical Methods for EC Engineers",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC358A",
+  "name": "LABVIEW programming",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC358B",
+  "name": "MATLAB Programming",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC358C",
+  "name": "C++ Basics",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC358D",
+  "name": "IOT for Smart Infrastructure",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC401",
+  "name": "Electromagnetics Theory",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC402",
+  "name": "Principles of Communication Systems",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC403",
+  "name": "Control Systems",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC405A",
+  "name": "Microcontrollers",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC405B",
+  "name": "Industrial Electronics",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC405C",
+  "name": "Operating Systems",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC405D",
+  "name": "Data Structures using C",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC405x",
+  "name": "ESC/ETC/PLC If the course is Theory AEC/ Ability Enhancement Course/Skill",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC456A",
+  "name": "Microcontroller Lab",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC456B",
+  "name": "Programmable Logic Controllers",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC456C",
+  "name": "Octave Programming",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BEC456D",
+  "name": "Data Structures Lab using C",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BECL305",
+  "name": "Analog and Digital Systems Design Lab",
+  "semester": 3,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BECL404",
+  "name": "Communication Lab",
+  "semester": 4,
+  "dept": "ECE",
+  "offeredTo": null
+ },
+ {
+  "code": "BMATEC301",
+  "name": "AV Mathematics-III for EC Engineering",
+  "semester": 3,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BXX456x",
+  "name": "Enhancement Course- IV If the course is a lab",
+  "semester": 4,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BCEDK103",
+  "name": "Computer-Aided Engineering Drawing",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BCEDK203",
+  "name": "Computer Aided Engineering Drawing (Common to All )",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BENGK106",
+  "name": "Communicative English",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BENGK206",
+  "name": "Communicative English",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BICOK107",
+  "name": "Indian Constitution",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BICOK207",
+  "name": "Indian Constitution",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BIDTK258",
+  "name": "Innovation and Design Thinking",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BKBKK107",
+  "name": "Kannada",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BKBKK207",
+  "name": "Balake Kannada",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BKSKK107",
+  "name": "/ Samskrutika Kannada/ Balake Kannada",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BKSKK207",
+  "name": "/ Samskrutika Kannada/ Balake Kannada",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPWSK106",
+  "name": "Professional Writing Skills in English",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPWSK206",
+  "name": "Professional Writing Skills in English",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BSFHK158",
+  "name": "Scientific Foundations of Health",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BSFHK258",
+  "name": "Scientific Foundations of Health",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BCHES102",
+  "name": "Applied Chemistry for CSE Stream Civil/Mech",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BCHES202",
+  "name": "Applied Chemistry for CSE Stream Civil/Mech",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BMATS101",
+  "name": "Mathematics-I for Computer Science and Engineering stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BMATS201",
+  "name": "Mathematics-II for Computer Science and Engineering stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPHYS102",
+  "name": "Applied Physics for CSE stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPHYS202",
+  "name": "Applied Physics for CSE Stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPOPS103",
+  "name": "Principles of Programming Using C",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BPOPS203",
+  "name": "Principles of Programming Using C",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "KIDTK258",
+  "name": "Innovation and Design Thinking",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ISE"
+ },
+ {
+  "code": "BCHEC202",
+  "name": "Course Code: BCHEC202 /202 CIE Marks 50",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": null
+ },
+ {
+  "code": "BCIVC103",
+  "name": "ENGINEERING MECHANICS",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": null
+ },
+ {
+  "code": "BMATC101",
+  "name": "Mathematics-I for Civil Engineering stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": null
+ },
+ {
+  "code": "BMATC201",
+  "name": "Mathematics-II for Civil Engineering stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": null
+ },
+ {
+  "code": "BPHYC102",
+  "name": "Applied Physics for CV Stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": null
+ },
+ {
+  "code": "BBEE103",
+  "name": "Basic Electronics (For ECE and Allied Branches)",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BBEE203",
+  "name": "## Basic Electronics",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BCHEE102",
+  "name": "Chemistry for EES",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BCHEE202",
+  "name": "Engineering stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BEEE103",
+  "name": "Elements of Electrical Engineering",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BEEE203",
+  "name": "# Elements of Electrical Engineering EEE/ECE/TCE",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BMATE101",
+  "name": "Mathematics-I for Electrical & Electronics Engineering Stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BMATE201",
+  "name": "Mathematics-II for Electrical & Electronics Engineering Stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BPHYE102",
+  "name": "Applied Physics for EEE Stream PHY",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BPHYE202",
+  "name": "Applied Physics for EES PHY",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ECE"
+ },
+ {
+  "code": "BESCK104A",
+  "name": "Introduction to Civil Engineering",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK104D",
+  "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK104E",
+  "name": "Introduction to C Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK104x",
+  "name": "Engineering Science Course-I",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK145E",
+  "name": "Introduction to C Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK202",
+  "name": "Introduction to Electrical Engineering and",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK204B",
+  "name": "Introduction to Electrical Engineering and",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK204D",
+  "name": "Introduction to Mechanical Engineering",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK204E",
+  "name": "Introduction to C Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK204x",
+  "name": "Engineering Science Course-II",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK205E",
+  "name": "Introduction to C Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BESCK245E",
+  "name": "Introduction to C Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETC105D",
+  "name": "Introduction to Sustainable Engineering",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105A",
+  "name": "Smart Materials and systems",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105B",
+  "name": "GREEN BUILDINGS",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105C",
+  "name": "Introduction to Nano Technology",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105D",
+  "name": "Introduction to Sustainable Engineering",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105F",
+  "name": "Waste Management",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105G",
+  "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105H",
+  "name": "Introduction to Internet of Things (IOT)",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105I",
+  "name": "Introduction to Cyber Security",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105J",
+  "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK105x",
+  "name": "Emerging Technology Course-I",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205A",
+  "name": "Smart materials and Systems",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205B",
+  "name": "Green Buildings",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205C",
+  "name": "Introduction to Nano Technology Communication",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205D",
+  "name": "Introduction to Sustainable Engineering",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205E",
+  "name": "Renewable Energy Sources",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205F",
+  "name": "Waste Management",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205G",
+  "name": "Emerging Applications of Biosensors",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205H",
+  "name": "Introduction to Internet of Things(IoT)",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205I",
+  "name": "Introduction to Cyber Security",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205J",
+  "name": "Introduction to Embedded System (PLC-II) Programming Language Courses-II Code Title L T P",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BETCK205x",
+  "name": "Programming Language Course-II",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK105A",
+  "name": "Introduction to Web Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK105B",
+  "name": "Introduction to Python Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK105C",
+  "name": "Basics of Java Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK105D",
+  "name": "Introduction to C++ Programming",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK105x",
+  "name": "Programming Languages Course-I",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK205A",
+  "name": "Introduction to Web Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK205B",
+  "name": "Introduction to Python Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK205C",
+  "name": "Basics of JAVA programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK205D",
+  "name": "Introduction to C++ Programming",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BPLCK205x",
+  "name": "Emerging Technology Course-II",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "AIML,CSE,ECE,ISE,ME"
+ },
+ {
+  "code": "BCHEM102",
+  "name": "Applied Chemistry for ME Streams Civil/Mech",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BCHEM202",
+  "name": "Engineering stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BEME203",
+  "name": "Elements of Mechanical Engineering Mechanical",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BEMEM103",
+  "name": "Elements of Mechanical Engineering Mechanical",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BMATM101",
+  "name": "Mathematics-I for Mechanical Engineering stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BMATM201",
+  "name": "Mathematics-II for Mechanical Engineering stream",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BPHYM102",
+  "name": "Applied Physics for ME Stream",
+  "semester": 1,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BPHYM202",
+  "name": "Applied Physics for ME Streams PHY",
+  "semester": 2,
+  "dept": "ASH",
+  "offeredTo": "ME"
+ },
+ {
+  "code": "BCS306C",
+  "name": "Object Oriented Programming with Java",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BCS306D",
+  "name": "Object Oriented Programming with C++",
+  "semester": 3,
+  "dept": "CSE",
+  "offeredTo": "ISE"
+ },
+ {
+  "code": "BIS402",
+  "name": "Advanced Java",
+  "semester": 4,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS586",
+  "name": "Mini Project",
+  "semester": 5,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS601",
+  "name": "Full Stack Development",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS613B",
+  "name": "Internet of Things",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS685",
+  "name": "Project Phase I",
+  "semester": 6,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS701",
+  "name": "Big Data Analytics",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS703",
+  "name": "Information & Network Security",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS714B",
+  "name": "Software Quality Assurance",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS714C",
+  "name": "Embedded Systems",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS714x",
+  "name": "Professional Elective Course",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS755x",
+  "name": "Open Elective Course",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS786",
+  "name": "Major Project Phase-II",
+  "semester": 7,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS801A",
+  "name": "BOS will publish courses based on the availability",
+  "semester": 8,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS801x",
+  "name": "NPTEL",
+  "semester": 8,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS802C",
+  "name": "Open Elective Courses (Online Courses)",
+  "semester": 8,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS802x",
+  "name": "Open Elective (Online Courses) Only through NPTEL",
+  "semester": 8,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BIS803",
+  "name": "Internship (Industry/Research) (14 - 20 weeks)",
+  "semester": 8,
+  "dept": "ISE",
+  "offeredTo": null
+ },
+ {
+  "code": "BME301",
+  "name": "Mechanics of Materials",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME302",
+  "name": "Manufacturing Process",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME303",
+  "name": "Material Science and Engineering",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME304",
+  "name": "Basic Thermodynamics Introduction to Modelling and Design",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME305",
+  "name": "for Manufacturing",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME306A",
+  "name": "Electric and Hybrid Vehicle Technology",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME306B",
+  "name": "Smart Materials & Systems",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME306C",
+  "name": "Internet of Things (IoT)",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME306D",
+  "name": "Waste handling and Management",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME306x",
+  "name": "ESC/ETC/PLC",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME358A",
+  "name": "Advanced Python Programming [0-0-2]",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME358B",
+  "name": "Introduction to Virtual Reality",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME358C",
+  "name": "Spreadsheet for Engineers [0-0-2]",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME358x",
+  "name": "Enhancement Course - III",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME401",
+  "name": "Applied Thermodynamics",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME402",
+  "name": "Machining Science & Metrology",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME403",
+  "name": "Fluid Mechanics Mechanical Measurements and Metrology",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME404",
+  "name": "lab",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME405A",
+  "name": "Non Traditional Machining",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME405B",
+  "name": "Environmental Studies",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME405C",
+  "name": "Micro Electro Mechanical Systems",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME405D",
+  "name": "Robotics and Automation",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME405x",
+  "name": "ESC/ETC/PLC If the course is Theory AEC/ Ability Enhancement Course/Skill",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME456A",
+  "name": "Introduction to AI & ML [0-0-2]",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME456B",
+  "name": "Digital Marketing [0-2-0]",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME456C",
+  "name": "Introduction to Data Analytics [0-0-2]",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME456D",
+  "name": "Introduction to Programming",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BME456x",
+  "name": "Enhancement Course- IV If the course is a lab",
+  "semester": 4,
+  "dept": "ME",
+  "offeredTo": null
+ },
+ {
+  "code": "BMEL305",
+  "name": "Introduction to Modelling and Design",
+  "semester": 3,
+  "dept": "ME",
+  "offeredTo": null
+ }
+]

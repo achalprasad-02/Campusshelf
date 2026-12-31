@@ -1,0 +1,4532 @@
+{
+ "branch": "ece",
+ "sourceName": "VTU Adda – Independent Academic Resource",
+ "sourceSiteUrl": "https://vtuadda.com",
+ "retrievedAt": "2026-12-04T01:49:37+00:00",
+ "subjects": [
+  {
+   "code": "BEC302",
+   "pageUrl": "https://vtuadda.com/subject/BEC302",
+   "name": "Digital System Design using Verilog",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=10Vnvhl8PEMVu4maWqy8WWYD0BEK57FJK",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "ALL MODULE NOTES",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1i2xvg5ChjnU0VFjvoYs7aVjNyAfa11Mj/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kn_45UsDRm2gE8vZ79FrSSTo5YR2iKET/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kiTmxT3RbWWbduNBGKp4K2Ohz8RoiHjR/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1o_Wzrjm5yxmeXSHGJ8DxOn4x8wS0CAsZ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kce8AoAIF6B--Ru7yh7GUEOz9PNUU8zq/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "MODULE 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kmilbHtuXleXpV141Ml8IQDCbzlCwUpK/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC303",
+   "pageUrl": "https://vtuadda.com/subject/BEC303",
+   "name": "Electronic Principles and Circuits",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=17kqYWOydR3kXTT0qXTa5F2VruJsLYbYl",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1lHvhA_IkyhA08yCD1oBCNomFQmyXKBq6/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1lJQwCYyecEONnuaiiU2oRm7iDJ6ZxRW3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "AL MODULE PPT",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1l6g_pfzsjODFEHp4VVJxje9-kEioA5Eu/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tLH5IdpD0qWTE_SCexpiFDAVuUnnYGZO/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1lBDfkBj1OCX8hLcGZwhdymeAh67AV_6t/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tQevwoAjWj_M9tq51_r4XNtIQyAcFbLx/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tRBVIpawcAP7H0DaFxHyJbCYxiIiMroO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC304",
+   "pageUrl": "https://vtuadda.com/subject/BEC304",
+   "name": "Network Analysis",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1gX5fqx7ReVEInHV7F3-m12LqCh56AfmF",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/122tTVT74p-JkWEWUzb2iav3L2z8FLzHM/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/11huwVtxbDRbcetvg4eA1G8H17QYSnoEJ/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/11q733trqwvcjhsntV7rhpli7k59nR71-/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/11wnjJz9L_ZoZ1ejelb-mskbum6jFNpl0/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "AL MODULE PPT",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1snkGBgJf1QyfVSUeh980KGLH41qlTikD/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1swfJRz7k_LpnK27tdFB8qFGEVPwXQwa0/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1soyulFkaBZ66dgzUFK4t1kSDxoy5tUoF/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1t-iL6EdSvDPTyNTHlJa3PfHTL2Q5mIph/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1ZcDUUctuqdUi6qPfJsROgU3XlfJHE8JI/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC306C",
+   "pageUrl": "https://vtuadda.com/subject/BEC306C",
+   "name": "Computer Organization and Architecture",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "ALL MODULE NOTES",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1iB-O_TU19XbzUciz-AA_SX6EvDjaYjSM/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1iB-O_TU19XbzUciz-AA_SX6EvDjaYjSM/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "module 2",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "module 3",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "module 4",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "MODULE 5",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 7,
+     "moduleName": "ALL MODULE PPT",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tjIKp6Y9zMoZC5R2IZHukLckK3sxIXYW/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tkQ2jLap_jmv1gQrpsiZLg3I5hQavEdn/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tl_t-mUBX1G_HqeGuChmEaC6kaWoe2li/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tqPXu3_JD3QuLiFl3EeZrmtKWRijJ_EP/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1tsEg3FFSRogBe8Tq0Kl3u4q1prq511vP/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 7,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC358B",
+   "pageUrl": "https://vtuadda.com/subject/BEC358B",
+   "name": "MATLAB Programming (BEC358B)",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=14QwDtcgKnwheJfgFS2tFWYVBKoJtuOTc",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kU0VkOakrQUZnUhIS34U9zVROMFtks_7/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kWCNXAJ8ctS9es4mbHjeVyBrcE6I12Vf/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kPrj2FG21PkMUR4tRZI9NgoZZiIhPJKd/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kXilF8ydUQlbyZVE2sm3HCv-xBmee2yr/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "PPT",
+       "url": "https://drive.google.com/file/d/1kY-V7XLPeeaMzm3FgSKvjkko2R5MdyJK/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BECL305",
+   "pageUrl": "https://vtuadda.com/subject/BECL305",
+   "name": "Analog and Digital Systems Design Laboratory",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Lab manual",
+       "url": "https://drive.google.com/file/d/1PKGez_qupK0bcaL39UhrHR1z3mCeivLk/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "Lab Manual",
+       "url": "https://drive.google.com/file/d/1PKGez_qupK0bcaL39UhrHR1z3mCeivLk/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BSCK307",
+   "pageUrl": "https://vtuadda.com/subject/BSCK307",
+   "name": "Social Connect and Responsibility",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XSU9PuDJ0aBYsXNz8oG4787qzXZu5DVp/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XpFD4dyenWHa7vzJbDXEODq0hZLJh4be/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Xr-0bcrwVLbB4omGeKo9VOkGuAZ1QFuZ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1XsW9Vlf9hiSmsEgcdE7LvetGuOYwyInA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Y0qbw8rMAJ82r4Yf61oO0dFxF1UnddgA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK359",
+   "pageUrl": "https://vtuadda.com/subject/BYOK359",
+   "name": "Yoga",
+   "semester": 3,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BEC402",
+   "pageUrl": "https://vtuadda.com/subject/BEC402",
+   "name": "Principles of Communication Systems",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1PuUlvSFD-ojDCrAclQ8TlbqvQsYrN7xi",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Of4Ry7zWZVJOSaR_h5e6xMr3RjRhmKQv/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1AKClk-UM6KQiIW8v6Bgm-ORbIlfJWi4s/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1NlRPC09hNqrR-1VvWVO7TjjRDTx33vhO/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 4",
+       "url": "https://drive.google.com/file/d/1_MMwXUM6CzNUobQ8KoN15UBAuPp0GXIO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OnrVb2ar-9L465Dopvs3C3DhGgKNW0tR/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1uPW1gWj0UdkjAy426ojT-rp2KKjiQfFf/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1g2GAzNtbHa6Oa31pqvqbT9ZY4RxtanL3/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 4",
+       "url": "https://drive.google.com/file/d/13CmG2LQ0r2fVZ2BJxl4-R6gaQuBU9RlN/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OyvJk0K7donMMBCgMHZBzpbluf9wibeJ/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/15DYERwGk065tgc7OCh2a4b-1UY4kXZKc/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1GSBI_ip4aXfgnRQGQiOv20lBomwdFC7m/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1P6Gd4W8oBB274J9zNE1HJlGndf0btLl1/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1vK9IGKGkoXGI81gaDH14Y8wBFcGByKJn/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1zRxIiP7RO4me-8KUhHQcT_xQO8WkKh2c/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 4",
+       "url": "https://drive.google.com/file/d/1ZSJ3hnLeJnc7AlyKchYl4BEcg4qSsNBp/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1P6PFOtzdvQkLYG3oqTmQ7JAyNbzv-XSw/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/124tUwH5Ush3RHwKfwQS6Fs__2qwQ-Kcs/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/19U7zIcQ-jTe109fSJtNvDq27oR2mtl7i/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 4",
+       "url": "https://drive.google.com/file/d/1zQNA2wH4CtTfoe7rjcEGBUU4D3bFBqVY/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 5",
+       "url": "https://drive.google.com/file/d/1-imumhC5B3swhuj2MZOQbVDwUyAW_dHJ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "ALL MODULE NOTES",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/14bksQZPUfrd1fCCJYqtYv2dt9xkF4Bv8/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC401",
+   "pageUrl": "https://vtuadda.com/subject/BEC401",
+   "name": "Electromagnetic Theory",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1Ms5diUNqFwxzqt_l0Z-quMtD3yHiNoPU",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OaSWKY_TC1gjWCKA4WCZtWTjjeOGBP9p/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1Eu8LEsJuZdT9W7QKk-86OWUegy93dhNo/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1rRhr9igdwsNArmtbpk_dV9jQJUQNYHVD/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OV8IlD6IkJTy4jEcaTx-s0xiBQwELdvP/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1vY6c_jOMN2EI3RJLb98KaRMPkNZbBhat/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3 PART A",
+       "url": "https://drive.google.com/file/d/1imIL8S8VjSEVASc4QlQsEpBcWnaHVyoc/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3 PART B",
+       "url": "https://drive.google.com/file/d/1tXGWZJ8Dqt-9LZWXI3pFJ0SaCFDOHjU8/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OZ_V3SC3vvMJ797ckcVudXJ1eGWAKKJv/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1-OrzHHnpgRrZhjWujJJ8SUsuIMu1MfYJ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1O_-DUkMcbD9Ulzk_lhexYZHdagGHKyZm/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1EnOeJcUc2WGe33hnNilaDjp-_rXYIH1q/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1OLUrQow2Nt_PzsbCF0Ejlt_faXoQfE8z/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1grDganWYeQ5gX90NxegNvizto0f8H64n/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC403",
+   "pageUrl": "https://vtuadda.com/subject/BEC403",
+   "name": "Control Systems",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=19tN6h80TtnLipvdHUhUnQvtgXR08nRl6",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC405A",
+   "pageUrl": "https://vtuadda.com/subject/BEC405A",
+   "name": "Microcontrollers",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=14zXTmVVU2ylJZBt1ULgrbIrePh_M94V_",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1PhHjtlSv4R6ZGZMT7vcgdTIjTfJHAA7U/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1BRbQuNcHePc2aI-ELWrHR4wcpWNIhlnA/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1S2B4n3MKpK2Qx3XzGyMGlKjs6FR0G5em/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1PfvaZQGq4U3ct4-MlpjxiIX2S5HVss7y/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1RgTtePYSzWwSJopJgpx9P3LYxSD3ZDVF/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1aO4Z1oQ_zapVhdkWjTWRzeAR4sNJBvzl/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1Pf4yfMH4qP2aeQWe0QkUtcboa97Tb01L/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1H0ccjb54yE25kN7WlQBrOgEQK-1C27K_/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1X6qNIlTZxEWC12SntR_0cVrZvavbvIhQ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1PdxpyB-HdSSnKQVjhrUQa2FfCPRGTmZp/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1HVnRN4VhFxez167Vvf_FZwda5vEwIIOr/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1PdU7sqyJ-mo-Y07DJQxil3gHTcWDYRIR/view?usp=drivesdk",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1n-vG9461SF1BT9H6tFPLuQcR-EuvpPeg/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1K76Qv0kb5m2BE9nAdqbjLh5sXsqGdw34/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC405C",
+   "pageUrl": "https://vtuadda.com/subject/BEC405C",
+   "name": "Operating Systems",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=14qLmdcBPj65Z9VA1pSHekd7EOb--FLgP",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BBOK407",
+   "pageUrl": "https://vtuadda.com/subject/BBOK407",
+   "name": "Biology For Engineers",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1nFw5cLojGQ7LOQSkft8WBgGVdmQ4hnvA",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1hXCjZtGxAzjGZzRdFcuHgM8-e5uEK3G1/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hTkuqvIsO4gu5m3fzVbNCf8uK5lRKWM9/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hQsDzW1DlQc8F-Eynx0YJTQBer0k-39P/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hQRVUksSl8cSCYLLGRscIrsdH50UB7LO/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1hSDEfxazQvfwoeth83Pdc9wJtA-6hngg/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 10,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BEC456B",
+   "pageUrl": "https://vtuadda.com/subject/BEC456B",
+   "name": "Programmable Logic Controller",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=14lBoozLYNVsFiL4L5wyygCL3P9kebRB-",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BECL404",
+   "pageUrl": "https://vtuadda.com/subject/BECL404",
+   "name": "Communication Laboratory",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1O0QPXbQQbl1LQAxpH_qBJNlVYK9-dkTz/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BECL456A",
+   "pageUrl": "https://vtuadda.com/subject/BECL456A",
+   "name": "Microcontroller Lab",
+   "semester": 4,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NxsKE-omL3wn2WZQGlZKIXHQWGiup14m/view?usp=drivesdk",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BUHK408",
+   "pageUrl": "https://vtuadda.com/subject/BUHK408",
+   "name": "Universal Human Values Course",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "REFER THIS FOLDER",
+     "url": "https://drive.google.com/folderview?id=1fkWwSSnAEQcUrZSdFxkAFS0DtzzMQBHy",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1NgN-IppkOm3N798DfPIQ0jF9jYR7MM0M/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/18WZmK-qTOaqQFRkeARfMDEnBqmuePHCQ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1QkxQH3HUqweDzhnarXU0BV03DpZBVBKH/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1bk_Lbsvc1BQvAoOTI0Mag6k3m4IQZcM9/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1349an5GmBJ7JvFFAPm9OIJw8tAYHfHBM/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1aJ5B5jVd2ilNHG8AdR80VyPl68SkEz_W/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1sHZX1sw0oIxfYh2GHNKcwY6uSLkSWlQO/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1anI12nQsfhQzQhk8EHA1f6_ia0EwXnMZ/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1qAcjVaxD7U7c3pzC8oftY2PtgqFNlQsZ/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1w2h-tdBmENoPH8MJYasw5r0HV8AEj19G/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "model questions",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "question bank one",
+       "url": "https://drive.google.com/file/d/13uB3mtpxOWWjekxZeH3_0LxM1Sterlx-/view?usp=sharing",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK459",
+   "pageUrl": "https://vtuadda.com/subject/BYOK459",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 4,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BEC502",
+   "pageUrl": "https://vtuadda.com/subject/BEC502",
+   "name": "Digital Signal Processing",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1ufThAOKnemahWaAkz7S3MQ8gZuFQQVvy?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1E9ELFCvocNihfZMdmb3OBK6P245UpS89/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 (PPT)",
+       "url": "https://drive.google.com/file/d/1NdirgoP2UfId4NrL1i4Kd03meomoiqpF/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1J7sPOhhWvg6ZpsgMyXWhIZQdDFjklDIv/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 (PPT)",
+       "url": "https://drive.google.com/file/d/1b2jIuLmfWiljkjpIRVXzX5RLQMc81GtI/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1LK9E_5vdyBUsktJTkUgK21KHpWSlEyLG/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 (PPT)",
+       "url": "https://drive.google.com/file/d/1-c9c33YdDr021FyNeeQqOR_bEq7BAUwn/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1PZptRPijlhOjRHJCRSHwFH0KnXZRUXzD/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 (PPT)",
+       "url": "https://drive.google.com/file/d/1-WPvTE9poj_5wQhs_kTolfbI9otA8Ryb/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1fneq0TDzvqWvsXn8j2meXspfYT5QpWQB/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 (PPT)",
+       "url": "https://drive.google.com/file/d/1TnrgZtxGHf3bNXfUWZT4ozOcbJZhGqpa/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC501",
+   "pageUrl": "https://vtuadda.com/subject/BEC501",
+   "name": "Technological Innovation and Management Entrepreneurship",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1vkoINtAh04lATrkHpYNncWTaivdjKxne?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ngFusiyVHwIysRwAeZu47oE55tYuGcOP/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1D3Jf4hCzQbQDa_hVWFCsyImS7WYYhhUU/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/16IzJsOznWtj_1qp28KQFwKt5Qs08l5J_/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1wgkCwPchHsWpUafyFtr5EryXLEmUP8QS/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1OKot0trAoYfx-AU4uX3Kiu4RtULKNF4R/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC503",
+   "pageUrl": "https://vtuadda.com/subject/BEC503",
+   "name": "Digital Communication",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1oc1UuohYCTrAboOYBQpofj1ydryspKz1?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1fJ9C-g4uhrBV__aFDFd-g_6hoX6P73hI/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1COceSegr_NX9TepkPqXEiXFhqBJY37Rp/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1od2-Vhs8wGEc8Zoh6LbZyQaEzYrOQdwe/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1od2-Vhs8wGEc8Zoh6LbZyQaEzYrOQdwe/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1VFtg0C9JtZiWOaCkD_Hum75Zxj6FZPK_/view?usp=sharing",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC515C",
+   "pageUrl": "https://vtuadda.com/subject/BEC515C",
+   "name": "Data Structures using C++",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/165mwslLokW65EiOpF2BhXBWInvjkULh5?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "ALL MODULE",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/148npsovtoA-UDc3PXzP08_8h6mrNlAzc/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BRMK557",
+   "pageUrl": "https://vtuadda.com/subject/BRMK557",
+   "name": "Research Methodology and IPR",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/14UnNsFOWmTR9laOgqq18ZXfDV3k0EZEz?usp=drive_link",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1-IiRTDQia62Qibtbz0Z6vhqTfrq82fkF/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1PQMxiwaVhDWorkDPI2L9co-kg5hF6wIc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/12k2z_19IGaUYQHbVGrxi3fvHbLzaTQ_v/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1bEw4fv8Ojld5ZiPlXjDHjJQQqMI9EtYA/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1xZo5etGM1jMlYM6eyjMOC-oTGha4PLkp/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1V9dFUel5iXbKLNwsENfmsdFWmvAP7MP1/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1gg0ZT2ozKKcEU45vEtDjg6X6xU4zWHlr/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1k2bxpE1uRJTBqHnkT-_xjn8-r5fxQFNL/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5 part a",
+       "url": "https://drive.google.com/file/d/18OS5DJtWoepRsht8EOOfs4JwpAnlRmTt/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5 part b",
+       "url": "https://drive.google.com/file/d/1rEKxEiWD2QVqK_F1Bq1LFKbo1xXx35SP/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1i7g9I8CL_tJ7TV7PpcJMW7U3BkX2V00c/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1igM6rsnoVOLSVgHCKeJ7Lh9Er6fUIrK8/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1SFPdNayGUkXlvHGPfEQA46U2jsSGCMf3/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1j5Xl7K2xhHGw75fha2IcvkaO2ZcXxV7l/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1g3hMp6GppRPGItjoYofkqMH_wvkhKdKV/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1-RnaYKIRpEAM5KGUF1VvvtQd9mzHoY7M/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1538IQWBjbA8sHO2XFpZTsI-x6i8qwhNc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/18HvfxvkNUsN7cPeeORPQp1xJAQ1oI4Nx/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1Ugf8qR-vnQQYPqpQwydHfCYt0NiLpygW/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1unN9s49Q72-0UFaRGgDBZampow-Amd0O/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1kf-fzZy1J6k4_iCMapvipK7U7lhuW6FK/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1gTezIgt_uLGRi6zJYhVShu7_viSicEzc/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 3",
+       "url": "https://drive.google.com/file/d/1zis9wRJwOrkFr7OihgWhY_wgeymOtp91/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 4",
+       "url": "https://drive.google.com/file/d/1sHx7867aR6mccqyeFvBmi-T8E8U4KdN0/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 5",
+       "url": "https://drive.google.com/file/d/1nvAZvlCDdBt3l-NOAr1gOf2sXbSAxDja/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "Complete Notes",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Notes 1",
+       "url": "https://drive.google.com/file/d/1dpPdN0SB4EOHvvQESRKEPTNRN1VqEyWA/view?usp=drivesdk",
+       "httpStatus": 0
+      },
+      {
+       "label": "Notes 2",
+       "url": "https://drive.google.com/file/d/1m13WJBul42VYInASOqEm2yMpLHkGeNNl/view?usp=drivesdk",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BECL504",
+   "pageUrl": "https://vtuadda.com/subject/BECL504",
+   "name": "Digital Communication Lab",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "lab manual",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "manul 1",
+       "url": "https://drive.google.com/file/d/1shnt3NN9ePQ6YVUdlZOjIy3STQVRPr8T/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "LAB MANUL",
+       "url": "https://drive.google.com/file/d/1shnt3NN9ePQ6YVUdlZOjIy3STQVRPr8T/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BESK508",
+   "pageUrl": "https://vtuadda.com/subject/BESK508",
+   "name": "Environmental Studies",
+   "semester": 5,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1OKGNGJy5eg-8Dxyb4nHNzOuiZCj5MWCA?usp=drive_link",
+     "httpStatus": 0,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ivJN9qa0PeZUl2hQea2labUjdNSX4yn-/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1iEgR-6ZkIUmX4IR6bbVXZ1gVvZ7civNx/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1E_xK7gvDecFQZKTQmoXB8fZITQSfrBC3/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1gIw1qWKBmHfXykScz6zaLnq0MTILMa_g/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1ps8S2NG25Qv_1YDAre3zKms3rjgr2noE/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 10,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK559",
+   "pageUrl": "https://vtuadda.com/subject/BYOK559",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BEC602",
+   "pageUrl": "https://vtuadda.com/subject/BEC602",
+   "name": "VLSI Design and Testing",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1ldVdMSYF8ZX2bqiKZ9kUzY0DmI4Fmx33?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/16FUH6_-5tQP_0yuQQQSWAO3cItkowJDs/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1UjC2JUzOqWMmWFJtkjuZN4HPB0PcYApQ/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1V_-f09FNOmkz_j2PCcmjVHL1C-Uvg6L_/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1aJzGin2pn4wHcTEVZLkXyOCOt3RphphB/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1kYcXd5m8_TbCJak1uKqHC1WtEDuryGOQ/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 PART 1",
+       "url": "https://drive.google.com/file/d/1vcPSFPe1Hu7MuXP2T4a4b8bJ221R3SEC/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2 PART 1",
+       "url": "https://drive.google.com/file/d/18M2Xp-jiTxz0wirID4qD1SuXgDc3tA1V/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/12hd3vD7af4Bg98vvB3k-YWpFReBR3y4a/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1CYuV4rtGSS1DWFbl9T8XHnGC1s5u_JAN/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/14fAAhgkf1BxJmneA5yL38uQP3-1N25_F/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1wOJ0KUy9e9qPFjTUI-4Sen-o9yqEzgEe/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1tnJ9NkEfaK6AR61t6YWSLuGbaR2VOYOX/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/15asC15WbNZSkL64IU-BA_iB3o8VzoHfh/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 4",
+       "url": "https://drive.google.com/file/d/1GBLIQ_pV4oS9zoBQzMQEQyBmKgB4nW5q/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "LAB MANUL",
+       "url": "https://drive.google.com/drive/folders/17HCStpIjFlKhqVkTjm63no4aWh68AJ66?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC601",
+   "pageUrl": "https://vtuadda.com/subject/BEC601",
+   "name": "Embedded System Design",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1iwGJi5JEdGIUyoZAfyNbIljjUaEfcvac?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/17bl2vp7HeJRHVRzbjYtVMDTqGqmwK8J7/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1VWfdztVA3rEs5XZMhK-X7nTzP59IQGCh/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1dCgaCruI6ZJk9Ei0_k1qpUCUTsdbIWBF/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1A18p5vWn-id93YBhrVbk2LTdKv7L-Vdq/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1x-tBZazqqsT7vifAlXtR-X7359S6fKuH/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "ALL MODULE NOTES",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/13RoUoDe8KdPm52uxchUxYpLVYFDGJJ2e/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "LAB MANUL",
+       "url": "https://drive.google.com/file/d/1MBY-wGcV1O4rGAnzJ611YlUUmFOKtyKE/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 1,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC613A",
+   "pageUrl": "https://vtuadda.com/subject/BEC613A",
+   "name": "Multimedia Communication",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1L8vCSTMJUlTiJhGaT1F80jaLI5Jrv0xF/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Uke2MApDtTR2cO6Pq8n61kff1WjuI72t/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/10vzCj1Qqgu_Az-lDULa2JPRNLp-Gf1WH/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1nk0v-AUvGPvPUia3beDj8Y_sk__DmzMy/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1owc3CV16bQ_8jfZQlGqbZUAWmEQ4XPcv/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 6,
+     "moduleName": "TEXT BOOK",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1wECHTfgJ54Ah74aSL6MB4hJaHy1dkt-Z/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 6,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC613C",
+   "pageUrl": "https://vtuadda.com/subject/BEC613C",
+   "name": "Digital Image Processing",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1khKEn1xIybJP_Fv3mj7JoEzyCyert4Rv/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/13-KTSZtKJQehEYYkZr40r-DaHqVEiK0q/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1akMRDT5JtUYoYHvviLWM4uZUZTVRW6Sr/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1m7UPKgAtmHSceHlyj0HZo961uenJ-3jr/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Hh9QUMGGcbgmHQC7UG0lu48qTPfzMNl4/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1PYEVcm19peI0cdedy0wU50yu9UNTi7ab/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1RfnwBeDoP8Ov1_TVtvKtQGQrl8jSGJ96/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1EAg2XnsjLS1e6y2uil0YmCMafJRZ0_HU/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1W_uO8R36vQKioDK0ykTu_em9VUFtjD1o/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1uwcxt21-0q53MQinec7X44Xbcrcy-Sz0/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 3",
+       "url": "https://drive.google.com/file/d/1qbF-lOi_XuDR6OVIfkjTRdAgiLFuMqV3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC613D",
+   "pageUrl": "https://vtuadda.com/subject/BEC613D",
+   "name": "FPGA based system design using verilog",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [
+    {
+     "label": "all pyq's",
+     "url": "https://drive.google.com/drive/folders/1UsowLe_IhrgB3zWD-ggqyDEhkbRlcLjt?usp=drive_link",
+     "httpStatus": 200,
+     "kind": "FOLDER"
+    }
+   ],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1_yWPpOWwWr5JoyIIFjLY3-nMNB9GX-O-/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/18zO4cxhY2d18ivfKy148O0MmlPDScRqM/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1lx6I6zKsCaEdoBqfbFlCAs-chrghhxZS/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1dbUvccr2Q5rMQ5HEg8qK51Ig6BeIiUDg/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1StdYIb6b6vCxHsgAb0KAAqi10g-UslP3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 1
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC654B",
+   "pageUrl": "https://vtuadda.com/subject/BEC654B",
+   "name": "Consumer Electronics",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1uIAu_m5J3vwFfR-bbI79fYzj-Z08oJ3v/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/12lDL-0ajld23aEl_tY7IFbyp05QcBjdk/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1RcdVcLx_gkrPRvGUjwpJgvZgH52X2LXO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1fCr-5DvjF6f1nvTu8VHlrmzHq_w94GLc/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1_Cv2Va4Cwov6WwKFK4_Q-fLnftD6Djmg/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC654C",
+   "pageUrl": "https://vtuadda.com/subject/BEC654C",
+   "name": "Electronic Communication system",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1IMcF7uTJFH2j5jQ_D0leKprE4nZiuQrl/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1R8hRKIhNUPF4e7slT8aZiw8H8vHql-Oz/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1DvI7TAFwRC4ZUI0AQoW2MqVdeU025Vj9/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1HkS64pkoE1cZKMoPay1ury4kzaHQTsxc/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1tVC3pt_u5n8M1GiyJpopM4UVg-14KvFj/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BECL657C",
+   "pageUrl": "https://vtuadda.com/subject/BECL657C",
+   "name": "Internet Of Things lab",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "LAB MANUAL",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "Manual 1",
+       "url": "https://drive.google.com/file/d/1cM_7amZ8MDBN5cLSbqj92VK378QurSJw/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [
+    {
+     "key": "labs",
+     "items": [
+      {
+       "label": "MANUAL 1",
+       "url": "https://drive.google.com/file/d/1cM_7amZ8MDBN5cLSbqj92VK378QurSJw/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 1,
+    "modelQuestionPapers": 0,
+    "modules": 1,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BIKS609",
+   "pageUrl": "https://vtuadda.com/subject/BIKS609",
+   "name": "Indian Knowledge System",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1qbvguDcHtT2l6BvW5OUjLcRaJunfEEMD/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1f_wG5SZFRaPys63bvKQ1hCHTus-Wemmd/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 2,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BYOK658",
+   "pageUrl": "https://vtuadda.com/subject/BYOK658",
+   "name": "NSS / Physical Education / Yoga",
+   "semester": 6,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "cse",
+    "ise",
+    "aiml",
+    "aids",
+    "ece",
+    "ect",
+    "mech",
+    "ae",
+    "as",
+    "au",
+    "civil",
+    "eee",
+    "bt",
+    "ch"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "ALL MODULE NOTES",
+       "url": "https://drive.google.com/file/d/1UBKQgmRnjnesD9fbxM6vuqZnStzsVBFf/view?usp=drive_link",
+       "httpStatus": 0
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 14,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "PARTIALLY_VERIFIED"
+  },
+  {
+   "code": "BEC702",
+   "pageUrl": "https://vtuadda.com/subject/BEC702",
+   "name": "Computer Networks and Protocols",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 4,
+   "branches": [
+    "ece",
+    "ect"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1yp8E5QsLMWL-1OIuTuI4mWM90nmLGU-P/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1-pmlGirSJc-dq7ea-LWqIehtREOx3QWp/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1IJ607IRRPhWDlOmTBzMv8Y7FTGAqPE9t/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1efDkeAXwuLrAHE3S1MgpWEXnAO-T6edx/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1-_Emm89oXfr2yZjCDFRrafBhLMB0AWIL/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 2,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC701",
+   "pageUrl": "https://vtuadda.com/subject/BEC701",
+   "name": "Microwave Engineering and Antenna Theory",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "Module 1&2",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/15nKjIb4_lbblU3_ZXzNYGNggdFA13NDY/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "Module 3",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1DDZsOWEoQ9Zh6Tzl1bD-bC3uQBeeJFFe/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "Module 4",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1x_nXFdiuLr3x5zEJIRMawvpJGkzPXpse/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "Module 5",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1segqF_YeRlCLDCn5_TcGteBwlBfmccF7/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 4,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC703",
+   "pageUrl": "https://vtuadda.com/subject/BEC703",
+   "name": "Wireless Communication Systems",
+   "semester": 7,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/120JQ9ahUJS6teB2E0suTxjCjKj_wNllB/view?usp=drive_link",
+       "httpStatus": 200
+      },
+      {
+       "label": "NOTES 2",
+       "url": "https://drive.google.com/file/d/1I61bvU3Pihe_YD9semqkZZg1gzpT_n8B/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1YpLVv_2RcEOCTn2ZrCRnVmTyP7jFRYX3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/169rlSic1FQNOp7JOPpgpz-Mf8XBAdIW5/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Bstq2-ZtJOlkAwrNR60UgDyuuiJvbgoo/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1lk-PdFSE0lf5GMMYrkaVUp8fgYKvnBjO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC714A",
+   "pageUrl": "https://vtuadda.com/subject/BEC714A",
+   "name": "APPLICATION SPECIFIC INTEGRATED CIRCUIT",
+   "semester": 7,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1Swu607KJ3Cy-OgprofiwQ6wQJYiKBPdo/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1H9dxuLFV3Y1t4WmnJ6RZXTDsM4B1UQ5s/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1DMHAgJTqOE5_2imQO43SsL9XPmqg2tex/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1cmz-wU91zh9xFvsZIpc9JDkGqFLuWTmb/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1wx75dR3hP5_UbAsGHXXnUX2G8r_MaCAM/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC714C",
+   "pageUrl": "https://vtuadda.com/subject/BEC714C",
+   "name": "AUTOMATIVE ELECTRONICS",
+   "semester": 7,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1tz3Sj2ABY-WiRIsNOGY-f6K2p_BZV-WO/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/13qxLvhsoXMH0IrdJZXqMemKJwa9o9A-a/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1uk-yEyF5jxvBJTRX4GmYSQ5EUGh7JQV-/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1srNra7IUVNkLMmgLiy2ZHqIStL2F6Hwf/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1IjnaMr4K5fR4tLGaWuGPaMyTYFL7kp-k/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC755B",
+   "pageUrl": "https://vtuadda.com/subject/BEC755B",
+   "name": "AUTOMATIVE ELECTRONICS",
+   "semester": 7,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1-BP2vhVDehtOvSkiElx-54IN5B2zNZE6/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1bY5RpArfCCvsvLFRGgtWb8pUI6TqIm2F/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1_hPrtPk6PK1_KXlMVZG9kAnW-YpCYWof/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1HjalXDtP0ukpIVrxVLt8Cvsc7hiBbKe2/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1w4OunuMQv6p0THMy9HfXzyBVQNY2TxDL/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC755C",
+   "pageUrl": "https://vtuadda.com/subject/BEC755C",
+   "name": "Embedded System Applications",
+   "semester": 7,
+   "scheme": "2022 Scheme",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1mDusA5tIJ0_6KvnNJ6p7vi4vum3hpUAg/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1mm9EsxguBhkuxLeEUpBCZqQS7ZbiG3d3/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1S7_xBpBMWhgEdBGzE6mk9F7bpyRmuZt0/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1P3rewFSf2CDTiSR8qjvZHNf91nPnlul-/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": [
+      {
+       "label": "NOTES 1",
+       "url": "https://drive.google.com/file/d/1cyF_2rc-EhS0Oj_prlnef1c8-aPi0rkL/view?usp=drive_link",
+       "httpStatus": 200
+      }
+     ]
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "breadcrumbs": 4,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0
+   },
+   "verificationStatus": "VERIFIED_REACHABLE"
+  },
+  {
+   "code": "BEC586",
+   "pageUrl": "https://vtuadda.com/subject/BEC586",
+   "name": "Mini Project",
+   "semester": 5,
+   "scheme": "",
+   "type": "",
+   "credits": 2,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BECL606",
+   "pageUrl": "https://vtuadda.com/subject/BECL606",
+   "name": "VLSI Design and Testing Lab",
+   "semester": 6,
+   "scheme": "",
+   "type": "",
+   "credits": 1,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BEC786",
+   "pageUrl": "https://vtuadda.com/subject/BEC786",
+   "name": "Major Project Phase-II",
+   "semester": 7,
+   "scheme": "",
+   "type": "",
+   "credits": 8,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BEC801x",
+   "pageUrl": "https://vtuadda.com/subject/BEC801x",
+   "name": "Professional Elective (Online Courses)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BEC802x",
+   "pageUrl": "https://vtuadda.com/subject/BEC802x",
+   "name": "Open Elective (Online Courses)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 3,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  },
+  {
+   "code": "BEC803",
+   "pageUrl": "https://vtuadda.com/subject/BEC803",
+   "name": "Internship (Industry/Research)",
+   "semester": 8,
+   "scheme": "",
+   "type": "",
+   "credits": 12,
+   "branches": [
+    "ece"
+   ],
+   "pyqs": [],
+   "moduleNotes": [
+    {
+     "moduleNumber": 1,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 2,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 3,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 4,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    },
+    {
+     "moduleNumber": 5,
+     "moduleName": "",
+     "moduleDescription": "",
+     "notes": []
+    }
+   ],
+   "modelPapers": [],
+   "otherResources": [],
+   "resourceKeys": {
+    "branch": 1,
+    "labs": 0,
+    "modelQuestionPapers": 0,
+    "modules": 5,
+    "pyqs": 0,
+    "textbooks": 0
+   },
+   "verificationStatus": "NO_LINKS"
+  }
+ ]
+}

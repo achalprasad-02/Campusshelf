@@ -1,0 +1,268 @@
+                                                                                                                                                                                                             1
+
+                                                        VISVESVARAYA TECHNOLOGICAL UNIVERSITY, BELAGAVI
+                                                          B.E. in Electronics and Communication Engineering
+                                                              Scheme of Teaching and Examinations2022
+                                                  Outcome Based Education (OBE) and Choice Based Credit System (CBCS)
+                                                               (Effective from the academic year 2023-24)
+III SEMESTER
+                                                                                                              Teaching Hours /Week                                      Examination
+
+
+
+
+                                                                                  Department (TD)
+                                                                                   and Question
+                                                                                   Paper Setting
+                                                                                    Board (PSB)
+                   Course
+
+
+
+
+                                                                                                                               Practical/
+                                                                                                                               Drawing
+                                                                                                                    Tutorial
+                                                                                     Teaching
+
+
+
+
+                                                                                                    Lecture
+
+
+
+
+                                                                                                                                                                                             Total Marks
+                                                                                                    Theory
+
+
+
+
+                                                                                                                                                  Duration in
+
+
+
+
+                                                                                                                                                                 CIE Marks
+
+
+
+                                                                                                                                                                                SEE Marks
+
+
+
+
+                                                                                                                                                                                                           Credits
+Sl.    Course
+
+
+
+
+                                                                                                                                            SDA
+                    Code                         Course Title
+
+
+
+
+                                                                                                                                                    hours
+No
+
+                                                                                                      L             T            P          S
+                                                                             TD- Maths
+ 1
+         PCC    BMATEC301     AV Mathematics-III for EC Engineering          PSB - Maths              3             0             0                03           50             50           100            3
+        IPCC       BEC302                                                    TD: ECE
+ 2                            Digital System Design using Verilog
+                                                                             PSB: ECE                 3             0             2                03           50             50           100            4
+        IPCC       BEC303                                                    TD: ECE
+ 3                            Electronic Principles and Circuits
+                                                                             PSB: ECE                 3             0             2                03           50             50           100            4
+         PCC       BEC304                                                    TD: ECE
+ 4                            Network Analysis                               PSB: ECE                 3             0             0                03           50             50           100            3
+        PCCL      BECL305                                                    TD: ECE
+ 5                            Analog and Digital Systems Design Lab
+                                                                             PSB: ECE                 0             0             2                03           50             50           100            1
+         ESC      BXX306x                                                    TD:
+ 6                            ESC/ETC/PLC
+                                                                             PSB:                     3             0             0                03           50             50           100            3
+ 7      UHV       BSCK307     Social Connect and Responsibility              Any Department           0             0             2                01           100            ---          100            1
+                                                                                                         If the course is a Theory
+        AEC/                  Ability Enhancement Course/Skill Enhancement                            1            0          0                    01
+ 8
+        SEC
+                  BXX358x     Course– III                                                               If a course is a laboratory                             50             50           100            1
+                                                                                                      0            0          2                    02
+                  BNSK359     National Service Scheme (NSS)                  NSS coordinator
+                              Physical Education (PE) (Sports and            Physical Education
+ 9       MC       BPEK359     Athletics)                                     Director                 0             0             2                             100            ---          100            0
+                  BYOK359     Yoga                                           Yoga Teacher
+                                                                                                                                                  Total         550           350           900            20
+PCC: Professional Core Course, PCCL: Professional Core Course laboratory, UHV: Universal Human Value Course, MC: Mandatory Course (Non-credit), AEC: Ability
+Enhancement Course, SEC: Skill Enhancement Course, L: Lecture, T: Tutorial, P: Practical S= SDA: Skill Development Activity, CIE: Continuous Internal Evaluation, SEE:
+Semester End Evaluation.K :This letter in the course code indicates common to all the stream of engineering. ESC: Engineering Science Course, ETC: Emerging
+
+
+JBOS 10.02.2023 / V5
+                                                                                                                                                                         2
+
+Technology Course, PLC: Programming Language Course
+
+
+.
+                                                                 Engineering Science Course (ESC/ETC/PLC)
+BEC306A                 Electronic Devices                                                  BEC306C          Computer Organization and Architecture
+BEC306B                 Sensors and Instrumentation                                         BEC306D          Applied Numerical Methods for EC Engineers
+                                                                       Ability Enhancement Course – III
+BEC358A                  LABVIEW programming                                                BEC358C          C++ Basics
+BEC358B                  MATLAB Programming                                                 BEC358D          IOT for Smart Infrastructure
+Professional Core Course (IPCC): Refers to Professional Core Course Theory Integrated with practical’s of the same course. Credit for IPCC can be 04 and its Teaching–
+Learning hours (L : T : P) can be considered as (3 : 0 : 2) or (2 : 2 : 2). The theory part of the IPCC shall be evaluated both by CIE and SEE. The practical part shall be
+evaluated by only CIE (no SEE). However, questions from the practical part of IPCC shall be included in the SEE question paper. For more details, the regulation governing
+the Degree of Bachelor of Engineering /Technology (B.E./B.Tech.) 2022-23 may please be referred.
+
+National Service Scheme /Physical Education/Yoga: All students have to register for any one of the courses namely National Service Scheme (NSS), Physical Education
+(PE)(Sports and Athletics), and Yoga(YOG) with the concerned coordinator of the course during the first week of III semesters. Activities shall be carried out between III
+semester to the VI semester (for 4 semesters). Successful completion of the registered course and requisite CIE score is mandatory for the award of the degree. The
+events shall be appropriately scheduled by the colleges and the same shall be reflected in the calendar prepared for the NSS, PE, and Yoga activities. These courses shall
+not be considered for vertical progression as well as for the calculation of SGPA and CGPA, but completion of the course is mandatory for the award of degree.
+
+
+
+
+JBOS 10.02.2023 / V5
+                                                                                                                                                                                                                                       3
+
+
+                                                    VISVESVARAYA TECHNOLOGICAL UNIVERSITY, BELAGAVI
+                                                      B.E. in Electronics and Communication Engineering
+                                                          Scheme of Teaching and Examinations2022
+                                              Outcome Based Education (OBE) and Choice Based Credit System (CBCS)
+                                                           (Effective from the academic year 2023-24)
+IV SEMESTER
+                                                                                                                                  Teaching Hours /Week                                         Examination
+
+
+
+
+                                                                                        Department (TD)
+
+
+                                                                                                          Board (PSB)
+                                                                                         and Question
+                                                                                         Paper Setting
+
+
+
+
+                                                                                                                                                             Self -Study
+                                                                                                                                                Practical/
+                                                                             Teaching
+
+
+
+
+                                                                                                                                                Drawing
+                                                                                                                                     Tutorial
+
+
+
+
+                                                                                                                                                                                                                     Total Marks
+                                                                                                                        Lecture
+
+
+
+
+                                                                                                                                                                           Duration in
+                                                                                                                        Theory
+
+
+
+
+                                                                                                                                                                                         CIE Marks
+
+
+
+
+                                                                                                                                                                                                        SEE Marks
+
+
+
+
+                                                                                                                                                                                                                                   Credits
+Sl.        Course and
+                                              Course Title
+
+
+
+
+                                                                                                                                                                             hours
+No        Course Code
+
+                                                                                                                          L           T            P          S
+ 1      PCC       BEC401    Electromagnetics Theory                          TD: ECE /ETE                                3           0            0                         03           50            50           100            3
+                                                                             PSB: ECE/ETE
+ 2      IPCC      BEC402    Principles of Communication Systems              TD: ECE /ETE                                3           0            2                         03           50            50           100            4
+                                                                             PSB: ECE/ETE
+
+
+ 3      IPCC      BEC403    Control Systems                                  TD: ECE /ETE                                3           0            2                         03           50            50           100            4
+                                                                             PSB: ECE/ETE
+ 4      PCCL      BECL404   Communication Lab                                TD: ECE /ETE                                0           0            2                         03           50            50           100            1
+                                                                             PSB: ECE/ETE
+ 5      ESC       BEC405x   ESC/ETC/PLC                                      TD: ECE /ETE                                3           0            0                         03           50            50           100            3
+                                                                             PSB: ECE/ETE
+
+                                                                             TD and PSB:
+                                                                                                                         If the course is Theory
+                                                                                                                                                                            01
+        AEC/                Ability Enhancement Course/Skill                 Concerned                                   1       0      0
+ 6
+        SEC     BXX456x                                                      department                                                                                                  50            50           100            1
+                            Enhancement Course- IV                                                                         If the course is a lab
+                                                                                                                                                                            02
+                                                                                                                         0       0      2
+ 4      BSC      BBOK407    Biology For Engineers                               TD / PSB: BT, CHE,                       3       0      0                                   03           50            50           100            3
+ 7      UHV      BUHK408    Universal human values course                          Any Department                        1       0      0                                   01           50            50           100            1
+                 BNSK459    National Service Scheme (NSS)                          NSS coordinator
+                                                                                Physical Education
+ 9       MC      BPEK459    Physical Education (PE) (Sports and Athletics)           Director
+                                                                                                                          0           0           2                                      100            ---         100            0
+                 BYOK459    Yoga                                                  Yoga Teacher
+                                                                                                                                                                           Total         500           400          900            20
+
+
+JBOS 10.02.2023 / V5
+                                                                                                                                                                     4
+PCC: Professional Core Course, PCCL: Professional Core Course laboratory, UHV: Universal Human Value Course, MC: Mandatory Course (Non-credit), AEC: Ability
+Enhancement Course, SEC: Skill Enhancement Course, L: Lecture, T: Tutorial, P: Practical S= SDA: Skill Development Activity, CIE: Continuous Internal Evaluation, SEE:
+Semester End Evaluation. K :This letter in the course code indicates common to all the stream of engineering.
+
+
+
+
+JBOS 10.02.2023 / V5
+                                                                                                                                                                         5
+
+                                                              Engineering Science Course (ESC/ETC/PLC)
+BEC405A         Microcontrollers                                                     BEC405C       Operating Systems
+BEC405B         Industrial Electronics                                               BEC405D       Data Structures using C
+                                                    Ability Enhancement Course / Skill Enhancement Course - IV
+BEC456A         Microcontroller Lab                                                  BEC456C       Octave Programming
+BEC456B         Programmable Logic Controllers                                             BEC456D        Data Structures Lab using C
+Professional Core Course (IPCC): Refers to Professional Core Course Theory Integrated with practical of the same course. Credit for IPCC can be 04 and its Teaching–
+Learning hours (L : T : P) can be considered as (3 : 0 : 2) or (2 : 2 : 2). The theory part of the IPCC shall be evaluated both by CIE and SEE. The practical part shall be
+evaluated by only CIE (no SEE). However, questions from the practical part of IPCC shall be included in the SEE question paper. For more details, the regulation governing
+the Degree of Bachelor of Engineering /Technology (B.E./B.Tech.) 2022-23
+National Service Scheme /Physical Education/Yoga: All students have to register for any one of the courses namely National Service Scheme (NSS), Physical Education
+(PE)(Sports and Athletics), and Yoga(YOG) with the concerned coordinator of the course during the first week of III semesters. Activities shall be carried out between III
+semester to the VI semester (for 4 semesters). Successful completion of the registered course and requisite CIE score is mandatory for the award of the degree. The
+events shall be appropriately scheduled by the colleges and the same shall be reflected in the calendar prepared for the NSS, PE, and Yoga activities. These courses shall
+not be considered for vertical progression as well as for the calculation of SGPA and CGPA, but completion of the courses is mandatory for the award of degree.
+
+
+
+
+JBOS 10.02.2023 / V5
+

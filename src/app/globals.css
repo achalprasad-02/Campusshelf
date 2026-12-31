@@ -1,0 +1,630 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.875rem;
+  /* CampusShelf light academic palette — Modern Teal + Mist + Coral.
+     One identity across the public site and all three portals:
+     background #EDF3F2 · cards #FAF8F4 · deep teal #1F4148 ·
+     primary buttons #467C78 · coral highlights #E78F78 · text #263B3D */
+  --background: #edf3f2;
+  --foreground: #263b3d;
+  --card: #faf8f4;
+  --card-foreground: #263b3d;
+  --popover: #faf8f4;
+  --popover-foreground: #263b3d;
+  --primary: #467c78;
+  --primary-foreground: #f7fbfa;
+  --secondary: #e1ece9;
+  --secondary-foreground: #1f4148;
+  --muted: #e1ece9;
+  --muted-foreground: #587072;
+  --accent: #d9e7e4;
+  --accent-foreground: #1f4148;
+  --destructive: #b34a35;
+  --border: #d5e3e0;
+  --input: #c3d6d2;
+  --ring: #467c78;
+  --chart-1: #467c78;
+  --chart-2: #e78f78;
+  --chart-3: #2a565e;
+  --chart-4: #d9a441;
+  --chart-5: #7d9467;
+  --sidebar: #1f4148;
+  --sidebar-foreground: #dce9e6;
+  --sidebar-primary: #e78f78;
+  --sidebar-primary-foreground: #1f4148;
+  --sidebar-accent: #2a565e;
+  --sidebar-border: #2a565e;
+  --sidebar-ring: #467c78;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  ::selection {
+    background: rgba(70, 124, 120, 0.28);
+    color: #16333a;
+  }
+}
+
+/* ---------- CampusShelf custom tokens & utilities ----------
+   Legacy token names (navy/gold/bluegrey) are kept for compatibility
+   across all views; values now carry the Modern Teal + Mist + Coral
+   identity so every page re-themes consistently. */
+
+@theme inline {
+  --color-navy: #1f4148;        /* deep teal — headings & key text */
+  --color-navy-dark: #16333a;
+  --color-navy-deep: #122a30;
+  --color-navy-light: #2a565e;
+  --color-gold: #e78f78;        /* muted coral — small highlights only */
+  --color-gold-deep: #c56a52;
+  --color-gold-soft: #f2c3b3;
+  --color-gold-tint: #fbeae4;
+  --color-ivory: #edf3f2;       /* soft mist — light text & portal background */
+  --color-bluegrey: #587072;    /* ink-soft — secondary labels */
+  --color-bluegrey-tint: #d9e7e4;
+  --color-terracotta: #e78f78;
+  --color-sage: #467c78;        /* muted teal — availability, success */
+  /* New palette primitives */
+  --color-sage-soft: #e1ece9;
+  --color-beige: #e1ece9;
+  --color-olive: #467c78;
+  --color-olive-dark: #3a6864;
+  --color-cream: #faf8f4;
+
+  /* ---- Modern Teal + Mist + Coral theme (public site & student portal) ----
+     Deep teal #1F4148 · Soft mist #EDF3F2 · Pale aqua #E1ECE9
+     Muted teal #467C78 · Soft coral #E78F78 · Warm off-white #FAF8F4
+     Deep charcoal-green #263B3D */
+  --color-teal-deep: #1f4148;      /* primary navigation & hero */
+  --color-teal-dark: #16333a;      /* darker band of the hero */
+  --color-teal-mid: #2a565e;       /* hover / active shade */
+  --color-mist: #edf3f2;           /* main page background */
+  --color-aqua: #e1ece9;           /* secondary sections */
+  --color-teal-action: #467c78;    /* primary buttons */
+  --color-teal-action-dark: #3a6864;
+  --color-coral: #e78f78;          /* highlights, badges, notifications */
+  --color-coral-deep: #c56a52;     /* coral text on light backgrounds */
+  --color-coral-tint: #fbeae4;
+  --color-panel: #faf8f4;          /* warm off-white cards & panels */
+  --color-ink: #263b3d;            /* main text — deep charcoal-green */
+  --color-ink-soft: #587072;       /* secondary text on light backgrounds */
+  --color-teal-tint: #d9e7e4;      /* subtle teal wash for chips/borders */
+}
+
+/* Teal-theme shadow + surface utilities (used by the student-facing pages) */
+
+.teal-nav {
+  background:
+    radial-gradient(1200px 400px at 80% -30%, rgba(70, 124, 120, 0.35), transparent 60%),
+    linear-gradient(180deg, #23505a 0%, #1f4148 55%, #1b3a40 100%);
+}
+
+.hero-teal {
+  background:
+    radial-gradient(1000px 520px at 88% -10%, rgba(231, 143, 120, 0.16), transparent 62%),
+    radial-gradient(900px 480px at -8% 108%, rgba(225, 236, 233, 0.10), transparent 58%),
+    linear-gradient(158deg, #234e57 0%, #1f4148 46%, #183640 100%);
+}
+
+.hero-grid-teal {
+  background-image:
+    linear-gradient(rgba(237, 243, 242, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(237, 243, 242, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, black 30%, transparent 75%);
+}
+
+.shadow-teal-soft {
+  box-shadow:
+    0 1px 2px rgba(31, 65, 72, 0.06),
+    0 4px 16px -6px rgba(31, 65, 72, 0.14);
+}
+
+.shadow-teal-lift {
+  box-shadow:
+    0 2px 4px rgba(31, 65, 72, 0.07),
+    0 16px 38px -12px rgba(31, 65, 72, 0.28);
+}
+
+.card-teal {
+  background: var(--color-panel);
+  border: 1px solid rgba(31, 65, 72, 0.10);
+  box-shadow:
+    0 1px 2px rgba(31, 65, 72, 0.05),
+    0 4px 16px -6px rgba(31, 65, 72, 0.10);
+  transition: box-shadow 0.28s ease, transform 0.28s ease, border-color 0.28s ease;
+}
+
+.card-teal:hover {
+  box-shadow:
+    0 2px 4px rgba(31, 65, 72, 0.08),
+    0 18px 42px -14px rgba(31, 65, 72, 0.26);
+  transform: translateY(-3px);
+}
+
+.glass-teal {
+  background: rgba(250, 248, 244, 0.10);
+  border: 1px solid rgba(237, 243, 242, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-light-teal {
+  background: rgba(250, 248, 244, 0.72);
+  border: 1px solid rgba(217, 231, 228, 0.9);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.ornament-coral {
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: var(--color-coral);
+  flex-shrink: 0;
+}
+
+.text-coral-gradient {
+  background: linear-gradient(115deg, #f2a48d 0%, #e78f78 45%, #d3795f 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-teal-gradient {
+  background: linear-gradient(140deg, #1f4148 20%, #467c78 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.aqua-band {
+  background: linear-gradient(180deg, #e1ece9 0%, #e9f1ef 100%);
+}
+
+.cs-scroll-teal::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.cs-scroll-teal::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cs-scroll-teal::-webkit-scrollbar-thumb {
+  background: #c3d7d3;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.cs-scroll-teal::-webkit-scrollbar-thumb:hover {
+  background: #467c78;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+  font-variation-settings: "opsz" 42, "SOFT" 30;
+  letter-spacing: -0.015em;
+}
+
+/* ---------- Premium shadows (teal-tinted) ---------- */
+
+.shadow-soft {
+  box-shadow:
+    0 1px 2px rgba(31, 65, 72, 0.05),
+    0 4px 16px -6px rgba(31, 65, 72, 0.12);
+}
+.shadow-lift {
+  box-shadow:
+    0 2px 4px rgba(31, 65, 72, 0.06),
+    0 14px 36px -12px rgba(31, 65, 72, 0.24);
+}
+.shadow-card-hover {
+  box-shadow:
+    0 1px 2px rgba(31, 65, 72, 0.05),
+    0 4px 16px -6px rgba(31, 65, 72, 0.12);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* ---------- Card interactions ---------- */
+
+.card-hover {
+  transition: box-shadow 0.28s ease, transform 0.28s ease, border-color 0.28s ease;
+}
+.card-hover:hover {
+  box-shadow:
+    0 2px 4px rgba(31, 65, 72, 0.07),
+    0 16px 40px -14px rgba(31, 65, 72, 0.26);
+  transform: translateY(-3px);
+}
+
+/* ---------- Gradient text ---------- */
+
+.text-gold-gradient {
+  background: linear-gradient(115deg, #f2a48d 0%, #e78f78 45%, #d3795f 80%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-navy-gradient {
+  background: linear-gradient(140deg, #1f4148 20%, #467c78 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Decorative backgrounds ---------- */
+
+/* Light academic hero: soft mist + pale aqua */
+.hero-bookshelf {
+  background:
+    radial-gradient(1100px 460px at 85% -12%, rgba(250, 248, 244, 0.95), transparent 62%),
+    radial-gradient(900px 420px at -10% 110%, rgba(231, 143, 120, 0.12), transparent 60%),
+    linear-gradient(158deg, #edf3f2 0%, #e9f1ef 48%, #e1ece9 100%);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(31, 65, 72, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31, 65, 72, 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 40%, black 30%, transparent 75%);
+}
+
+.paper-texture {
+  background-color: transparent;
+  background-image: radial-gradient(rgba(31, 65, 72, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Deep teal surface (portal rails, stat band) */
+.navy-pattern {
+  background-color: #1f4148;
+  background-image:
+    radial-gradient(rgba(237, 243, 242, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(233, 238, 224, 0.16);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-light {
+  background: rgba(246, 243, 232, 0.66);
+  border: 1px solid rgba(215, 221, 196, 0.8);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* ---------- Ornaments ---------- */
+
+.gold-rule {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #e78f78 50%, transparent);
+}
+
+.ornament-diamond {
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: #e78f78;
+  flex-shrink: 0;
+}
+
+/* ---------- CampusShelf placeholder cover gradients (navy/teal identity) ----------
+   Used only for catalogue books whose genuine publisher cover could not be
+   verified. Eight subtle deep-teal → navy washes, never a fake publisher
+   jacket. */
+
+.spine-gradient-0 { background: linear-gradient(160deg, #23505a 0%, #2a565e 55%, #1f4148 100%); }
+.spine-gradient-1 { background: linear-gradient(160deg, #2a565e 0%, #31636a 55%, #234e57 100%); }
+.spine-gradient-2 { background: linear-gradient(160deg, #1f4148 0%, #2a565e 55%, #16333a 100%); }
+.spine-gradient-3 { background: linear-gradient(160deg, #467c78 0%, #3a6864 55%, #2a4d4a 100%); }
+.spine-gradient-4 { background: linear-gradient(160deg, #16333a 0%, #23505a 55%, #122a30 100%); }
+.spine-gradient-5 { background: linear-gradient(160deg, #2f5a5c 0%, #467c78 55%, #315f5c 100%); }
+.spine-gradient-6 { background: linear-gradient(160deg, #1b3a40 0%, #2f5a5c 55%, #1f4148 100%); }
+.spine-gradient-7 { background: linear-gradient(160deg, #3a6864 0%, #2a565e 55%, #23505a 100%); }
+
+/* ---------- Homepage bookshelf — colourful book spines ----------
+   Hero illustration only: eight distinct, tasteful cover colours with a
+   paper label band and spine shading so each volume reads as a real book.
+   Catalogue placeholder covers keep the deep-teal spine-gradient washes. */
+.shelf-book {
+  position: relative;
+  width: 100%;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow:
+    inset -3px 0 4px rgba(18, 42, 48, 0.28),
+    inset 2px 0 3px rgba(255, 255, 255, 0.16),
+    0 2px 6px rgba(18, 42, 48, 0.35);
+  transition: transform 0.3s ease;
+}
+.shelf-book:hover {
+  transform: translateY(-4px);
+}
+/* paper label with text lines near the top of every spine */
+.shelf-book::before {
+  content: "";
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: 10%;
+  height: 30%;
+  border-radius: 2px;
+  background-color: rgba(250, 248, 244, 0.92);
+  background-image: repeating-linear-gradient(
+    180deg,
+    rgba(31, 65, 72, 0.42) 0 2px,
+    transparent 2px 6px
+  );
+  background-size: 58% 46%;
+  background-position: center 24%;
+  background-repeat: no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(31, 65, 72, 0.1);
+}
+/* small footer band near the base */
+.shelf-book::after {
+  content: "";
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  bottom: 8%;
+  height: 4.5%;
+  border-radius: 2px;
+  background: rgba(250, 248, 244, 0.5);
+}
+.shelf-book-0 { background: linear-gradient(165deg, #d98a63 0%, #c96f4f 55%, #b05a3e 100%); }
+.shelf-book-1 { background: linear-gradient(165deg, #e0b25c 0%, #d09a3e 55%, #b2822c 100%); }
+.shelf-book-2 { background: linear-gradient(165deg, #7fae8b 0%, #639a71 55%, #4e815b 100%); }
+.shelf-book-3 { background: linear-gradient(165deg, #d18a86 0%, #bd6b68 55%, #a45553 100%); }
+.shelf-book-4 { background: linear-gradient(165deg, #6fa3a8 0%, #55888f 55%, #427078 100%); }
+.shelf-book-5 { background: linear-gradient(165deg, #a487b5 0%, #8d6ba0 55%, #755887 100%); }
+.shelf-book-6 { background: linear-gradient(165deg, #e2987e 0%, #e78f78 55%, #d07259 100%); }
+.shelf-book-7 { background: linear-gradient(165deg, #5f7d8c 0%, #4a6675 55%, #38515f 100%); }
+
+/* Subtle academic-subject patterns layered over the placeholder washes.
+   Very low opacity — texture, not artwork — so the cover stays professional. */
+
+.cover-pattern-tech { /* computing / software / data — fine grid */
+  background-image:
+    linear-gradient(rgba(237, 243, 242, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(237, 243, 242, 0.07) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.cover-pattern-math { /* mathematics — diagonal cross-hatch */
+  background-image:
+    linear-gradient(45deg, rgba(237, 243, 242, 0.06) 1px, transparent 1px),
+    linear-gradient(-45deg, rgba(237, 243, 242, 0.06) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.cover-pattern-circuit { /* electrical / electronics / communication — dot matrix */
+  background-image: radial-gradient(rgba(237, 243, 242, 0.10) 1px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+.cover-pattern-blueprint { /* mechanical / civil / workshop — ruled lines */
+  background-image: linear-gradient(rgba(237, 243, 242, 0.06) 1px, transparent 1px);
+  background-size: 100% 12px;
+}
+
+.cover-pattern-dots { /* languages, sciences, management — soft diagonal dots */
+  background-image: radial-gradient(rgba(237, 243, 242, 0.08) 1px, transparent 1.6px);
+  background-size: 14px 14px;
+  background-position: 0 0, 7px 7px;
+}
+
+/* ---------- Scrollbars ---------- */
+
+.cs-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.cs-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cs-scroll::-webkit-scrollbar-thumb {
+  background: #c3d7d3;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.cs-scroll::-webkit-scrollbar-thumb:hover {
+  background: #467c78;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.cs-scroll-dark::-webkit-scrollbar {
+  width: 8px;
+}
+.cs-scroll-dark::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cs-scroll-dark::-webkit-scrollbar-thumb {
+  background: #2a565e;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.cs-scroll-dark::-webkit-scrollbar-thumb:hover {
+  background: #e78f78;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* ---------- Animations ---------- */
+
+.fade-in-up {
+  animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scale-in {
+  animation: scaleIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+.float-slower {
+  animation: floatSlow 8s ease-in-out 1.2s infinite;
+}
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.stagger-1 { animation-delay: 60ms; }
+.stagger-2 { animation-delay: 120ms; }
+.stagger-3 { animation-delay: 180ms; }
+.stagger-4 { animation-delay: 240ms; }
+.stagger-5 { animation-delay: 300ms; }
+
+/* gentle shimmer sweep for hero book spines */
+.shine-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.shine-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.22) 48%, transparent 62%);
+  transform: translateX(-120%);
+  animation: shineSweep 5.5s ease-in-out infinite;
+}
+@keyframes shineSweep {
+  0%, 55% {
+    transform: translateX(-120%);
+  }
+  85%, 100% {
+    transform: translateX(120%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up,
+  .scale-in,
+  .float-slow,
+  .float-slower,
+  .shine-sweep::after {
+    animation: none;
+  }
+}

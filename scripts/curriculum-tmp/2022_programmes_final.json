@@ -1,0 +1,6804 @@
+[
+ {
+  "programme": "CSE",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/38csesch.pdf",
+    "file": "38csesch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATS101",
+     "name": "Mathematics-I for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS102",
+     "name": "Applied Physics for CSE stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS103",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of Java Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCHES102",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BETC105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105A",
+     "name": "Smart Materials and systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105B",
+     "name": "GREEN BUILDINGS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105C",
+     "name": "Introduction to Nano Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATS201",
+     "name": "Mathematics-II for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCHES202",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "KIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System (PLC-II) Programming Language",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS202",
+     "name": "Applied Physics for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS203",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205A",
+     "name": "Smart materials and Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205B",
+     "name": "Green Buildings",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205C",
+     "name": "Introduction to Nano Technology Communication",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205E",
+     "name": "Renewable Energy Sources",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "3": [
+    {
+     "code": "BCS301",
+     "name": "Mathematics for Computer Science",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS302",
+     "name": "Digital Design & Computer Organization",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS303",
+     "name": "Operating Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS304",
+     "name": "Data Structures and Applications",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL305",
+     "name": "Data Structures Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306A",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306B",
+     "name": "Object Oriented Programming with C++",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358A",
+     "name": "Data Analytics with Excel",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358B",
+     "name": "R Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358C",
+     "name": "Project Management with Git",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358D",
+     "name": "Data Visualization with Python",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306C",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306D",
+     "name": "Object Oriented Programming with C++",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "4": [
+    {
+     "code": "BCS401",
+     "name": "Analysis & Design of Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS402",
+     "name": "Microcontrollers",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS403",
+     "name": "Database Management Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL404",
+     "name": "Analysis & Design of Algorithms Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BBOC407",
+     "name": "Biology for Computer Engineers",
+     "category": "BSC",
+     "source": "db"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK459",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456A",
+     "name": "Green IT and Sustainability",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456B",
+     "name": "Capacity Planning for IT",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405A",
+     "name": "Discrete Mathematical Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405B",
+     "name": "Graph Theory",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405C",
+     "name": "Optimization Technique",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405D",
+     "name": "Linear Algebra",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456C",
+     "name": "UI/UX",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL456D",
+     "name": "Technical writing using LATEX",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "5": [
+    {
+     "code": "BCS501",
+     "name": "Software Engineering & Project Management",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS502",
+     "name": "Computer Networks",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS503",
+     "name": "Theory of Computation",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL504",
+     "name": "Web Technology Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BCS586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "db"
+    },
+    {
+     "code": "BCS508",
+     "name": "Environmental Studies and E-waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515A",
+     "name": "Computer Graphics",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515B",
+     "name": "Artificial Intelligence",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515C",
+     "name": "Unix System Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515D",
+     "name": "Distributed Systems",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "6": [
+    {
+     "code": "BCS601",
+     "name": "Cloud Computing (Open Stack /Google)",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS602",
+     "name": "Machine Learning",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS685",
+     "name": "Project Phase I",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL606",
+     "name": "Machine Learning lab AEC/SD",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BNSK658",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BCS613A",
+     "name": "Blockchain Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS613B",
+     "name": "Computer Vision",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654A",
+     "name": "Introduction to Data Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654B",
+     "name": "Fundamentals of Operating Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL657B",
+     "name": "React",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI654D",
+     "name": "Introduction to Artificial Intelligence",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAIL657C",
+     "name": "Generative",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL657D",
+     "name": "Devops",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS654C",
+     "name": "Mobile Application Development",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BYOK658",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS613C",
+     "name": "Compiler Design",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS613D",
+     "name": "Advanced Java",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "7": [
+    {
+     "code": "BCS701",
+     "name": "Internet of Things",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS702",
+     "name": "Parallel Computing",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS703",
+     "name": "Cryptography & Network Security",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS714A",
+     "name": "Deep Learning",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS714B",
+     "name": "Natural Language Processing",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755A",
+     "name": "Introduction to DBMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755B",
+     "name": "Introduction to Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD714D",
+     "name": "Social Network Analysis",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS714D",
+     "name": "Big Data Analytics",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755C",
+     "name": "Software Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755D",
+     "name": "Introduction to Algorithms",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "8": [
+    {
+     "code": "BCS803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS801B",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS802B",
+     "name": "Internship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS802C",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "db"
+    }
+   ]
+  }
+ },
+ {
+  "programme": "ISE",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/38issch.pdf",
+    "file": "38issch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATS101",
+     "name": "Mathematics-I for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS102",
+     "name": "Applied Physics for CSE stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS103",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of Java Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCHES102",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BETC105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105A",
+     "name": "Smart Materials and systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105B",
+     "name": "GREEN BUILDINGS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105C",
+     "name": "Introduction to Nano Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATS201",
+     "name": "Mathematics-II for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCHES202",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "KIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System (PLC-II) Programming Language",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS202",
+     "name": "Applied Physics for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS203",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205A",
+     "name": "Smart materials and Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205B",
+     "name": "Green Buildings",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205C",
+     "name": "Introduction to Nano Technology Communication",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205E",
+     "name": "Renewable Energy Sources",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "3": [
+    {
+     "code": "BCS301",
+     "name": "Mathematics for Computer Science",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS302",
+     "name": "Digital Design & Computer Organization",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS303",
+     "name": "Operating Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS304",
+     "name": "Data Structures and Applications",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL305",
+     "name": "Data Structures Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BCS306A",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306B",
+     "name": "Object Oriented Programming with C++",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358A",
+     "name": "Data Analytics with Excel",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358B",
+     "name": "R Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358C",
+     "name": "Project Management with Git",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358D",
+     "name": "Data Visualization with Python",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306C",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306D",
+     "name": "Object Oriented Programming with C++",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "4": [
+    {
+     "code": "BCS401",
+     "name": "Analysis & Design of Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS402",
+     "name": "Advanced Java",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS403",
+     "name": "Database Management Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL404",
+     "name": "Analysis & Design of Algorithms Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BBOC407",
+     "name": "Biology for Computer Engineers",
+     "category": "BSC",
+     "source": "db"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK459",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456A",
+     "name": "Green IT and Sustainability",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456B",
+     "name": "Capacity Planning for IT",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405A",
+     "name": "Discrete Mathematical Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405B",
+     "name": "Graph Theory",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405C",
+     "name": "Optimization Technique",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405D",
+     "name": "Linear Algebra",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS456C",
+     "name": "UI/UX",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL456D",
+     "name": "Technical writing using LATEX",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "5": [
+    {
+     "code": "BCS501",
+     "name": "Software Engineering & Project Management",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS502",
+     "name": "Computer Networks",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS503",
+     "name": "Theory of Computation",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BAIL504",
+     "name": "Data Visualization Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BIS586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "db"
+    },
+    {
+     "code": "BCS508",
+     "name": "Environmental Studies and E-waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI515A",
+     "name": "Computer Vision",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515B",
+     "name": "Artificial Intelligence",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515C",
+     "name": "Unix System Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515D",
+     "name": "Distributed Systems",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "6": [
+    {
+     "code": "BIS601",
+     "name": "Full Stack Development",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS602",
+     "name": "Machine Learning",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BIS685",
+     "name": "Project Phase I",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL606",
+     "name": "Machine Learning lab AEC/SD",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BNSK658",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BCS613A",
+     "name": "Blockchain Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS613B",
+     "name": "Internet of Things",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654A",
+     "name": "Introduction to Data Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654B",
+     "name": "Fundamentals of Operating Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL657B",
+     "name": "React",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI654D",
+     "name": "Introduction to Artificial Intelligence",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAIL657C",
+     "name": "Generative",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL657D",
+     "name": "Devops",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS613D",
+     "name": "Cloud Computing and Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS654C",
+     "name": "Mobile Application Development",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BYOK658",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS613C",
+     "name": "Compiler Design",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "7": [
+    {
+     "code": "BIS701",
+     "name": "Big Data Analytics",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS702",
+     "name": "Parallel Computing",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BIS703",
+     "name": "Information & Network Security",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BIS786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS714A",
+     "name": "Deep Learning",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS714B",
+     "name": "Software Quality Assurance",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755A",
+     "name": "Introduction to DBMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755B",
+     "name": "Introduction to Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD714D",
+     "name": "Social Network Analysis",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755C",
+     "name": "Software Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS714C",
+     "name": "Embedded Systems",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "8": [
+    {
+     "code": "BIS803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS801B",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIS802B",
+     "name": "Internship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIS802C",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "db"
+    }
+   ]
+  }
+ },
+ {
+  "programme": "AI & ML",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/38aimlsch.pdf",
+    "file": "38aimlsch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATS101",
+     "name": "Mathematics-I for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS102",
+     "name": "Applied Physics for CSE stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS103",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of Java Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCHES102",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BETC105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105A",
+     "name": "Smart Materials and systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105B",
+     "name": "GREEN BUILDINGS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105C",
+     "name": "Introduction to Nano Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATS201",
+     "name": "Mathematics-II for Computer Science and Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCHES202",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "KIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System (PLC-II) Programming Language",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYS202",
+     "name": "Applied Physics for CSE Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPOPS203",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205A",
+     "name": "Smart materials and Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205B",
+     "name": "Green Buildings",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205C",
+     "name": "Introduction to Nano Technology Communication",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205E",
+     "name": "Renewable Energy Sources",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "3": [
+    {
+     "code": "BCS301",
+     "name": "Mathematics for Computer Science",
+     "category": "PCC/BSC",
+     "source": "db"
+    },
+    {
+     "code": "BCS302",
+     "name": "Digital Design & Computer Organization",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS303",
+     "name": "Operating Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS304",
+     "name": "Data Structures and Applications",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL305",
+     "name": "Data Structures Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS306A",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDS306B",
+     "name": "Python Programming for Data Science",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358A",
+     "name": "Data Analytics with Excel",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI358B",
+     "name": "Ethics and Public Policy for",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI306D",
+     "name": "Python Programming for Data Science",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BALI358D",
+     "name": "PHP Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL358C",
+     "name": "Project Management with Git",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDS306C",
+     "name": "Data Analytics with R",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "4": [
+    {
+     "code": "BCS401",
+     "name": "Analysis & Design of Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD402",
+     "name": "Artificial Intelligence",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS403",
+     "name": "Database Management Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCSL404",
+     "name": "Analysis & Design of Algorithms Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BBOK407",
+     "name": "Biology For Engineers",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK459",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDSL456A",
+     "name": "Scala",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDSL456B",
+     "name": "MangoDB",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405A",
+     "name": "Discrete Mathematical Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI405B",
+     "name": "Metric Spaces",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI405D",
+     "name": "Algorithmic Game Theory",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BBOC407",
+     "name": "Biology for Computer Engineers",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS405C",
+     "name": "Optimization Technique",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDSL456C",
+     "name": "MERN",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BDSL456D",
+     "name": "Julia",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "5": [
+    {
+     "code": "BCS501",
+     "name": "Software Engineering & Project Management",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS502",
+     "name": "Computer Networks",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BCS503",
+     "name": "Theory of Computation",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BAIL504",
+     "name": "Data Visualization Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BAI586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "db"
+    },
+    {
+     "code": "BCS508",
+     "name": "Environmental Studies and E-waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI515A",
+     "name": "Computer Vision",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI515B",
+     "name": "Information Retrieval",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515C",
+     "name": "Unix System Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS515D",
+     "name": "Distributed Systems",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "6": [
+    {
+     "code": "BAI601",
+     "name": "Natural Language Processing",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BAI602",
+     "name": "Machine Learning -I",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BAI685",
+     "name": "Project Phase I",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAIL606",
+     "name": "Machine Learning lab AEC/SD",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BNSK658",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BAI613A",
+     "name": "Human-Centred",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS613D",
+     "name": "Cloud Computing and Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654A",
+     "name": "Introduction to Data Structures",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS654B",
+     "name": "Fundamentals of Operating Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCGL657A",
+     "name": "Mobile Application Development with Flutter",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BADL657B",
+     "name": "UI/UX",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI613D",
+     "name": "Time Series Analysis",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI654D",
+     "name": "Introduction to Artificial Intelligence",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAIL657C",
+     "name": "Generative",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS613A",
+     "name": "Blockchain Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCSL657D",
+     "name": "Devops",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIS654C",
+     "name": "Mobile Application Development",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BYOK658",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "7": [
+    {
+     "code": "BAI701",
+     "name": "Deep Learning & Reinforcement Learning",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BAI702",
+     "name": "Machine Learning -II",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BAD703",
+     "name": "Data Security & Privacy",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BAI786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD714D",
+     "name": "Social Network Analysis",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD714B",
+     "name": "Business Analytics",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755A",
+     "name": "Introduction to DBMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755B",
+     "name": "Introduction to Algorithms",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAD714C",
+     "name": "Data Engineering & MLOps",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS714D",
+     "name": "Big Data Analytics",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCS755C",
+     "name": "Software Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "8": [
+    {
+     "code": "BAI803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BAI801B",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI802B",
+     "name": "Internship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI802C",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "db"
+    }
+   ]
+  }
+ },
+ {
+  "programme": "AI & Data Science",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/38aidssch.pdf",
+    "file": "38aidssch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATS101",
+     "name": "Mathematics-I for CSE Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYS102",
+     "name": "Applied Physics for CSE stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPOPS103",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHES102",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "pdf"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATS201",
+     "name": "Mathematics-II forCSE Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHES202",
+     "name": "Applied Chemistry for CSE Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "KIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYS202",
+     "name": "Applied Physics for CSE Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPOPS203",
+     "name": "Principles of Programming Using C",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "3": [
+    {
+     "code": "BCS301",
+     "name": "Mathematics for Computer Science",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS302",
+     "name": "Digital Design & Computer Organization",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS304",
+     "name": "Data Structures and Applications",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCSL305",
+     "name": "Data Structures Lab ESC/ETC/PLC",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS306A",
+     "name": "Object Oriented Programming with Java",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BDS306B",
+     "name": "Python Programming for Data Science",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS358A",
+     "name": "Data Analytics with Excel",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI358B",
+     "name": "Ethics and Public Policy for AI",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "4": [
+    {
+     "code": "BCS401",
+     "name": "Analysis & Design of Algorithms",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI402",
+     "name": "Artificial Intelligence",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS403",
+     "name": "Database Management Systems",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCSL404",
+     "name": "Analysis & Design of Algorithms Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK459",
+     "name": "Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Total 400",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BDSL456A",
+     "name": "Scala",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BDSL456B",
+     "name": "MangoDB Engineering Science Course (ESC/ETC/PLC)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS405A",
+     "name": "Discrete Mathematics Structures",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI405B",
+     "name": "Metric Spaces",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "5": [
+    {
+     "code": "BCS501",
+     "name": "Management",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS502",
+     "name": "Computer Networks",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS503",
+     "name": "Theory of Computation",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAIL504",
+     "name": "Data Visualization Lab PEC BXX515x",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS508",
+     "name": "Management",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI515A",
+     "name": "Computer Vision",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD515B",
+     "name": "Data Warehousing",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "6": [
+    {
+     "code": "BAD601",
+     "name": "Big Data Analytics",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS602",
+     "name": "Machine Learning PEC BXX613x OEC BXX654x",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD685",
+     "name": "Project Phase I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCSL606",
+     "name": "Machine Learning lab AEC/SD BXX657x Course V",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK658",
+     "name": "Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAI613A",
+     "name": "Human-Centred AI",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD613B",
+     "name": "Natural Language Processing",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS654A",
+     "name": "Introduction to Data Structures",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS654B",
+     "name": "Fundamentals of Operating Systems",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCGL657A",
+     "name": "Mobile Application Development with Flutter",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BADL657B",
+     "name": "UI/UX",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "7": [
+    {
+     "code": "BAI701",
+     "name": "Deep Learning & Reinforcement Learning",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD702",
+     "name": "Statistical Machine Learning",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD703",
+     "name": "Data Security & Privacy PEC BAD714x OEC BAD755x",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD786",
+     "name": "Major Project Phase-II Professional Elective",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD714A",
+     "name": "Scalable Data Systems",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD714B",
+     "name": "Business Analytics",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS755A",
+     "name": "Introduction to DBMS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCS755B",
+     "name": "Introduction to Algorithms",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "8": [
+    {
+     "code": "BAD883",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD801B",
+     "name": "Open Elective Courses (Online Courses)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BAD802B",
+     "name": "Internship",
+     "category": "",
+     "source": "pdf"
+    }
+   ]
+  }
+ },
+ {
+  "programme": "ECE",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/ecesch.pdf",
+    "file": "ecesch.pdf"
+   },
+   {
+    "semesters": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/5ecesch.pdf",
+    "file": "5ecesch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATE101",
+     "name": "Mathematics-I for Electrical & Electronics Engineering Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYE102",
+     "name": "Applied Physics for EEE Stream PHY",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BEEE103",
+     "name": "Elements of Electrical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BBEE103",
+     "name": "Basic Electronics (For ECE and Allied Branches)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of Java Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCHEE102",
+     "name": "Chemistry for EES",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETC105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105A",
+     "name": "Smart Materials and systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105B",
+     "name": "GREEN BUILDINGS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105C",
+     "name": "Introduction to Nano Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATE201",
+     "name": "Mathematics-II for Electrical & Electronics Engineering Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCHEE202",
+     "name": "Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPWKS206",
+     "name": "Professional Writing Skills in English AEC",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK201A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK202B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK203C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System (PLC-II) Programming Language",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYE202",
+     "name": "Applied Physics for EES PHY",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BEEE203",
+     "name": "Elements of Electrical Engineering EEE/ECE/TCE",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BBEE203",
+     "name": "Basic",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205A",
+     "name": "Smart materials and Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205B",
+     "name": "Green Buildings",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205C",
+     "name": "Introduction to Nano Technology Communication",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205E",
+     "name": "Renewable Energy Sources",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "3": [
+    {
+     "code": "BEC302",
+     "name": "Digital System Design using Verilog",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BEC303",
+     "name": "Electronic Principles and Circuits",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BEC304",
+     "name": "Network Analysis",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BECL305",
+     "name": "Analog and Digital Systems Design Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC306A",
+     "name": "Electronic Devices",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC306B",
+     "name": "Sensors and Instrumentation",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC358A",
+     "name": "LABVIEW programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC358B",
+     "name": "MATLAB Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC306C",
+     "name": "Computer Organization and Architecture",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC306D",
+     "name": "Applied Numerical Methods for EC Engineers",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC358C",
+     "name": "C++ Basics",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC358D",
+     "name": "IOT for Smart Infrastructure",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BMATEC301",
+     "name": "AV Mathematics-III for EC Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "4": [
+    {
+     "code": "BEC401",
+     "name": "Electromagnetics Theory",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BEC402",
+     "name": "Principles of Communication Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BEC403",
+     "name": "Control Systems",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BECL404",
+     "name": "Communication Lab",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BBOK407",
+     "name": "Biology For Engineers",
+     "category": "BSC",
+     "source": "db"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK459",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC405A",
+     "name": "Microcontrollers",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC405B",
+     "name": "Industrial",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC456A",
+     "name": "Microcontroller Lab",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC456B",
+     "name": "Programmable Logic Controllers",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC405C",
+     "name": "Operating Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC405D",
+     "name": "Data Structures using C",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC456C",
+     "name": "Octave Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BEC456D",
+     "name": "Data Structures Lab using C",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "5": [
+    {
+     "code": "BEC501",
+     "name": "Entrepreneurship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC502",
+     "name": "Digital Signal Processing",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC503",
+     "name": "Digital Communication",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BECL504",
+     "name": "Digital Communication Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESK508",
+     "name": "Environmental Studies",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC515A",
+     "name": "Intelligent Systems and Machine Learning Algorithms",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC515B",
+     "name": "Digital Switching and Finite Automata Theory Annexure-I",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "6": [
+    {
+     "code": "BEC601",
+     "name": "Embedded System Design",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC602",
+     "name": "VLSI Design and Testing",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC685",
+     "name": "Major Project Phase I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BECL606",
+     "name": "VLSI Design and Testing Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK658",
+     "name": "Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC613A",
+     "name": "Multimedia Communication Annexure-I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC613B",
+     "name": "Computer and Data Security",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC654A",
+     "name": "Digital System Design using Verilog Annexure-I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC654B",
+     "name": "Consumer",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC657A",
+     "name": "FPGA System Design using Verilog LAB",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC657B",
+     "name": "System Modelling using Simulink Course Technology curriculum",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "7": [
+    {
+     "code": "BEC701",
+     "name": "Microwave Engineering and Antenna Theory",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC702",
+     "name": "Computer Networks and Protocols",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC703",
+     "name": "Wireless Communication Systems",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC714A",
+     "name": "Application Specific Integrated Circuit",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC714B",
+     "name": "Cyber Security",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC755A",
+     "name": "E-waste Management",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC755B",
+     "name": "Automative Electronics Annexure-I Technology curriculum",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "8": [
+    {
+     "code": "BEC803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC801A",
+     "name": "BOS Recommended",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC801B",
+     "name": "BOS Recommended",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC802A",
+     "name": "BOS Recommended",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEC802B",
+     "name": "BOS Recommended Course Internship",
+     "category": "",
+     "source": "pdf"
+    }
+   ]
+  }
+ },
+ {
+  "programme": "EEE",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/34eesch.pdf",
+    "file": "34eesch.pdf"
+   },
+   {
+    "semesters": [
+     5,
+     6,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/58eesch.pdf",
+    "file": "58eesch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATE101",
+     "name": "Mathematics-I for EEE Streams",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYE102",
+     "name": "Applied Physics for EEE Stream PHY",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEE103",
+     "name": "Elementsof Electrical Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BBEE103",
+     "name": "Basic Electronicsfor EEE stream 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHEE102",
+     "name": "Chemistry for EES",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATE201",
+     "name": "Mathematics-II for EESI",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHEE202",
+     "name": "Chemistry for EES",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWKS206",
+     "name": "Professional Writing Skills in English AEC",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK201A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK202B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK203C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYE202",
+     "name": "Applied Physics for EES PHY",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEE203",
+     "name": "Elements of Electrical Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BBEE203",
+     "name": "Basic Electronics 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "3": [
+    {
+     "code": "BEE301",
+     "name": "Engineering Mathematics for",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE302",
+     "name": "Electric Circuit Analysis",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE303",
+     "name": "Analog Electronic Circuits",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE304",
+     "name": "Transformers and Generators",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL305",
+     "name": "Transformers and Generators lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE306A",
+     "name": "Digital Logic Circuits",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE306B",
+     "name": "Electrical Measurements and Instrumentation",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL358A",
+     "name": "SCI LAB/MATLAB for Transformers and Generators",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL358C",
+     "name": "Circuit Laboratory using P Spice",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "4": [
+    {
+     "code": "BEE401",
+     "name": "Electric Motors",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE402",
+     "name": "Transmission and Distribution",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE403",
+     "name": "Microcontrollers",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL404",
+     "name": "Electric Motors lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BBOK407",
+     "name": "Biology For Engineers",
+     "category": "BSC",
+     "source": "pdf"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK459",
+     "name": "Physical Physical Education (PE) (Sports and",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Education MC Athletics)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga Total 400",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL456A",
+     "name": "Basics of VHDL Lab",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL456C",
+     "name": "PCB Design Laboratory",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE405A",
+     "name": "Electrical Power Generation and Economics",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE405B",
+     "name": "Op-Amp and LIC",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "5": [
+    {
+     "code": "BEE501",
+     "name": "Any branch /EEE",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE502",
+     "name": "Signals & DSP",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE503",
+     "name": "Power",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL504",
+     "name": "Power Electronics Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESK508",
+     "name": "Environmental Studies",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE515A",
+     "name": "High Voltage Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE515B",
+     "name": "Power Electronics for Renewable Energy Systems",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "6": [
+    {
+     "code": "BEE601",
+     "name": "Power system Analysis - I",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE602",
+     "name": "Control Systems",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE685",
+     "name": "Project Phase I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL606",
+     "name": "Control System Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK658",
+     "name": "Physical Physical Education (PE) (Sports and",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Education",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK658",
+     "name": "MC IKS Indian Knowledge System",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE613A",
+     "name": "Medium Voltage Substation Design",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE613B",
+     "name": "Embedded SystemDesign",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE654A",
+     "name": "Utilization of Electrical Power",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE654B",
+     "name": "Technologies of Renewable Energy Sources",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE657A",
+     "name": "Energy Management in Electric Vehicles",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEEL657B",
+     "name": "Simulation of Control of Power Electronics Circuits",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE701",
+     "name": "Switchgear and Protection",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE702",
+     "name": "Industrial Drives and Applications",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE703",
+     "name": "Power system analysis- II",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE714A",
+     "name": "Power System Operation and Control",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE714B",
+     "name": "AI Techniques for Electric and Hybrid Electric Vehicles",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE755A",
+     "name": "Electric Vehicle Technologies",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE755B",
+     "name": "Energy Conservation and Audit Technology curriculum",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE801A",
+     "name": "NPTEL /MOOCS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE801B",
+     "name": "NPTEL /MOOCS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE801C",
+     "name": "NPTEL /MOOCS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE802A",
+     "name": "Industry suggested course/ MOOCS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BEE802B",
+     "name": "Industry suggested course / MOOCS Internship",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "8": []
+  }
+ },
+ {
+  "programme": "Civil",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/civsch.pdf",
+    "file": "civsch.pdf"
+   },
+   {
+    "semesters": [
+     5,
+     6,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/58civsch.pdf",
+    "file": "58civsch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATC101",
+     "name": "Mathematics-I for Civil Engg stream Applied Physics for",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYC102",
+     "name": "PHY",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCIVC103",
+     "name": "Engineering Mechanics Engineering",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESC104E",
+     "name": "DEPARTMENT",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHEC102",
+     "name": "Applied Chemistry for Civil Engg Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BKSK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BITDK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATC201",
+     "name": "Mathematics-II for Civil Engg Stream",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCHEC202",
+     "name": "Chemistry",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT) 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESC204E",
+     "name": "DEPARTMENT",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPHYC202",
+     "name": "PHY",
+     "category": "ASC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCIVC203",
+     "name": "Engineering Mechanics",
+     "category": "ESC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "DEPARTMENT",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK241A",
+     "name": "Introduction to Civil Engineering",
+     "category": "ESC",
+     "source": "pdf"
+    }
+   ],
+   "3": [
+    {
+     "code": "BCV301",
+     "name": "Strength of Materials",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV302",
+     "name": "Engineering Survey",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV303",
+     "name": "Engineering Geology",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV304",
+     "name": "Water Supply and Waste water Engineering",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV305",
+     "name": "Computer Aided Building Planning and Drawing",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV306A",
+     "name": "Rural, Urban Planning and Architecture",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV306B",
+     "name": "Geospatial Techniques in Practice",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCVL358A",
+     "name": "Data analytics with Excel (0:0:1)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV358B",
+     "name": "Smart Urban Infrastructure",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "4": [
+    {
+     "code": "BCV401",
+     "name": "Analysis of Structures",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV402",
+     "name": "Fluid Mechanics and Hydraulics",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV403",
+     "name": "Transportation Engineering",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCVL404",
+     "name": "Building Materials Testing Lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BBOK407",
+     "name": "Biology For Engineers",
+     "category": "BSC",
+     "source": "pdf"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK459",
+     "name": "Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Total 400",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV456B",
+     "name": "GIS with Quantum GIS",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV405A",
+     "name": "Finance for Professionals",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV405B",
+     "name": "Construction Equipment, Plants and Machinery",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "5": [
+    {
+     "code": "BCV501",
+     "name": "Entrepreneurship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV502",
+     "name": "Geotechnical Engineering",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV503",
+     "name": "Concrete Technology",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV504",
+     "name": "Environmental Engineering Lab PEC BCV515x",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV586",
+     "name": "Mini Project/Extensive Survey Project",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESK508",
+     "name": "Environmental Studies",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV515A",
+     "name": "Numerical Methods in Civil Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV515B",
+     "name": "Occupational Safety and Health Monitoring",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "6": [
+    {
+     "code": "BCV601",
+     "name": "Design of RCC Structures",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV602",
+     "name": "Structures PEC BCV613x OEC BCV654x",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV685",
+     "name": "Major Project Phase I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCVL606",
+     "name": "Software ApplicationLab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK658",
+     "name": "Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV613A",
+     "name": "Design of Bridges",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV613B",
+     "name": "Design of formwork and scaffolding",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV654A",
+     "name": "Water conservation and Rainwater Harvesting",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV654B",
+     "name": "Geographic Information Systems",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV657A",
+     "name": "Building Information Modelling - Advanced",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV657B",
+     "name": "Structural Health Monitoring Using Sensors Course Technology",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV701",
+     "name": "Design of Steel Structures",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV702",
+     "name": "Management",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV703",
+     "name": "Prestressed Concrete",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV714A",
+     "name": "Intelligent Transportation Systems",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV714B",
+     "name": "Earthquake Resistant Structures",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV755A",
+     "name": "Road Safety Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV803",
+     "name": "Internship (Industry/Research) (14",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV801A",
+     "name": "Deep Excavation and Tunnels",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV801B",
+     "name": "Advanced Design of RCC Structures",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV802A",
+     "name": "Energy Conservation in Buildings Green Buildings",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BCV802B",
+     "name": "Occupational Health and Safety Internship",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "8": []
+  }
+ },
+ {
+  "programme": "Mechanical",
+  "schemePdfs": [
+   {
+    "semesters": [
+     3,
+     4
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/mecsch.pdf",
+    "file": "mecsch.pdf"
+   },
+   {
+    "semesters": [
+     5,
+     6,
+     8
+    ],
+    "url": "https://vtu.ac.in/pdf/2022_3to8/58mecsch.pdf",
+    "file": "58mecsch.pdf"
+   }
+  ],
+  "semesters": {
+   "1": [
+    {
+     "code": "BMATM101",
+     "name": "Mathematics-I for Mechanical Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BPHYM102",
+     "name": "Applied Physics for ME Stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BEMEM103",
+     "name": "Elements of Mechanical Engineering (Mechanical Stream)",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BENGK106",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK106",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK107",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK107",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK158",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BSFHK158",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104A",
+     "name": "Introduction to Civil Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104B",
+     "name": "Introduction to Electrical Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104C",
+     "name": "Introduction to Electronics & Communication Engineering",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK104D",
+     "name": "INTRODUCTION TO MECHANICAL ENGINEERING",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105E",
+     "name": "Renewable Energy Sources 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BETCK105F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105G",
+     "name": "EMERGING APPLICATIONS OF BIOSENSORS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105H",
+     "name": "Introduction to Internet of Things (IOT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105J",
+     "name": "INTRODUCTION TO EMBEDDED SYSTEMS",
+     "category": "PLC",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105C",
+     "name": "Basics of Java Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK105D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BCHEM102",
+     "name": "Applied Chemistry for ME Streams",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK103",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BESCK104E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK107",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK145E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETC105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105A",
+     "name": "Smart Materials and systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105B",
+     "name": "GREEN BUILDINGS",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105C",
+     "name": "Introduction to Nano Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK105D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "2": [
+    {
+     "code": "BMATM201",
+     "name": "Mathematics-II for Mechanical Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCHEM202",
+     "name": "Engineering stream",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BCEDK203",
+     "name": "Computer Aided Engineering Drawing",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BPWSK206",
+     "name": "Professional Writing Skills in English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BENGK206",
+     "name": "Communicative English",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BICOK207",
+     "name": "Indian Constitution",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BKBKK207",
+     "name": "Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSFHK258",
+     "name": "Scientific Foundations of Health",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BIDTK258",
+     "name": "Innovation and Design Thinking",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204A",
+     "name": "Introduction to Civil Engineering 0",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204B",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204C",
+     "name": "Introduction to",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BESCK204D",
+     "name": "Introduction to Mechanical Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK204E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205F",
+     "name": "Waste Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205G",
+     "name": "Emerging Applications of Biosensors",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205H",
+     "name": "Introduction to Internet of Things(IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205I",
+     "name": "Introduction to Cyber Security",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205J",
+     "name": "Introduction to Embedded System (PLC-II) Programming Language",
+     "category": "PLC",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205A",
+     "name": "Introduction to Web Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205B",
+     "name": "Introduction to Python Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205C",
+     "name": "Basics of JAVA programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPLCK205D",
+     "name": "Introduction to C++ Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK205E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPHYM202",
+     "name": "Applied Physics for ME Streams PHY",
+     "category": "ASC",
+     "source": "db"
+    },
+    {
+     "code": "BEME203",
+     "name": "Elements of Mechanical Engineering",
+     "category": "ESC",
+     "source": "db"
+    },
+    {
+     "code": "BKSKK207",
+     "name": "Samskrutika Kannada/ Balake Kannada",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK202",
+     "name": "Introduction to Electrical Engineering and",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BESCK245E",
+     "name": "Introduction to C Programming",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205A",
+     "name": "Smart materials and Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205B",
+     "name": "Green Buildings",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205C",
+     "name": "Introduction to Nano Technology Communication",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205D",
+     "name": "Introduction to Sustainable Engineering",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BETCK205E",
+     "name": "Renewable Energy Sources",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "3": [
+    {
+     "code": "BME301",
+     "name": "Mechanics of Materials",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BME302",
+     "name": "Manufacturing Process",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BME303",
+     "name": "Material Science and Engineering",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BME304",
+     "name": "Basic Thermodynamics",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BME305",
+     "name": "Introduction to Modelling and Design for Manufacturing",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BSCK307",
+     "name": "Social Connect and Responsibility",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK359",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK359",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK359",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME306A",
+     "name": "Electric and Hybrid Vehicle Technology",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME306B",
+     "name": "Smart Materials & Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME358B",
+     "name": "Introduction to Virtual Reality",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME306C",
+     "name": "Internet of Things (IoT)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME306D",
+     "name": "Waste handling and Management",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BMEL305",
+     "name": "Introduction to Modelling and Design for Manufacturing Lab",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "4": [
+    {
+     "code": "BME401",
+     "name": "Applied Thermodynamics",
+     "category": "PCC",
+     "source": "db"
+    },
+    {
+     "code": "BME402",
+     "name": "Machining Science & Metrology",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BME403",
+     "name": "Fluid Mechanics Mechanical Measurements and Metrology",
+     "category": "IPCC",
+     "source": "db"
+    },
+    {
+     "code": "BME404",
+     "name": "ESC BME405x ESC/ETC/PLC",
+     "category": "PCCL",
+     "source": "db"
+    },
+    {
+     "code": "BBOK407",
+     "name": "Biology For Engineers",
+     "category": "BSC",
+     "source": "db"
+    },
+    {
+     "code": "BUHK408",
+     "name": "Universal human values course",
+     "category": "UHV",
+     "source": "db"
+    },
+    {
+     "code": "BNSK459",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BPEK459",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "db"
+    },
+    {
+     "code": "BYOK459",
+     "name": "Yoga",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME405A",
+     "name": "Non Traditional Machining",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME405B",
+     "name": "Environmental Studies",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME405C",
+     "name": "Micro Electro Mechanical Systems",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME405D",
+     "name": "Robotics and Automation",
+     "category": "",
+     "source": "db"
+    },
+    {
+     "code": "BME456D",
+     "name": "Introduction to Programming",
+     "category": "",
+     "source": "db"
+    }
+   ],
+   "5": [
+    {
+     "code": "BME501",
+     "name": "Entrepreneurship",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME502",
+     "name": "Turbo machines",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME503",
+     "name": "Theory of Machines",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME504L",
+     "name": "CNC Programming and 3-D Printing lab PEC BME515x",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BME586",
+     "name": "Mini Project",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BRMK557",
+     "name": "Research Methodology and IPR",
+     "category": "AEC",
+     "source": "pdf"
+    },
+    {
+     "code": "BESK508",
+     "name": "Environmental Studies",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK559",
+     "name": "National Service Scheme (NSS)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK559",
+     "name": "Physical Education (PE) (Sports and Athletics)",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BYOK559",
+     "name": "Yoga",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME515A",
+     "name": "Mechatronics",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME515B",
+     "name": "Automation in manufacturing",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "6": [
+    {
+     "code": "BME601",
+     "name": "Heat Transfer",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME602",
+     "name": "Machine Design PEC BME613x OEC BME654x",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME685",
+     "name": "Major Project Phase - I",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BMEL606L",
+     "name": "Design lab",
+     "category": "PCCL",
+     "source": "pdf"
+    },
+    {
+     "code": "BNSK658",
+     "name": "Physical Education (PE) (Sports and Physical Education",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BPEK658",
+     "name": "Director",
+     "category": "MC",
+     "source": "pdf"
+    },
+    {
+     "code": "BIKS609",
+     "name": "Indian Knowledge System",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME613A",
+     "name": "Total Quality Management",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME613B",
+     "name": "Refrigeration and Air Conditioning",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME654A",
+     "name": "Project Management",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME654B",
+     "name": "Renewable Energy Power plants",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME657B",
+     "name": "Fundamental of Virtual Reality",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME701",
+     "name": "Finite Element Methods",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME702",
+     "name": "Hydraulics and Pneumatics",
+     "category": "IPCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME703",
+     "name": "Control Engineering PEC BME714x OEC BME755x",
+     "category": "PCC",
+     "source": "pdf"
+    },
+    {
+     "code": "BME786",
+     "name": "Major Project Phase-II",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME714A",
+     "name": "Additive manufacturing",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME714B",
+     "name": "Product Design and Management",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME755A",
+     "name": "Introduction to Non-Traditional machining",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME755B",
+     "name": "Basics of Hydraulics and Pneumatics Technology curriculum",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME803",
+     "name": "Internship (Industry/Research) (14 - 20 weeks)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME801A",
+     "name": "Quality Design & Control (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME801C",
+     "name": "Modelling & Analytics for Supply Chain Management (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME801B",
+     "name": "Machinery Fault Diagnosis and Signal Processing (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME801D",
+     "name": "Strategies for Sustainable Design (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME802A",
+     "name": "Fundamentals of Automotive systems (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME802C",
+     "name": "Computer Integrated Manufacturing (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME802B",
+     "name": "Product Design and Manufacturing (Available in NPTEL)",
+     "category": "",
+     "source": "pdf"
+    },
+    {
+     "code": "BME802D",
+     "name": "Business Planning & Project Management (Available in Swayam Portal)",
+     "category": "",
+     "source": "pdf"
+    }
+   ],
+   "8": []
+  }
+ }
+]

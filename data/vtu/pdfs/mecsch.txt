@@ -1,0 +1,286 @@
+                                                                                                                                                                                                         1
+
+                                                         VISVESVARAYA TECHNOLOGICAL UNIVERSITY, BELAGAVI
+                                                                     B.E. in Mechanical Engineering
+                                                               Scheme of Teaching and Examinations2022
+                                                   Outcome Based Education (OBE) and Choice Based Credit System (CBCS)
+                                                               (Effective from the academic year 2023-24)
+      III SEMESTER
+                                                                                                           Teaching Hours /Week                                     Examination
+
+
+
+
+                                                                              Department (TD)
+                                                                               and Question
+                                                                               Paper Setting
+                                                                                Board (PSB)
+
+
+
+
+                                                                                                                             Practical/
+                        Course
+
+
+
+
+                                                                                                                             Drawing
+                                                                                                                  Tutorial
+                                                                                                 Lecture
+                                                                                 Teaching
+
+
+
+
+                                                                                                                                                                                          Total Marks
+                                                                                                 Theory
+
+
+
+
+                                                                                                                                                 Duration in
+
+
+
+
+                                                                                                                                                                CIE Marks
+
+
+
+                                                                                                                                                                             SEE Marks
+
+
+
+
+                                                                                                                                                                                                        Credits
+       Sl.   Course
+
+
+
+
+                                                                                                                                          SDA
+                         Code                    Course Title
+
+
+
+
+                                                                                                                                                   hours
+       No
+
+                                                                                                  L              T            P           S
+                                                                         TD- ME
+        1      PCC      BME301    Mechanics of Materials
+                                                                         PSB-ME
+                                                                                                  2              2            0                  03            50           50           100            3
+                                                                         TD: ME
+        2     IPCC      BME302    Manufacturing Process
+                                                                         PSB: ME
+                                                                                                  3              0            2                  03            50           50           100            4
+                                                                         TD: ME
+        3     IPCC      BME303    Material Science and Engineering
+                                                                         PSB: ME
+                                                                                                  3              0            2                  03            50           50           100            4
+                                                                         TD: ME
+        4      PCC      BME304    Basic Thermodynamics
+                                                                         PSB: ME
+                                                                                                  2              2            0                  03            50           50           100            3
+                                  Introduction to Modelling and Design   TD: ME
+        5     PCCL    BMEL305
+                       BME305                                            PSB: ME                  0              0            2                  03            50           50           100            1
+                                  for Manufacturing
+                                                                         TD: Respective Dept.
+        6      ESC     BME306x    ESC/ETC/PLC
+                                                                         PSB: Respective Dept.
+                                                                                                  3              0            0                  03            50           50           100            3
+        7     UHV       BSCK307   Social Connect and Responsibility      Any Department           0              0            2                  01            100          ---          100            1
+                                                                                                     If the course is a Theory
+                                  Ability Enhancement Course/Skill                                1           0           0
+                                                                                                                                                 01
+              AEC/
+        8
+              SEC
+                       BME358x                                                                                                                                 50           50           100            1
+                                  Enhancement Course - III                                          If a course is a laboratory
+                                                                                                  0           0           2
+                                                                                                                                                 02
+                       BNSK359    National Service Scheme (NSS)          NSS coordinator
+                                  Physical Education (PE) (Sports and    Physical Education
+        9      MC       BPEK359
+                                  Athletics)                             Director
+                                                                                                  0              0            2                                100          ---          100            0
+                       BYOK359    Yoga                                   Yoga Teacher
+                                                                                                                                                Total          550          350          900            20
+
+
+
+
+      JBOS 10.02.2023 / V5
+@#13122023
+                                                                                                                                                                               2
+
+      PCC: Professional Core Course, PCCL: Professional Core Course laboratory, UHV: Universal Human Value Course, MC: Mandatory Course (Non-credit), AEC: Ability
+      Enhancement Course, SEC: Skill Enhancement Course, L: Lecture, T: Tutorial, P: Practical S= SDA: Skill Development Activity, CIE: Continuous Internal Evaluation, SEE:
+      Semester End Evaluation.K: This letter in the course code indicates common to all the stream of engineering. ESC: Engineering Science Course, ETC: Emerging Technology
+      Course, PLC: Programming Language Course
+      .
+                                                               Engineering Science Course (ESC/ETC/PLC)[L-T-P::3-0-0]
+      BME306A                 Electric and Hybrid Vehicle Technology                             BME306C         Internet of Things (IoT)
+      BME306B                 Smart Materials & Systems                                          BME306D         Waste handling and Management
+                                                                            Ability Enhancement Course – III
+      BME358A                 Advanced Python Programming [0-0-2]                                BME358C         Spreadsheet for Engineers [0-0-2]
+      BME358B                 Introduction to Virtual Reality
+                              Fundamentals of Virtual Reality [0-2-0]                            BME358D         Tools in Scientific Computing [0-0-2]
+      Professional Core Course (IPCC): Refers to Professional Core Course Theory Integrated with practical’s of the same course. Credit for IPCC can be 04 and its Teaching–
+      Learning hours (L : T : P) can be considered as (3 : 0 : 2) or (2 : 2 : 2). The theory part of the IPCC shall be evaluated both by CIE and SEE. The practical part shall be
+      evaluated by only CIE (no SEE). However, questions from the practical part of IPCC shall be included in the SEE question paper. For more details, the regulation
+      governing the Degree of Bachelor of Engineering /Technology (B.E./B.Tech.) 2022-23 may please be referred.
+
+      National Service Scheme /Physical Education/Yoga: All students have to register for any one of the courses namely National Service Scheme (NSS), Physical Education
+      (PE)(Sports and Athletics), and Yoga(YOG) with the concerned coordinator of the course during the first week of III semesters. Activities shall be carried out between III
+      semester to the VI semester (for 4 semesters). Successful completion of the registered course and requisite CIE score is mandatory for the award of the degree. The
+      events shall be appropriately scheduled by the colleges and the same shall be reflected in the calendar prepared for the NSS, PE, and Yoga activities. These courses shall
+      not be considered for vertical progression as well as for the calculation of SGPA and CGPA, but completion of the course is mandatory for the award of degree.
+
+
+
+
+      JBOS 10.02.2023 / V5
+@#13122023
+                                                                                                                                                                                                                                             3
+
+
+
+
+                                                           VARAYA TECHNOLOGICAL UNIVERSITY, BELAGAVI
+                                                                    B.E. in Mechanical Engineering
+                                                              Scheme of Teaching and Examinations2022
+                                                  Outcome Based Education (OBE) and Choice Based Credit System (CBCS)
+                                                              (Effective from the academic year 2023-24)
+      IV SEMESTER
+                                                                                                                                       Teaching Hours /Week                                         Examination
+
+
+
+
+                                                                                             Department (TD)
+
+
+                                                                                                               Board (PSB)
+                                                                                              and Question
+                                                                                              Paper Setting
+
+
+
+
+                                                                                                                                                                   Self -Study
+                                                                                                                                                      Practical/
+                                                                                  Teaching
+
+
+
+
+                                                                                                                                                      Drawing
+                                                                                                                                           Tutorial
+
+
+
+
+                                                                                                                                                                                                                           Total Marks
+                                                                                                                             Lecture
+
+
+
+
+                                                                                                                                                                                  Duration in
+                                                                                                                             Theory
+
+
+
+
+                                                                                                                                                                                                 CIE Marks
+
+
+
+
+                                                                                                                                                                                                              SEE Marks
+
+
+
+
+                                                                                                                                                                                                                                         Credits
+       Sl.       Course and
+                                                  Course Title
+
+
+
+
+                                                                                                                                                                                    hours
+       No       Course Code
+
+                                                                                                                              L           T             P          S
+                                                                                      ME                                                                                                                                  100            3
+        1     PCC      BME401    Applied Thermodynamics                           PSB:ME                                      2           2            0                          03            50           50
+                                                                                      ME                                                                                                                                  100            4
+        2     IPCC     BME402    Machining Science & Metrology                    PSB:ME                                      3           0            2                          03            50           50
+                                                                                      ME                                                                                                                                  100            4
+        3     IPCC     BME403    Fluid Mechanics                                  PSB:ME                                      3           0            2                          03            50           50
+                                 Mechanical Measurements and Metrology                ME                                                                                                                                  100            1
+        4    PCCL      BME404                                                     PSB:ME                                      0           0            2                          03            50           50
+                                 lab
+        5     ESC      BME405x   ESC/ETC/PLC
+                                                                                       Respective Dept.
+                                                                                                                              3           0            0                          03            50           50           100            3
+                                                                                  PSB: Respective Dept.
+
+                                                                                  TD and PSB:
+                                                                                                                              If the course is Theory
+                                                                                                                                                                                  01
+              AEC/               Ability Enhancement Course/Skill                 Concerned                                   1       0     0
+        6
+              SEC
+                      BME456x                                                     department                                                                                                    50           50           100            1
+                                 Enhancement Course- IV                                                                         If the course is a lab
+                                                                                                                                                                                  02
+                                                                                                                              0       0     2
+        4     BSC      BBOK407   Biology For Engineers                                  TD / PSB: BT, CHE,                    3       0     0                                     03            50           50           100            3
+        7     UHV      BUHK408   Universal human values course                               Any Department                   1       0     0                                     01            50           50           100            1
+                       BNSK459   National Service Scheme (NSS)                               NSS coordinator
+                                                                                       Physical Education
+        9     MC       BPEK459   Physical Education (PE) (Sports and Athletics)             Director
+                                                                                                                              0           0            2                                        100          ---          100            0
+                       BYOK459   Yoga                                                    Yoga Teacher
+
+                                                                                                                                                                                 Total          500          400          900            20
+      PCC: Professional Core Course, PCCL: Professional Core Course laboratory, UHV: Universal Human Value Course, MC: Mandatory Course (Non-credit), AEC: Ability
+
+      JBOS 10.02.2023 / V5
+@#13122023
+                                                                                                                                                                               4
+
+      Enhancement Course, SEC: Skill Enhancement Course, L: Lecture, T: Tutorial, P: Practical S= SDA: Skill Development Activity, CIE: Continuous Internal Evaluation, SEE:
+      Semester End Evaluation. K :This letter in the course code indicates common to all the stream of engineering.
+                                                       Engineering Science Course (ESC/ETC/PLC) [L-T-P::3-0-0]
+      BME405A         Non Traditional Machining                                  BME405C Micro Electro Mechanical Systems
+      BME405B         Environmental Studies                                      BME405D Robotics and Automation
+                                                      Ability Enhancement Course / Skill Enhancement Course - IV
+      BME456A         Introduction to AI & ML [0-0-2]                            BME456C Introduction to Data Analytics [0-0-2]
+      BME456B         Digital Marketing [0-2-0]                                  BME456D Introduction  to Programming
+                                                                                               Programming            in C++ [0-0-2]
+                                                                                                            in C++ [0-0-2]
+      Professional Core Course (IPCC): Refers to Professional Core Course Theory Integrated with practical of the same course. Credit for IPCC can be 04 and its Teaching–
+      Learning hours (L : T : P) can be considered as (3 : 0 : 2) or (2 : 2 : 2). The theory part of the IPCC shall be evaluated both by CIE and SEE. The practical part shall be
+      evaluated by only CIE (no SEE). However, questions from the practical part of IPCC shall be included in the SEE question paper. For more details, the regulation
+      governing the Degree of Bachelor of Engineering /Technology (B.E./B.Tech.) 2022-23.
+      National Service Scheme /Physical Education/Yoga: All students have to register for any one of the courses namely National Service Scheme (NSS), Physical Education
+      (PE)(Sports and Athletics), and Yoga(YOG) with the concerned coordinator of the course during the first week of III semesters. Activities shall be carried out between III
+      semester to the VI semester (for 4 semesters). Successful completion of the registered course and requisite CIE score is mandatory for the award of the degree. The
+      events shall be appropriately scheduled by the colleges and the same shall be reflected in the calendar prepared for the NSS, PE, and Yoga activities. These courses shall
+      not be considered for vertical progression as well as for the calculation of SGPA and CGPA, but completion of the courses is mandatory for the award of degree.
+
+
+
+
+      JBOS 10.02.2023 / V5
+@#13122023
+
